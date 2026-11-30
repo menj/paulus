@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.77 to 2.77.78
+
+- Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.78 and twelve texts lose the CE after their years. A text you edited by hand is left alone; remove the CE there yourself if you want it gone. Clear the page cache afterwards.
+
 ### 2.77.76 to 2.77.77
 
 - Upload the whole theme folder and clear the page cache. The book page's structured data fills in from the Book fields under Theme Options; check Edition, First published and the catalogue subjects there, since they now appear in it. Test `/the-book/` in Google's Rich Results Test.

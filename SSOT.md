@@ -1,6 +1,6 @@
 # Paulus: single source of truth
 
-Version 2.77.77. This file holds the fixed facts of the theme and the rules every change follows.
+Version 2.77.78. This file holds the fixed facts of the theme and the rules every change follows.
 
 It settles any disagreement between documents on a matter of fact. Where a document and the code or a data file of record disagree, the code or data file is right and the document is fixed, as `README.md`, "Where each fact lives", says. `.claude/FARUQI.md` holds the principle these facts serve; if the two ever pull apart, stop and ask the owner.
 
@@ -36,6 +36,7 @@ Copied word for word from `.claude/CLAUDE.md`.
 - The Journal entry "The three wishes" (`the-three-wishes`, a joke the owner supplied about a judge, Jesus, Paul and a Muslim) stays, with the two links to it on the words "some explaining to do" in "Paul and the return that never came" and "The failed prophet". The owner decided on 2026-11-19 to publish it, knowing that `FARUQI.md` rules out mockery. Do not remove, replace or soften it, and do not raise the question again unless the owner does.
 - Every page title reads `<page title, keyword or description> | <site name>` and stays under 60 characters. The theme builds it in `paulus_seo_title()` (`inc/seo.php`) and holds it to `PAULUS_TITLE_MAX`, 50, the stricter limit in force; with " | Apostle of Doom" that leaves 32 characters for a page's `seo_title` in `content/manifest.json`. Any new page, article or section gets a `seo_title` within that, and a changed one is checked before it is committed. The owner set this rule on 2026-10-31.
 - Never concede any point to the Islamophobes or critics of Islam. This is a hard rule that must never be violated. The owner set it on 2026-11-30.
+- BCE and CE are used only where the context requires them: a BCE date, a span that crosses from BCE to CE, or a bare year that could be mistaken for something else. They are not written after years whose era is plain from the text, and never after a modern year. The owner set this rule on 2026-11-30.
 
 Made in the owner's brief of 5 November 2026 and not yet in `.claude/CLAUDE.md`; when the owner adds them there, these lines are their copy:
 
@@ -78,7 +79,7 @@ The suffix " | Apostle of Doom" is 18 characters (3 for " | ", 15 for the name),
 
 | Key | Holds | Rule |
 |---|---|---|
-| `content_version` | The version of the shipped content (2.77.75) | The automatic sync runs only when this differs from the site's record; Install or update under Theme Options, Content runs it at any time. Raise it with any change the sync carries: shipped text, titles, search titles, descriptions, images, the structure or the menu. Leave it alone when none of these changes |
+| `content_version` | The version of the shipped content (2.77.78) | The automatic sync runs only when this differs from the site's record; Install or update under Theme Options, Content runs it at any time. Raise it with any change the sync carries: shipped text, titles, search titles, descriptions, images, the structure or the menu. Leave it alone when none of these changes |
 | `nav_version` | The version of the header menu | Raise it, with `content_version`, when the menu's shipped links change |
 | `parts` | The three sections, in order | Each has `slug`, `name`, `description`, `seo_title`, `meta` and an image |
 | `posts` | The 56 articles of the reading path (16 in The Man, 28 in The Charges, 12 in The Witnesses) | Array order is the reading order. `part` names the section, and `label`, `series`, `series_title`, `part_no` and `parts` set the counts. `was` names a text's earlier file, so its recorded hashes carry over; `was_slug` renames a post in place |

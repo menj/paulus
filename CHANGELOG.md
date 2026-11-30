@@ -2,6 +2,15 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.78] - 2026-11-30
+
+The era marks. `content_version` is 2.77.78, since shipped texts change.
+
+### Changed
+- CE is no longer written after years whose era is plain from the text, in twelve texts: "Who was Paul", "Seven doctrines", "Owning the New Testament", "The gospels and the new covenant", both parts of "The church that followed Paul" and of "The failed prophet", the timeline (`chronology`), "Paul's missionary journeys", the questions page and "Was Paul married". BCE dates, the span "c. 4 BCE to c. 33 CE", the BCE and CE table on the page about Saul, the Roman military diploma caption ("90 CE", a bare year) and the words of Dale B. Martin, a quoted author, are left as they were. In 665 gains a comma ("In 665, Pope Vitalian"). The old texts are recorded in `prior_hashes` (`#r77.78`), so a site whose texts are untouched takes the new ones and a text edited by hand is left alone.
+- The timeline's structured data (`paulus_schema_*` in `inc/schema-deep.php`) took a year from a row only if the row said CE. It now takes it from every row except one marked BCE, since the timeline's introduction states its dates are Common Era.
+- Owner rule of 2026-11-30 recorded in `.claude/CLAUDE.md` and `SSOT.md`: BCE and CE are used only where the context requires them.
+
 ## [2.77.77] - 2026-11-26
 
 The book's structured data gains the properties it lacked. `content_version` stays at 2.77.75.
