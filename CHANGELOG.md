@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.81] - 2026-12-01
+
+A verse. `content_version` is 2.77.81, since a shipped text changes.
+
+### Added
+- "Seven doctrines: God and the cross" (`c05-seven-doctrines.json`) closes section 2, "Crucifixion and resurrection as the price of sin", with a lead-in sentence on al-Furqān 25:58 (Saheeh International, checked against the translation) and a four-line verse the owner supplied, on the Ever-Living who does not die and the cross. The old text is recorded in `prior_hashes` (`#r77.81`), so a site whose text is untouched takes the new one and a text edited by hand is left alone.
+
 ## [2.77.80] - 2026-12-01
 
 The era marks in the Dale B. Martin text. `content_version` is 2.77.80, since a shipped text changes.

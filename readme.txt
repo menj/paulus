@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.80
+Stable tag: 2.77.81
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -152,6 +152,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.81 =
+* "Seven doctrines: God and the cross" ends its section on the crucifixion with a short verse on the Ever-Living who does not die.
 
 = 2.77.80 =
 * Three CE marks after years in the Dale B. Martin lecture text are dropped under the era-mark rule; the one in "before 70 CE" stays, since "the first century before 70" would read as BCE.
@@ -395,6 +398,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.81 =
+Run Install or update under Theme Options, Content. A text you edited by hand is left alone.
 
 = 2.77.80 =
 Run Install or update under Theme Options, Content. A text you edited by hand is left alone.
