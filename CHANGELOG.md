@@ -2,6 +2,14 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.80] - 2026-12-01
+
+The era marks in the Dale B. Martin text. `content_version` is 2.77.80, since a shipped text changes.
+
+### Changed
+- In `dale-b-martin-luke-versus-paul.json`, CE is dropped after "34 or 35", "the 50's" and "80 to 150", under the era-mark rule of 2026-11-30, at the owner's request. It stays in "before 70 CE", where "the first century before 70" would read as BCE. The old text is recorded in `prior_hashes` (`#r77.80`), so a site whose text is untouched takes the new one and a text edited by hand is left alone.
+- The ESV quotations in the Journal entry "Did Paul call ʿĪsā God?" were checked word for word against the ESV text of 1 Timothy 5:21 and 6:13 to 16, 1 Corinthians 8:5 to 6, 9:5 and 15:28, Philippians 2:9 to 11, Hebrews 5:7 and 1 Peter 3:6. All match; nothing changed.
+
 ## [2.77.79] - 2026-12-01
 
 A typo. `content_version` is 2.77.79, since a shipped text changes.
