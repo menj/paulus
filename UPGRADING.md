@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.78 to 2.77.79
+
+- Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.79 and one picture caption on "Was Paul married?" is corrected. A text you edited by hand is left alone.
+
 ### 2.77.77 to 2.77.78
 
 - Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.78 and twelve texts lose the CE after their years. A text you edited by hand is left alone; remove the CE there yourself if you want it gone. Clear the page cache afterwards.
