@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.79] - 2026-12-01
+
+A typo. `content_version` is 2.77.79, since a shipped text changes.
+
+### Fixed
+- The caption of the papyrus picture on "Was Paul married?" read "no right to take about a wife"; it now reads "take along a wife", as 1 Corinthians 9:5 does in the ESV. Clement of Alexandria's own wording further down, as quoted, is left as it was. The old text is recorded in `prior_hashes` (`#r77.79`), so a site whose text is untouched takes the new one and a text edited by hand is left alone.
+
 ## [2.77.78] - 2026-11-30
 
 The era marks. `content_version` is 2.77.78, since shipped texts change.

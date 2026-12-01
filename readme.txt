@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.78
+Stable tag: 2.77.79
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -152,6 +152,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.79 =
+* A typo in a picture caption on "Was Paul married?" ("take about a wife") is corrected to "take along a wife".
 
 = 2.77.78 =
 * The texts no longer write CE after years whose era is plain from the text, in twelve articles and the timeline. BCE dates, spans from BCE to CE and a quoted author's own words are left as they were.
@@ -389,6 +392,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.79 =
+Run Install or update under Theme Options, Content. A text you edited by hand is left alone.
 
 = 2.77.78 =
 Run Install or update under Theme Options, Content. Twelve texts you have not edited by hand are replaced; one you edited is left alone.

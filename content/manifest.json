@@ -1,8 +1,9 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.78",
+	"content_version": "2.77.79",
 	"prior_hashes": {
+		"was-paul-married.json#r77.79": "767de61337ed399684e2b7201a93ef22",
 		"c02-who-was-paul.json#r77.78": "74745148b87f9e9a8a2d7822f61d2aa9",
 		"c05-seven-doctrines.json#r77.78": "f3381ce13214822c0cc94d49aa1bdc7e",
 		"c06-owning-the-new-testament.json#r77.78": "db43421e748335ab9d37cce5a7c8d90c",
