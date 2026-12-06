@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.81 to 2.77.82
+
+- Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.82 and the Journal entry "Forgiveness without a sacrifice" is created, once.
+
 ### 2.77.80 to 2.77.81
 
 - Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.81 and "Seven doctrines: God and the cross" gains a verse at the end of its second section. A text you edited by hand is left alone.

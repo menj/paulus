@@ -1,7 +1,7 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.81",
+	"content_version": "2.77.82",
 	"prior_hashes": {
 		"c05-seven-doctrines.json#r77.81": "81d3fee26e13b8c732e01061f60ee054",
 		"dale-b-martin-luke-versus-paul.json#r77.80": "013a5554873013009dc7cb5cab37a02c",
@@ -2020,6 +2020,16 @@
 			"file": "journal-who-was-lying-at-antioch.json",
 			"image": "el-greco-peter-paul",
 			"date": "2026-11-19 10:00:00"
+		},
+		{
+			"slug": "forgiveness-without-a-sacrifice",
+			"title": "Forgiveness without a sacrifice",
+			"seo_title": "Forgiveness without a sacrifice",
+			"meta": "The lost son, the tax collector and the paralysed man are forgiven with no offering. ʿĪsā quotes Hosea: mercy, and not sacrifice.",
+			"excerpt": "In Luke 15 and 18 forgiveness comes at the moment of repentance, with no victim named. The prophets, ʿĪsā and the Qurʾān say the same.",
+			"file": "journal-forgiveness-without-a-sacrifice.json",
+			"image": "photo-open-doorway",
+			"date": "2026-12-06 09:00:00"
 		}
 	],
 	"pages": [
