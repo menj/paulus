@@ -1,7 +1,7 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.82",
+	"content_version": "2.77.83",
 	"prior_hashes": {
 		"c05-seven-doctrines.json#r77.81": "81d3fee26e13b8c732e01061f60ee054",
 		"dale-b-martin-luke-versus-paul.json#r77.80": "013a5554873013009dc7cb5cab37a02c",
@@ -2030,6 +2030,26 @@
 			"file": "journal-forgiveness-without-a-sacrifice.json",
 			"image": "photo-open-doorway",
 			"date": "2026-12-06 09:00:00"
+		},
+		{
+			"slug": "was-paul-a-henotheist",
+			"title": "Was Paul a henotheist?",
+			"seo_title": "Was Paul a henotheist?",
+			"meta": "Paul writes of many gods and many lords, then gives God to the Father and Lord to Jesus. What the letters say, and what a Christian answers.",
+			"excerpt": "A claim that Paul believed in one God among others, weighed against 1 Corinthians 8 and the verses around it.",
+			"file": "journal-was-paul-a-henotheist.json",
+			"image": "met-papyrus-letter",
+			"date": "2026-12-08 09:00:00"
+		},
+		{
+			"slug": "dying-gods-before-the-cross",
+			"title": "Dying gods before the cross",
+			"seo_title": "Dying gods before the cross",
+			"meta": "Osiris, Adonis, Inanna, Zalmoxis, Romulus and Mithras: what the ancient sources say, and what the parallels do and do not show.",
+			"excerpt": "The stories of dying and returning gods that Paulʼs hearers knew, read in the ancient sources and labelled for what they are.",
+			"file": "journal-dying-gods-before-the-cross.json",
+			"image": "met-tiberius-ring",
+			"date": "2026-12-08 10:00:00"
 		}
 	],
 	"pages": [

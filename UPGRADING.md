@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.82 to 2.77.83
+
+- Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.83 and the Journal entries "Was Paul a henotheist?" and "Dying gods before the cross" are created, once.
+
 ### 2.77.81 to 2.77.82
 
 - Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.82 and the Journal entry "Forgiveness without a sacrifice" is created, once.

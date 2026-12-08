@@ -2,12 +2,20 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.83] - 2026-12-08
+
+Two new Journal entries. `content_version` is 2.77.83, since shipped texts are added.
+
+### Added
+- Journal: "Was Paul a henotheist?" (`journal-was-paul-a-henotheist.json`). Dr. Ali Ataie's claim (a recorded lecture, cited as such) set against 1 Corinthians 8:4-6, 2 Corinthians 4:4, Philippians 2:9, 1 Corinthians 15:28, Galatians 4:8 and Romans 3:30. The label "henotheist" is presented as his argument; the site's own claim is the narrower one, that Paul keeps God and the Lord apart, with the Qurʾān (112, 42:11) as the contrast. Tags: `pauline christology`, `paul and jesus`, `corinthians`, `trinity`.
+- Journal: "Dying gods before the cross" (`journal-dying-gods-before-the-cross.json`). The lecture's list of dying and rising saviours (Osiris, Adonis, Inanna, Zalmoxis, Romulus, Mithras) with what Plutarch, Herodotus and Livy say of each, J. Z. Smith (1987) and T. N. D. Mettinger (2001) on the category, and al-Tawbah 9:30. The parallels are labelled as setting, not as proof of borrowing, and the 1875 "sixteen crucified saviours" list is named as unreliable. Tags: `hellenism`, `pauline doctrine`, `paul and jesus`, `resurrection`. The ESV and Saheeh International quotations, and the Smith and Mettinger references, are still to be checked against print.
+
 ## [2.77.82] - 2026-12-06
 
 A new Journal entry. `content_version` is 2.77.82, since a shipped text is added.
 
 ### Added
-- Journal: "Forgiveness without a sacrifice" (`journal-forgiveness-without-a-sacrifice.json`), dated 6 December 2026. The lost son (Luke 15:20-22), the tax collector (Luke 18:13-14) and the paralysed man (Luke 5:20) are forgiven with no sacrifice named; ʿĪsā quotes Hosea 6:6 (Matthew 9:13); Psalm 51:16-17 and Micah 6:8 say the same; al-Zumar 39:53 and al-Ḥajj 22:37 (Saheeh International) state the Islamic position. Three questions answered, including the objection that the forgiveness waited for the cross and the word *hilasthēti* in Luke 18:13. Tags: `forgiveness`, `atonement`, `sacrifice`, `luke`. ESV quotations are from memory of the text and are still to be checked against the printed page, as are the Saheeh International verses.
+- Journal: "Forgiveness without a sacrifice" (`journal-forgiveness-without-a-sacrifice.json`), dated 6 December 2026. The lost son (Luke 15:20-22), the tax collector (Luke 18:13-14) and the paralysed man (Luke 5:20) are forgiven with no sacrifice named; ʿĪsā quotes Hosea 6:6 (Matthew 9:13); Psalm 51:16-17 and Micah 6:8 say the same; al-Zumar 39:53 and al-Ḥajj 22:37 (Saheeh International) state the Islamic position. Three questions answered, including the objection that the forgiveness waited for the cross and the word *hilasthēti* in Luke 18:13. Tags: `atonement`, `original sin`, `isa ibn maryam`, `pauline doctrine`. ESV quotations are from memory of the text and are still to be checked against the printed page, as are the Saheeh International verses.
 
 ## [2.77.81] - 2026-12-01
 
