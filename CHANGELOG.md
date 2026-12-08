@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.82] - 2026-12-06
+
+A new Journal entry. `content_version` is 2.77.82, since a shipped text is added.
+
+### Added
+- Journal: "Forgiveness without a sacrifice" (`journal-forgiveness-without-a-sacrifice.json`), dated 6 December 2026. The lost son (Luke 15:20-22), the tax collector (Luke 18:13-14) and the paralysed man (Luke 5:20) are forgiven with no sacrifice named; ʿĪsā quotes Hosea 6:6 (Matthew 9:13); Psalm 51:16-17 and Micah 6:8 say the same; al-Zumar 39:53 and al-Ḥajj 22:37 (Saheeh International) state the Islamic position. Three questions answered, including the objection that the forgiveness waited for the cross and the word *hilasthēti* in Luke 18:13. Tags: `forgiveness`, `atonement`, `sacrifice`, `luke`. ESV quotations are from memory of the text and are still to be checked against the printed page, as are the Saheeh International verses.
+
 ## [2.77.81] - 2026-12-01
 
 A verse. `content_version` is 2.77.81, since a shipped text changes.

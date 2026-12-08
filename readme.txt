@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.81
+Stable tag: 2.77.82
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -152,6 +152,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.82 =
+* A new Journal entry, "Forgiveness without a sacrifice", on the parables of the lost son and the tax collector, the prophets who put mercy before offerings, and the Qurʾān on forgiveness.
 
 = 2.77.81 =
 * "Seven doctrines: God and the cross" ends its section on the crucifixion with a short verse on the Ever-Living who does not die.
@@ -398,6 +401,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.82 =
+Run Install or update under Theme Options, Content, to bring in the new Journal entry.
 
 = 2.77.81 =
 Run Install or update under Theme Options, Content. A text you edited by hand is left alone.
