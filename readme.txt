@@ -154,7 +154,7 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 == Changelog ==
 
 = 2.77.91 =
-* A new Journal entry, "The ransom hadith in Muslim 2767", on the report claimed as Islamic substitution, the Qurʾān's rule that no bearer bears another's burden, and how the commentators read it.
+* A new Journal entry, "The ransom hadith in Muslim", on the report claimed as Islamic substitution, the Qurʾān's rule that no bearer bears another's burden, and how the commentators read it.
 
 = 2.77.90 =
 * A new Journal entry, "Early sources that skip the cross", on the sayings source Q, the Letter of James and the Didache.
