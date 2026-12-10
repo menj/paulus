@@ -79,7 +79,6 @@ if ( isset( $argv[1] ) && 'native' === $argv[1] ) {
 		. '<p class="paulus-faq-back"><a href="#contents">Back to top</a></p><ol class="footnotes"><li>Note.</li></ol>';
 	$fe  = ( new ReflectionClass( 'Paulus_Mark_Frontend' ) )->newInstanceWithoutConstructor();
 	$fn  = new ReflectionMethod( 'Paulus_Mark_Frontend', 'find_last_paragraph_insertion_point' );
-	$fn->setAccessible( true );
 	$foot = stripos( $article, '<ol class="footnotes"' );
 	$at   = $fn->invoke( $fe, $article, $foot, array() );
 	$placed = ( false === $at ) ? '' : substr( $article, 0, $at );
