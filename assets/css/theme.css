@@ -392,6 +392,10 @@ body.paulus-scheme-paper .paulus-single .paulus-prose > p:first-child:not(.paulu
 .paulus-hero-panel__series + .paulus-share, .paulus-share + .paulus-hero-panel__series { margin-top: 1rem; }
 
 /* The sheet html2pdf.js renders off-screen; kept here (screen) so the renderer sees it */
+.paulus-print-only { display: none; }
+.paulus-printsheet .paulus-print-only { display: block; }
+.paulus-printsheet .paulus-print-masthead { font-family: var(--t-label, sans-serif); font-size: 8.5pt; letter-spacing: 0.18em; text-transform: uppercase; color: #444; margin: 0 0 6pt; }
+.paulus-printsheet .paulus-print-source { font-family: var(--t-label, sans-serif); font-size: 8pt; color: #444; margin: 6pt 0 0; word-break: break-all; }
 .paulus-printsheet-wrap { position: absolute; left: 0; top: 0; z-index: -1; pointer-events: none; overflow: hidden; height: 1px; width: 1px; }
 .paulus-printsheet { position: static; width: 178mm; background: #fff; color: #000; font-family: var(--t-garamond, Georgia, serif); font-size: 11pt; line-height: 1.45; padding: 0; }
 .paulus-printsheet .paulus-hero-panel__body { padding: 0 0 6pt; margin: 0 0 12pt; border-bottom: 1pt solid #000; }

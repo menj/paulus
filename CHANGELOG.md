@@ -2,6 +2,15 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.88] - 2026-12-10
+
+A better print and PDF layout. `content_version` stays at 2.77.87, since no shipped text changes.
+
+### Changed
+- `assets/css/print.css`: page numbers ("2 / 3") at the foot of every page through an `@page` margin box; Garamond for the text and the display face for headings; title, breadcrumb and standfirst left-aligned, the standfirst in italic; h2 and h3 unhyphenated and kept with the paragraph after them; lists indented; the References heading no longer clipped at the left edge (the screen rule's negative margin is reset); references indented and aligned; the ESV notice small, italic and ruled off.
+- `inc/structure.php` (`paulus_sc_page_hero()`): two print-only lines, `.paulus-print-masthead` (the site's name above the breadcrumb) and `.paulus-print-source` (the page's address under the byline, single pages only). `assets/css/theme.css` hides them on screen and shows them in the PDF sheet that `assets/js/print.js` builds.
+- Checked by printing a sample article through Chromium to A4 and reading the pages. The sample used fallback fonts, so the final look depends on the theme's own.
+
 ## [2.77.87] - 2026-12-10
 
 A new Journal entry. `content_version` is 2.77.87, since a shipped text is added.

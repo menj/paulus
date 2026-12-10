@@ -6,7 +6,7 @@ The theme for **Apostle of Doom**, a Twenty Twenty-Five child theme for a site p
 
 | Item | Value |
 | --- | --- |
-| Version | 2.77.87 (`style.css`; `PAULUS_VERSION` reads it) |
+| Version | 2.77.88 (`style.css`; `PAULUS_VERSION` reads it) |
 | Content version | 2.77.87 (`content/manifest.json`) |
 | Parent | Twenty Twenty-Five 1.5 or later, which must stay installed |
 | WordPress | 6.7 or later, tested up to 7.0 |
@@ -22,7 +22,7 @@ WordPress 6.7 or later, PHP 8.4 or later, and the Twenty Twenty-Five parent them
 
 ## Installation
 
-1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.87) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
+1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.88) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
 2. Select **Install site content** from the prompt shown on the dashboard and, to administrators, on the front page (the same button is under Appearance, Theme Options, Content). This creates the sections, articles, pages, menus, featured images and site icon, and sets word-based permalinks if they are still plain.
 3. Review the Book and Publisher tabs. The order link points to the book's page at Langgam Fikir by default; clear it and the button emails the publisher instead.
 4. On later updates, upload the new zip and open any page as an administrator; the structure brings itself up to date. Read UPGRADING.md first: it lists what an update changes on a live site and what it leaves to you.
@@ -235,7 +235,7 @@ The theme publishes one linked graph per page: Organization (the publisher, with
 
 ## Print and PDF
 
-`assets/css/print.css` loads with `media="print"` on every page. It removes the header, footer, rail, share row, series lists, reading-order band, related links, book panel and author note; sets black Garamond on white at 11pt with A4 margins; keeps the breadcrumb, title, standfirst and byline as a ruled head; prints the Greek and the King James text together; keeps quotations, headings and footnote entries from breaking across pages; prints external link addresses after their text; and sets the references in one column under a rule.
+`assets/css/print.css` loads with `media="print"` on every page. It removes the header, footer, rail, share row, series lists, reading-order band, related links, book panel and author note; sets black Garamond on white at 11pt with A4 margins and a page number ("2 / 3") at the foot of every page; shows the site's name above the head and the page's address under the byline (`.paulus-print-only`, hidden on screen in theme.css and shown in print and in the PDF sheet); sets the title and standfirst on the left, subheadings (h2, h3) unhyphenated and kept with the paragraph that follows, and the ESV notice small at the end; keeps the breadcrumb, title, standfirst and byline as a ruled head; prints the Greek and the King James text together; keeps quotations, headings and footnote entries from breaking across pages; prints external link addresses after their text; and sets the references in one column under a rule.
 
 Every article's share row has a Print button, which opens the browser's print dialog, and a Save as PDF button. The PDF button loads html2pdf.js (bundled, 0.14.0, MIT) on first use, builds an off-screen sheet from the title panel and the text, styled by the `.paulus-printsheet` rules in theme.css, and saves it as `<slug>.pdf` on A4 at two-times resolution. html2pdf.js renders through a canvas, so the PDF is an image of the page; for selectable text, the Print button with "Save as PDF" as the printer gives a text PDF. If the library fails to load, the button falls back to the print dialog. html2canvas cannot read `color-mix()`, so the sheet rules use plain colours where the screen rules use it.
 
