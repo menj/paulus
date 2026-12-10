@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.88
+Stable tag: 2.77.89
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -152,6 +152,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.89 =
+* A new Journal entry, "Did Luke leave out the ransom?", on Mark 10:45 and Luke 22:27, the speeches in Acts and the Qurʾān on forgiveness.
 
 = 2.77.88 =
 * Print and Save as PDF: the page prints with the site name above the title, the page address under the byline, page numbers ("2 / 3") at the foot, left-aligned title and standfirst, and tidier references.
@@ -419,6 +422,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.89 =
+Run Install or update under Theme Options, Content, to bring in the new Journal entry.
 
 = 2.77.88 =
 No action needed.

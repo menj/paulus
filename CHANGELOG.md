@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.89] - 2026-12-10
+
+A new Journal entry. `content_version` is 2.77.89, since a shipped text is added.
+
+### Added
+- Journal: "Did Luke leave out the ransom?" (`journal-did-luke-leave-out-the-ransom.json`). Mark 10:45 against Luke 22:27, the speeches of Acts (5:31, 3:19, 10:43), and the three passages a Christian will cite (Luke 24:46-47, Acts 20:28 with its textual variants, Luke 22:19-20 with its short text), with Āl ʿImrān 3:135 (Saheeh International). The reason for Luke's omission is stated as an inference. Tags: `acts of the apostles`, `gospels`, `atonement`, `pauline doctrine`. All quotations, and the notes on the manuscripts, are still to be checked against print.
+
 ## [2.77.88] - 2026-12-10
 
 A better print and PDF layout. `content_version` stays at 2.77.87, since no shipped text changes.
