@@ -1,7 +1,7 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.91",
+	"content_version": "2.77.92",
 	"prior_hashes": {
 		"c05-seven-doctrines.json#r77.81": "81d3fee26e13b8c732e01061f60ee054",
 		"dale-b-martin-luke-versus-paul.json#r77.80": "013a5554873013009dc7cb5cab37a02c",
@@ -2110,6 +2110,16 @@
 			"file": "journal-the-ransom-hadith-in-muslim.json",
 			"image": "met-tiberius-ring",
 			"date": "2026-12-11 09:00:00"
+		},
+		{
+			"slug": "what-no-eye-has-seen",
+			"title": "What no eye has seen",
+			"seo_title": "What no eye has seen",
+			"meta": "Paul says 'it is written'. The line is not from the Gospel of Thomas. It joins Isaiah 64:4 and 65:17, and the Muslim report is no copy.",
+			"excerpt": "Thomas, a lost Elijah apocalypse or Isaiah: where Paul found the line, how Origen and Jerome answered, and why the hadith is no copy.",
+			"file": "journal-what-no-eye-has-seen.json",
+			"image": "met-diploma",
+			"date": "2026-12-12 09:00:00"
 		}
 	],
 	"pages": [

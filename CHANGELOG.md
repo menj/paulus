@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.92] - 2026-12-12
+
+A new Journal entry. `content_version` is 2.77.92, since a shipped text is added.
+
+### Added
+- Journal: "What no eye has seen" (`journal-what-no-eye-has-seen.json`). The source of 1 Corinthians 2:9: the claim that Paul took it from the Gospel of Thomas (dating), Isaiah 64:4 and 65:17 as the source of the two halves, 1 Clement 34:8, Origen and Jerome on the Elijah apocryphon, and the Muslim report (Ṣaḥīḥ Muslim 2824a, with al-Sajdah 32:17 and al-Māʾidah 5:48) answered as no copy of Paul. Tags: `corinthians`, `old testament`, `paul and the tanakh`, `islamic tradition`. The Thomas wording and dating, the 1 Clement, Origen and Jerome references and the wording of the hadith are paraphrases and are still to be checked against print, with volume and page, before the entry is final.
+
 ## [2.77.91] - 2026-12-11
 
 A new Journal entry. `content_version` is 2.77.91, since a shipped text is added.
