@@ -1,7 +1,7 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.89",
+	"content_version": "2.77.90",
 	"prior_hashes": {
 		"c05-seven-doctrines.json#r77.81": "81d3fee26e13b8c732e01061f60ee054",
 		"dale-b-martin-luke-versus-paul.json#r77.80": "013a5554873013009dc7cb5cab37a02c",
@@ -2090,6 +2090,16 @@
 			"file": "journal-did-luke-leave-out-the-ransom.json",
 			"image": "met-inkwell-stylus",
 			"date": "2026-12-10 12:00:00"
+		},
+		{
+			"slug": "early-sources-that-skip-the-cross",
+			"title": "Early sources that skip the cross",
+			"seo_title": "Sources that skip the cross",
+			"meta": "The sayings source Q, the Letter of James and the Didache carry early Christian teaching and build nothing on an atoning death. What that does and does not show.",
+			"excerpt": "Three early sources that teach forgiveness through repentance and mercy, and what their silence on the cross does and does not prove.",
+			"file": "journal-early-sources-that-skip-the-cross.json",
+			"image": "met-papyrus-letter",
+			"date": "2026-12-10 13:00:00"
 		}
 	],
 	"pages": [

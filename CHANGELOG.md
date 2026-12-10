@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.90] - 2026-12-10
+
+A new Journal entry. `content_version` is 2.77.90, since a shipped text is added.
+
+### Added
+- Journal: "Early sources that skip the cross" (`journal-early-sources-that-skip-the-cross.json`). The reconstructed sayings source Q (labelled as a hypothesis), Luke 11:4, the Letter of James (2:24), the *Didache* (9-10 and 4:6, paraphrased), and Āl ʿImrān 3:31 (Saheeh International). Stated as an argument from silence, with what it does and does not show. Tags: `gospels`, `paul and james`, `jewish christians`, `atonement`. All quotations, and the *Didache* paraphrases and date, are still to be checked against print.
+
 ## [2.77.89] - 2026-12-10
 
 A new Journal entry. `content_version` is 2.77.89, since a shipped text is added.
