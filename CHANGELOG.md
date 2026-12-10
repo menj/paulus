@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.85] - 2026-12-10
+
+A new Journal entry. `content_version` is 2.77.85, since a shipped text is added.
+
+### Added
+- Journal: "Idol meat: Paul against Jerusalem" (`journal-idol-meat-paul-against-jerusalem.json`). The Jerusalem decree (Acts 15:29, 21:25), Paul's answer to Corinth (1 Corinthians 8:8, 10:20, 10:25), Revelation 2:14 and 2:20, the *Didache* 6:3 and Justin, *Dialogue* 35 as later witnesses, and al-Baqarah 2:173 (Saheeh International). Tags: `jerusalem council`, `paul and james`, `corinthians`, `law of moses`. The *Didache* and Justin lines are paraphrases and, with the ESV and Saheeh International quotations, are still to be checked against print.
+
 ## [2.77.84] - 2026-12-10
 
 PHP 8.4 check. `content_version` stays at 2.77.83, since no shipped text changes.
