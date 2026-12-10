@@ -2,6 +2,14 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.84] - 2026-12-10
+
+PHP 8.4 check. `content_version` stays at 2.77.83, since no shipped text changes.
+
+### Changed
+- The minimum stays PHP 8.4 (`Requires PHP: 8.4` in `style.css` and `readme.txt`; README and SSOT agree). A search of every PHP file outside `assets/vendor` found no `PHP_VERSION` or `version_compare` guard, no `function_exists` shim for a function PHP 8.4 has, no implicit nullable parameter (deprecated in 8.4), and none of the calls removed or deprecated in 8.1 to 8.4. All PHP files lint clean and the tests pass on PHP 8.3, the only PHP in this environment; they have not been run on 8.4.
+- `tests/mark-test.php`: `ReflectionMethod::setAccessible()` is dropped, since it has done nothing since PHP 8.1.
+
 ## [2.77.83] - 2026-12-08
 
 Two new Journal entries. `content_version` is 2.77.83, since shipped texts are added.
