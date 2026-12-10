@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.84
+Stable tag: 2.77.85
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -152,6 +152,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.85 =
+* A new Journal entry, "Idol meat: Paul against Jerusalem", on the council's decree, Paul's answer to Corinth, and the later witnesses.
 
 = 2.77.84 =
 * The code is checked against the PHP 8.4 minimum: no version guards, no implicit nullable parameters and no removed or deprecated calls remain. One call that does nothing since PHP 8.1 is dropped from a test.
@@ -407,6 +410,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.85 =
+Run Install or update under Theme Options, Content, to bring in the new Journal entry.
 
 = 2.77.84 =
 No action needed. The theme still requires PHP 8.4.

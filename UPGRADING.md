@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.84 to 2.77.85
+
+- Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.85 and the Journal entry "Idol meat: Paul against Jerusalem" is created, once.
+
 ### 2.77.83 to 2.77.84
 
 - Upload the whole theme folder. `content_version` stays at 2.77.83, so the sync does not run. The theme still requires PHP 8.4 or later.

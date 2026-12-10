@@ -1,7 +1,7 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.83",
+	"content_version": "2.77.85",
 	"prior_hashes": {
 		"c05-seven-doctrines.json#r77.81": "81d3fee26e13b8c732e01061f60ee054",
 		"dale-b-martin-luke-versus-paul.json#r77.80": "013a5554873013009dc7cb5cab37a02c",
@@ -2050,6 +2050,16 @@
 			"file": "journal-dying-gods-before-the-cross.json",
 			"image": "met-tiberius-ring",
 			"date": "2026-12-08 10:00:00"
+		},
+		{
+			"slug": "idol-meat-paul-against-jerusalem",
+			"title": "Idol meat: Paul against Jerusalem",
+			"seo_title": "Idol meat: Paul vs Jerusalem",
+			"meta": "Jerusalem told Gentile believers to abstain from food offered to idols. Paul told Corinth to eat from the market. Later witnesses side with Jerusalem.",
+			"excerpt": "The council's decree, Paul's answer to Corinth, and what Revelation, the Didache, Justin and the Qurʾān say of food offered to idols.",
+			"file": "journal-idol-meat-paul-against-jerusalem.json",
+			"image": "met-ring-key",
+			"date": "2026-12-10 09:00:00"
 		}
 	],
 	"pages": [
