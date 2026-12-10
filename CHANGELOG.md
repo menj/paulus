@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.91] - 2026-12-11
+
+A new Journal entry. `content_version` is 2.77.91, since a shipped text is added.
+
+### Added
+- Journal: "The ransom hadith in Muslim 2767" (`journal-the-ransom-hadith-muslim-2767.json`). The report (Abū Mūsā al-Ashʿarī, with ʿUmar ibn ʿAbd al-ʿAzīz's request for an oath) claimed by Christian writers as Islamic substitution, read against Fāṭir 35:18, al-Najm 53:38 and Āl ʿImrān 3:91 (Saheeh International) and the commentators (al-Nawawī, Qāḍī ʿIyāḍ), with four differences from the doctrine of the cross. Tags: `islamic tradition`, `atonement`, `islam and christianity`, `muslim scholars`. The wording of the hadith and the commentators' reading are paraphrases and are still to be checked against the printed texts, with volume and page, before the entry is final.
+
 ## [2.77.90] - 2026-12-10
 
 A new Journal entry. `content_version` is 2.77.90, since a shipped text is added.

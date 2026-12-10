@@ -1,7 +1,7 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.90",
+	"content_version": "2.77.91",
 	"prior_hashes": {
 		"c05-seven-doctrines.json#r77.81": "81d3fee26e13b8c732e01061f60ee054",
 		"dale-b-martin-luke-versus-paul.json#r77.80": "013a5554873013009dc7cb5cab37a02c",
@@ -2100,6 +2100,16 @@
 			"file": "journal-early-sources-that-skip-the-cross.json",
 			"image": "met-papyrus-letter",
 			"date": "2026-12-10 13:00:00"
+		},
+		{
+			"slug": "the-ransom-hadith-muslim-2767",
+			"title": "The ransom hadith in Muslim 2767",
+			"seo_title": "The ransom hadith in Muslim 2767",
+			"meta": "Christian writers cite a hadith in Sahih Muslim as Islamic substitution. Read against the Quran and the commentators, it says something else.",
+			"excerpt": "The report of a ransom on the Day of Resurrection, the verses that govern it, how the scholars read it, and four differences from the cross.",
+			"file": "journal-the-ransom-hadith-muslim-2767.json",
+			"image": "met-tiberius-ring",
+			"date": "2026-12-11 09:00:00"
 		}
 	],
 	"pages": [
