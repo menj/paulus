@@ -120,6 +120,10 @@ On a live site the first request after a version change removes the dot entries,
 
 An article shows, in order: the title panel (breadcrumb, title, standfirst, byline with the reading time, then the dates and "Last reviewed"), the share row, the text with Key takeaways above its contents tablet and one line before its third section, the references, the author note, the reading-order band, "More from" the section and `[paulus_book_teaser]`. The byline names `book_author` as it always has. No piece but the book teaser mentions the book's price or its order link, and no new piece may (`tests/article-test.php`). The FAQPage of the study questions is built only from the `paulus-questions` lists a page shows, word for word. It stays although the page shows no answers, under the owner decision of 2026-11-03 above.
 
+## Print and PDF
+
+- The printed page and the saved PDF carry the site name above the title and, on singular pages, the page address under the byline. Both come from `paulus_sc_page_hero()` in `inc/structure.php` as `.paulus-print-only` elements, hidden on screen. Page numbers ("n / N") sit at the foot of the printed page. The rules are in `assets/css/print.css`, and in `theme.css` for the sheet that `assets/js/print.js` renders to PDF.
+
 ## Tags
 
 - Every article and Journal entry has one to six tags, all lowercase, by the owner's decision of 2026-11-19. The data is `content/tags.json`; code lowercases new tags and keeps at most six (`PAULUS_MAX_TAGS`). Every tag has an entry in the glossary, so that it makes sense to the reader (the owner's decision of 2026-11-19), and is used by at least two items; a new tag needs its glossary entry in the same change. Tags are tied to the glossary (`glossary` in the same file where the names differ) and link both ways: tag page to term, term to tag page. A tag is a search phrase a reader would use, so it is a name or a short topic, never a sentence.

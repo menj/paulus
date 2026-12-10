@@ -631,6 +631,8 @@ Everything below is a plan, open to change. Each item says why it is here. An it
 
 ### Next
 
+- Check the Journal quotations against print. The entries from 2.77.82 to 2.77.92 quote or paraphrase the ESV, Saheeh International, the Didache, Justin, Plutarch, Herodotus, Livy, al-Nawawī, Origen, Jerome, 1 Clement and Thomas, and each footnote that says "check against print" waits for the owner or an editor with the volume and page.
+- Check the Print and Save as PDF layout on the live site. It was tested through Chromium with fallback fonts only; look at the theme's own fonts, the page numbers and the "References" heading, and clear the page caches first.
 - Mobile follow-ups from the 2.77.24 audit: raise the 12 to 13.6 px kickers, labels and colophon to 14 px, and reserve space on the chronology page (layout shift 0.075 at 375 px). Both change the design, so they wait for the owner.
 - Finish the move to the ESV. Articles written before 1 November 2026 still quote the King James Version beneath the Greek, and the Sources page says so. Each moves across whole, picture captions included, so no article mixes two translations. The largest are left for last: *ʿĪsā in his own words*, *The prayer ʿĪsā taught*, *Original sin*, *The Greek body and the Jewish bed* and *Justification by faith*.
 - Key takeaways for the shipped articles. The box shows only an article's own points, and none of the 56 articles in `content/manifest.json` has any yet; a `takeaways` field in the manifest, synced like the excerpt, would fill them (with `prior_hashes` and a new `content_version`).
@@ -648,6 +650,7 @@ Everything below is a plan, open to change. Each item says why it is here. An it
 
 ### Ideas
 
+- More Journal entries from the gap list: Ibn Taymiyya on Paul and Ibn Saba; Rashīd Riḍā, Jouhar and al-Qurṭubī; the Ebionites and the Pseudo-Clementines beyond what the chapters already cover; and a reply chapter built on the critics' PULL test. Each fills a question that readers raise and the site does not yet answer.
 - A pinned lead among the featured entries. The newest featured entry leads; a pinned one would need a field and a rule for when it stops leading.
 
 - Refuse `wp-admin/includes/*.php` and `wp-config.php` by address in the core-file block. `wp-config.php` holds the database password, and the error logs show bots asking for core files by address.
