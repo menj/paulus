@@ -1,573 +1,573 @@
 {
-	"_note": "Each article and Journal entry gets at most six tags, all lowercase, each used by at least two items. \"glossary\" ties a tag to the term of content/articles/glossary.json it explains.",
-	"tags": {
-		"who-was-paul-of-tarsus": [
-			"paul of tarsus",
-			"saul of tarsus",
-			"pharisees",
-			"early christianity"
-		],
-		"tarsus-and-a-persona-for-every-audience": [
-			"tarsus",
-			"paul of tarsus",
-			"hellenism",
-			"paul and the gentiles"
-		],
-		"the-roman": [
-			"roman citizenship",
-			"paul of tarsus",
-			"paul in acts",
-			"tarsus"
-		],
-		"the-citizenship-and-the-appeal-to-caesar": [
-			"roman citizenship",
-			"paul in acts",
-			"paul in prison"
-		],
-		"saul-the-persecutor": [
-			"saul of tarsus",
-			"stephen",
-			"pharisees",
-			"acts of the apostles",
-			"sadducees"
-		],
-		"the-damascus-road": [
-			"damascus road",
-			"paul conversion",
-			"acts of the apostles",
-			"saul of tarsus"
-		],
-		"the-three-accounts-compared": [
-			"damascus road",
-			"paul conversion",
-			"acts of the apostles",
-			"galatians"
-		],
-		"a-self-appointed-apostle": [
-			"false apostle",
-			"galatians",
-			"paul conversion"
-		],
-		"curses-for-dissenters": [
-			"paul and barnabas",
-			"galatians",
-			"paul and peter",
-			"false apostle",
-			"paul character"
-		],
-		"the-purse": [
-			"paul and james",
-			"corinthians",
-			"romans"
-		],
-		"a-psychological-portrait-of-paul": [
-			"paul psychology",
-			"saul of tarsus",
-			"paul conversion",
-			"paul character",
-			"stephen"
-		],
-		"ego-epilepsy-and-narcissism": [
-			"paul psychology",
-			"thorn in the flesh",
-			"paul character"
-		],
-		"the-character-of-paul": [
-			"paul character",
-			"corinthians",
-			"false apostle"
-		],
-		"women-slaves-and-caesar": [
-			"paul and women",
-			"paul and slavery",
-			"romans",
-			"paul character"
-		],
-		"the-flesh": [
-			"paul and the body",
-			"romans",
-			"corinthians",
-			"paul character",
-			"original sin"
-		],
-		"the-fruit-at-corinth": [
-			"corinthians",
-			"corinth",
-			"paul character",
-			"paul and apollos"
-		],
-		"the-measure": [
-			"paul of tarsus",
-			"false prophet",
-			"case against paul"
-		],
-		"at-the-crossroads-of-the-message": [
-			"isa ibn maryam",
-			"jesus of nazareth",
-			"gospels",
-			"pauline christology",
-			"case against paul"
-		],
-		"paul-against-the-disciples": [
-			"jerusalem council",
-			"paul and james",
-			"paul and peter",
-			"galatians"
-		],
-		"the-parting-with-barnabas": [
-			"paul and barnabas",
-			"paul and peter",
-			"antioch",
-			"galatians",
-			"jewish christians",
-			"jerusalem council"
-		],
-		"by-their-fruits": [
-			"false prophet",
-			"paul character",
-			"case against paul"
-		],
-		"them-which-say-they-are-apostles": [
-			"false apostle",
-			"ebionites",
-			"jewish christians"
-		],
-		"the-foundations-of-pauline-doctrine": [
-			"pauline doctrine",
-			"paul and the gentiles",
-			"hellenism"
-		],
-		"seven-doctrines": [
-			"pauline doctrine",
-			"trinity",
-			"atonement",
-			"justification by faith",
-			"original sin"
-		],
-		"seven-doctrines-the-law-and-the-covenant": [
-			"law of moses",
-			"new covenant",
-			"pauline doctrine",
-			"galatians",
-			"romans"
-		],
-		"the-letters-of-a-man": [
-			"letters of paul",
-			"pastoral epistles",
-			"new testament"
-		],
-		"the-greek-body-and-the-jewish-bed": [
-			"paul and the body",
-			"hellenism",
-			"pauline doctrine",
-			"resurrection",
-			"rabbinic judaism"
-		],
-		"revelation-or-borrowing": [
-			"paul conversion",
-			"resurrection",
-			"false apostle",
-			"rabbinic judaism"
-		],
-		"lord-before-the-spirit": [
-			"pauline christology",
-			"trinity",
-			"logos",
-			"philo"
-		],
-		"borrowings-from-the-rabbis": [
-			"rabbinic judaism",
-			"pharisees",
-			"gamaliel"
-		],
-		"suffering-that-atones": [
-			"atonement",
-			"pauline doctrine",
-			"corinthians"
-		],
-		"paul-and-the-new-testament": [
-			"new testament canon",
-			"letters of paul",
-			"marcion",
-			"early christianity"
-		],
-		"letters-that-contradict-themselves": [
-			"letters of paul",
-			"galatians",
-			"romans"
-		],
-		"the-gospels-and-the-new-covenant": [
-			"gospels",
-			"new covenant",
-			"law of moses"
-		],
-		"justification-by-faith": [
-			"justification by faith",
-			"philo",
-			"logos",
-			"romans"
-		],
-		"twisting-the-scriptures": [
-			"old testament",
-			"paul and the tanakh",
-			"pauline interpretation"
-		],
-		"typology": [
-			"typology",
-			"old testament",
-			"tanakh",
-			"paul and the tanakh"
-		],
-		"the-tanakh-rewritten": [
-			"tanakh",
-			"old testament",
-			"paul and the tanakh",
-			"pauline interpretation",
-			"typology"
-		],
-		"paul-the-father-of-a-new-religion": [
-			"founder of christianity",
-			"pauline christianity",
-			"early christianity",
-			"case against paul"
-		],
-		"what-the-romans-saw": [
-			"roman empire",
-			"early christianity",
-			"pauline christianity",
-			"founder of christianity"
-		],
-		"the-failed-prophet": [
-			"false prophet",
-			"second coming",
-			"case against paul",
-			"paul of tarsus"
-		],
-		"a-death-the-scriptures-never-record": [
-			"death of paul",
-			"paul in rome",
-			"paul in prison"
-		],
-		"the-religion-of-paul-today": [
-			"pauline christianity",
-			"islam and christianity",
-			"founder of christianity"
-		],
-		"malaysia-and-southeast-asia": [
-			"islam and christianity",
-			"pauline christianity",
-			"case against paul"
-		],
-		"james-the-brother": [
-			"paul and james",
-			"jewish christians",
-			"isa ibn maryam"
-		],
-		"the-first-witnesses": [
-			"ebionites",
-			"jewish christians",
-			"early christianity",
-			"paul and james",
-			"case against paul"
-		],
-		"the-quran-as-witness": [
-			"quran",
-			"injil",
-			"isa ibn maryam",
-			"islam and paul",
-			"case against paul"
-		],
-		"the-injil-and-the-letters": [
-			"injil",
-			"quran",
-			"letters of paul",
-			"islam and paul",
-			"new testament"
-		],
-		"paul-in-the-islamic-tradition": [
-			"islam and paul",
-			"islamic tradition",
-			"isa ibn maryam",
-			"ya sin",
-			"tafsir"
-		],
-		"pauls-own-titles": [
-			"islam and paul",
-			"tafsir",
-			"ya sin",
-			"islamic tradition"
-		],
-		"the-early-islamic-record": [
-			"islamic tradition",
-			"islam and paul",
-			"early islam",
-			"tafsir"
-		],
-		"from-khushaysh-to-al-shahrastani": [
-			"islamic tradition",
-			"islam and paul",
-			"muslim scholars",
-			"early islam"
-		],
-		"ibn-hazm-and-al-thalabi": [
-			"muslim scholars",
-			"islamic tradition",
-			"islam and paul",
-			"tafsir"
-		],
-		"modern-voices-from-al-kairanawi-to-akhtar": [
-			"muslim scholars",
-			"islam and paul",
-			"islamic tradition"
-		],
-		"the-hostile-witnesses": [
-			"case against paul",
-			"jewish christians",
-			"ebionites",
-			"early christianity"
-		],
-		"an-epistle-to-the-churches-of-paul": [
-			"pauline christianity",
-			"case against paul",
-			"islam and christianity"
-		],
-		"dale-b-martin-notes-published": [
-			"paul in acts",
-			"acts of the apostles",
-			"letters of paul"
-		],
-		"how-apostle-of-doom-began": [
-			"case against paul",
-			"islam and paul",
-			"paul of tarsus"
-		],
-		"did-paul-ever-meet-jesus": [
-			"paul and jesus",
-			"damascus road",
-			"paul conversion",
-			"gospels"
-		],
-		"paul-and-apollos": [
-			"paul and apollos",
-			"corinthians",
-			"corinth"
-		],
-		"paul-and-barnabas-at-lystra": [
-			"paul and barnabas",
-			"acts of the apostles",
-			"hellenism"
-		],
-		"was-paul-a-pharisee-or-a-sadducee": [
-			"pharisees",
-			"sadducees",
-			"saul of tarsus",
-			"acts of the apostles"
-		],
-		"paul-in-prison": [
-			"paul in prison",
-			"paul in rome",
-			"acts of the apostles"
-		],
-		"did-paul-call-jesus-god": [
-			"pauline christology",
-			"trinity",
-			"pastoral epistles",
-			"letters of paul"
-		],
-		"what-paul-never-said-about-jesus": [
-			"paul and jesus",
-			"jesus of nazareth",
-			"letters of paul",
-			"gospels"
-		],
-		"paul-on-holy-days": [
-			"law of moses",
-			"galatians",
-			"letters of paul"
-		],
-		"did-paul-study-under-gamaliel": [
-			"gamaliel",
-			"pharisees",
-			"saul of tarsus",
-			"acts of the apostles"
-		],
-		"did-paul-reach-spain": [
-			"death of paul",
-			"paul in rome",
-			"romans"
-		],
-		"women-paul-greeted": [
-			"paul and women",
-			"romans",
-			"letters of paul"
-		],
-		"did-rome-ban-other-gospels": [
-			"roman empire",
-			"new testament canon",
-			"gospels",
-			"early christianity"
-		],
-		"did-marcion-make-the-first-new-testament": [
-			"marcion",
-			"new testament canon",
-			"letters of paul",
-			"early christianity",
-			"gospels"
-		],
-		"thirteen-letters-or-fourteen": [
-			"letters of paul",
-			"pastoral epistles",
-			"new testament"
-		],
-		"born-of-a-woman": [
-			"isa ibn maryam",
-			"galatians",
-			"letters of paul"
-		],
-		"pauls-thorn-in-the-flesh": [
-			"thorn in the flesh",
-			"corinthians",
-			"paul psychology"
-		],
-		"damascus-road-three-versions": [
-			"damascus road",
-			"paul conversion",
-			"acts of the apostles",
-			"galatians"
-		],
-		"peter-against-paul-at-antioch": [
-			"paul and peter",
-			"antioch",
-			"galatians",
-			"jewish christians",
-			"jerusalem council"
-		],
-		"paul-and-the-return-that-failed": [
-			"second coming",
-			"false prophet",
-			"letters of paul"
-		],
-		"paul-onesimus-and-slavery": [
-			"paul and slavery",
-			"letters of paul",
-			"paul in prison"
-		],
-		"was-paul-a-roman-citizen": [
-			"roman citizenship",
-			"paul in acts",
-			"paul of tarsus",
-			"acts of the apostles"
-		],
-		"the-three-wishes": [
-			"second coming",
-			"islam and paul",
-			"case against paul",
-			"paul and jesus"
-		],
-		"who-was-lying-at-antioch": [
-			"paul and peter",
-			"antioch",
-			"galatians",
-			"paul character"
-		],
-		"the-ransom-hadith-in-muslim": [
-			"islamic tradition",
-			"atonement",
-			"islam and christianity",
-			"muslim scholars"
-		],
-		"early-sources-that-skip-the-cross": [
-			"gospels",
-			"paul and james",
-			"jewish christians",
-			"atonement"
-		],
-		"did-luke-leave-out-the-ransom": [
-			"acts of the apostles",
-			"gospels",
-			"atonement",
-			"pauline doctrine"
-		],
-		"the-scapegoat-was-not-sacrificed": [
-			"atonement",
-			"law of moses",
-			"old testament",
-			"pauline doctrine"
-		],
-		"did-isa-make-all-foods-clean": [
-			"law of moses",
-			"paul and peter",
-			"gospels",
-			"isa ibn maryam"
-		],
-		"idol-meat-paul-against-jerusalem": [
-			"jerusalem council",
-			"paul and james",
-			"corinthians",
-			"law of moses"
-		],
-		"was-paul-a-henotheist": [
-			"pauline christology",
-			"paul and jesus",
-			"corinthians",
-			"trinity"
-		],
-		"dying-gods-before-the-cross": [
-			"hellenism",
-			"pauline doctrine",
-			"paul and jesus",
-			"resurrection"
-		],
-		"forgiveness-without-a-sacrifice": [
-			"atonement",
-			"original sin",
-			"isa ibn maryam",
-			"pauline doctrine"
-		],
-		"what-no-eye-has-seen": [
-			"corinthians",
-			"old testament",
-			"paul and the tanakh",
-			"islamic tradition"
-		]
-	},
-	"glossary": {
-		"antioch": "Antioch",
-		"gamaliel": "Gamaliel",
-		"jerusalem council": "Jerusalem Council",
-		"jesus of nazareth": "Jesus of Nazareth",
-		"logos": "Logos",
-		"original sin": "Original sin",
-		"sadducees": "Sadducees",
-		"saul of tarsus": "Saul of Tarsus",
-		"stephen": "Stephen",
-		"tarsus": "Tarsus",
-		"trinity": "Trinity",
-		"typology": "Typology",
-		"pharisees": "Pharisees",
-		"paul of tarsus": "Paul (Saul of Tarsus)",
-		"paul and barnabas": "Barnabas",
-		"paul and peter": "Peter (Cephas)",
-		"pauline doctrine": "Paulinism",
-		"pauline christology": "Christology",
-		"philo": "Philo of Alexandria",
-		"corinth": "Corinth",
-		"damascus road": "Damascus",
-		"isa ibn maryam": "ʿĪsā al-Masīḥ",
-		"injil": "Injīl",
-		"paul and the gentiles": "Gentile",
-		"hellenism": "Hellenism",
-		"rabbinic judaism": "Talmud",
-		"law of moses": "Torah",
-		"ebionites": "Urgemeinde",
-		"jewish christians": "Urgemeinde",
-		"pauline christianity": "Paulinism",
-		"paul character": "Paul's character",
-		"paul conversion": "Paul's conversion",
-		"paul in rome": "Paul in Rome",
-		"paul psychology": "Paul's psychology",
-		"quran": "Qurʾān",
-		"tafsir": "Tafsīr",
-		"ya sin": "Yā Sīn"
-	}
+ "_note": "Each article and Journal entry gets at most six tags, all lowercase, each used by at least two items. \"glossary\" ties a tag to the term of content/articles/glossary.json it explains.",
+ "tags": {
+  "who-was-paul-of-tarsus": [
+   "paul of tarsus",
+   "saul of tarsus",
+   "pharisees",
+   "early christianity"
+  ],
+  "tarsus-and-a-persona-for-every-audience": [
+   "tarsus",
+   "paul of tarsus",
+   "hellenism",
+   "paul and the gentiles"
+  ],
+  "the-roman": [
+   "roman citizenship",
+   "paul of tarsus",
+   "paul in acts",
+   "tarsus"
+  ],
+  "the-citizenship-and-the-appeal-to-caesar": [
+   "roman citizenship",
+   "paul in acts",
+   "paul in prison"
+  ],
+  "saul-the-persecutor": [
+   "saul of tarsus",
+   "stephen",
+   "pharisees",
+   "acts of the apostles",
+   "sadducees"
+  ],
+  "the-damascus-road": [
+   "damascus road",
+   "paul conversion",
+   "acts of the apostles",
+   "saul of tarsus"
+  ],
+  "the-three-accounts-compared": [
+   "damascus road",
+   "paul conversion",
+   "acts of the apostles",
+   "galatians"
+  ],
+  "a-self-appointed-apostle": [
+   "false apostle",
+   "galatians",
+   "paul conversion"
+  ],
+  "curses-for-dissenters": [
+   "paul and barnabas",
+   "galatians",
+   "paul and peter",
+   "false apostle",
+   "paul character"
+  ],
+  "the-purse": [
+   "paul and james",
+   "corinthians",
+   "romans"
+  ],
+  "a-psychological-portrait-of-paul": [
+   "paul psychology",
+   "saul of tarsus",
+   "paul conversion",
+   "paul character",
+   "stephen"
+  ],
+  "ego-epilepsy-and-narcissism": [
+   "paul psychology",
+   "thorn in the flesh",
+   "paul character"
+  ],
+  "the-character-of-paul": [
+   "paul character",
+   "corinthians",
+   "false apostle"
+  ],
+  "women-slaves-and-caesar": [
+   "paul and women",
+   "paul and slavery",
+   "romans",
+   "paul character"
+  ],
+  "the-flesh": [
+   "paul and the body",
+   "romans",
+   "corinthians",
+   "paul character",
+   "original sin"
+  ],
+  "the-fruit-at-corinth": [
+   "corinthians",
+   "corinth",
+   "paul character",
+   "paul and apollos"
+  ],
+  "the-measure": [
+   "paul of tarsus",
+   "false prophet",
+   "case against paul"
+  ],
+  "at-the-crossroads-of-the-message": [
+   "isa ibn maryam",
+   "jesus of nazareth",
+   "gospels",
+   "pauline christology",
+   "case against paul"
+  ],
+  "paul-against-the-disciples": [
+   "jerusalem council",
+   "paul and james",
+   "paul and peter",
+   "galatians"
+  ],
+  "the-parting-with-barnabas": [
+   "paul and barnabas",
+   "paul and peter",
+   "antioch",
+   "galatians",
+   "jewish christians",
+   "jerusalem council"
+  ],
+  "by-their-fruits": [
+   "false prophet",
+   "paul character",
+   "case against paul"
+  ],
+  "them-which-say-they-are-apostles": [
+   "false apostle",
+   "ebionites",
+   "jewish christians"
+  ],
+  "the-foundations-of-pauline-doctrine": [
+   "pauline doctrine",
+   "paul and the gentiles",
+   "hellenism"
+  ],
+  "seven-doctrines": [
+   "pauline doctrine",
+   "trinity",
+   "atonement",
+   "justification by faith",
+   "original sin"
+  ],
+  "seven-doctrines-the-law-and-the-covenant": [
+   "law of moses",
+   "new covenant",
+   "pauline doctrine",
+   "galatians",
+   "romans"
+  ],
+  "the-letters-of-a-man": [
+   "letters of paul",
+   "pastoral epistles",
+   "new testament"
+  ],
+  "the-greek-body-and-the-jewish-bed": [
+   "paul and the body",
+   "hellenism",
+   "pauline doctrine",
+   "resurrection",
+   "rabbinic judaism"
+  ],
+  "revelation-or-borrowing": [
+   "paul conversion",
+   "resurrection",
+   "false apostle",
+   "rabbinic judaism"
+  ],
+  "lord-before-the-spirit": [
+   "pauline christology",
+   "trinity",
+   "logos",
+   "philo"
+  ],
+  "borrowings-from-the-rabbis": [
+   "rabbinic judaism",
+   "pharisees",
+   "gamaliel"
+  ],
+  "suffering-that-atones": [
+   "atonement",
+   "pauline doctrine",
+   "corinthians"
+  ],
+  "paul-and-the-new-testament": [
+   "new testament canon",
+   "letters of paul",
+   "marcion",
+   "early christianity"
+  ],
+  "letters-that-contradict-themselves": [
+   "letters of paul",
+   "galatians",
+   "romans"
+  ],
+  "the-gospels-and-the-new-covenant": [
+   "gospels",
+   "new covenant",
+   "law of moses"
+  ],
+  "justification-by-faith": [
+   "justification by faith",
+   "philo",
+   "logos",
+   "romans"
+  ],
+  "twisting-the-scriptures": [
+   "old testament",
+   "paul and the tanakh",
+   "pauline interpretation"
+  ],
+  "typology": [
+   "typology",
+   "old testament",
+   "tanakh",
+   "paul and the tanakh"
+  ],
+  "the-tanakh-rewritten": [
+   "tanakh",
+   "old testament",
+   "paul and the tanakh",
+   "pauline interpretation",
+   "typology"
+  ],
+  "paul-the-father-of-a-new-religion": [
+   "founder of christianity",
+   "pauline christianity",
+   "early christianity",
+   "case against paul"
+  ],
+  "what-the-romans-saw": [
+   "roman empire",
+   "early christianity",
+   "pauline christianity",
+   "founder of christianity"
+  ],
+  "the-failed-prophet": [
+   "false prophet",
+   "second coming",
+   "case against paul",
+   "paul of tarsus"
+  ],
+  "a-death-the-scriptures-never-record": [
+   "death of paul",
+   "paul in rome",
+   "paul in prison"
+  ],
+  "the-religion-of-paul-today": [
+   "pauline christianity",
+   "islam and christianity",
+   "founder of christianity"
+  ],
+  "malaysia-and-southeast-asia": [
+   "islam and christianity",
+   "pauline christianity",
+   "case against paul"
+  ],
+  "james-the-brother": [
+   "paul and james",
+   "jewish christians",
+   "isa ibn maryam"
+  ],
+  "the-first-witnesses": [
+   "ebionites",
+   "jewish christians",
+   "early christianity",
+   "paul and james",
+   "case against paul"
+  ],
+  "the-quran-as-witness": [
+   "quran",
+   "injil",
+   "isa ibn maryam",
+   "islam and paul",
+   "case against paul"
+  ],
+  "the-injil-and-the-letters": [
+   "injil",
+   "quran",
+   "letters of paul",
+   "islam and paul",
+   "new testament"
+  ],
+  "paul-in-the-islamic-tradition": [
+   "islam and paul",
+   "islamic tradition",
+   "isa ibn maryam",
+   "ya sin",
+   "tafsir"
+  ],
+  "pauls-own-titles": [
+   "islam and paul",
+   "tafsir",
+   "ya sin",
+   "islamic tradition"
+  ],
+  "the-early-islamic-record": [
+   "islamic tradition",
+   "islam and paul",
+   "early islam",
+   "tafsir"
+  ],
+  "from-khushaysh-to-al-shahrastani": [
+   "islamic tradition",
+   "islam and paul",
+   "muslim scholars",
+   "early islam"
+  ],
+  "ibn-hazm-and-al-thalabi": [
+   "muslim scholars",
+   "islamic tradition",
+   "islam and paul",
+   "tafsir"
+  ],
+  "modern-voices-from-al-kairanawi-to-akhtar": [
+   "muslim scholars",
+   "islam and paul",
+   "islamic tradition"
+  ],
+  "the-hostile-witnesses": [
+   "case against paul",
+   "jewish christians",
+   "ebionites",
+   "early christianity"
+  ],
+  "an-epistle-to-the-churches-of-paul": [
+   "pauline christianity",
+   "case against paul",
+   "islam and christianity"
+  ],
+  "dale-b-martin-notes-published": [
+   "paul in acts",
+   "acts of the apostles",
+   "letters of paul"
+  ],
+  "how-apostle-of-doom-began": [
+   "case against paul",
+   "islam and paul",
+   "paul of tarsus"
+  ],
+  "did-paul-ever-meet-jesus": [
+   "paul and jesus",
+   "damascus road",
+   "paul conversion",
+   "gospels"
+  ],
+  "paul-and-apollos": [
+   "paul and apollos",
+   "corinthians",
+   "corinth"
+  ],
+  "paul-and-barnabas-at-lystra": [
+   "paul and barnabas",
+   "acts of the apostles",
+   "hellenism"
+  ],
+  "was-paul-a-pharisee-or-a-sadducee": [
+   "pharisees",
+   "sadducees",
+   "saul of tarsus",
+   "acts of the apostles"
+  ],
+  "paul-in-prison": [
+   "paul in prison",
+   "paul in rome",
+   "acts of the apostles"
+  ],
+  "did-paul-call-jesus-god": [
+   "pauline christology",
+   "trinity",
+   "pastoral epistles",
+   "letters of paul"
+  ],
+  "what-paul-never-said-about-jesus": [
+   "paul and jesus",
+   "jesus of nazareth",
+   "letters of paul",
+   "gospels"
+  ],
+  "paul-on-holy-days": [
+   "law of moses",
+   "galatians",
+   "letters of paul"
+  ],
+  "did-paul-study-under-gamaliel": [
+   "gamaliel",
+   "pharisees",
+   "saul of tarsus",
+   "acts of the apostles"
+  ],
+  "did-paul-reach-spain": [
+   "death of paul",
+   "paul in rome",
+   "romans"
+  ],
+  "women-paul-greeted": [
+   "paul and women",
+   "romans",
+   "letters of paul"
+  ],
+  "did-rome-ban-other-gospels": [
+   "roman empire",
+   "new testament canon",
+   "gospels",
+   "early christianity"
+  ],
+  "did-marcion-make-the-first-new-testament": [
+   "marcion",
+   "new testament canon",
+   "letters of paul",
+   "early christianity",
+   "gospels"
+  ],
+  "thirteen-letters-or-fourteen": [
+   "letters of paul",
+   "pastoral epistles",
+   "new testament"
+  ],
+  "born-of-a-woman": [
+   "isa ibn maryam",
+   "galatians",
+   "letters of paul"
+  ],
+  "pauls-thorn-in-the-flesh": [
+   "thorn in the flesh",
+   "corinthians",
+   "paul psychology"
+  ],
+  "damascus-road-three-versions": [
+   "damascus road",
+   "paul conversion",
+   "acts of the apostles",
+   "galatians"
+  ],
+  "peter-against-paul-at-antioch": [
+   "paul and peter",
+   "antioch",
+   "galatians",
+   "jewish christians",
+   "jerusalem council"
+  ],
+  "paul-and-the-return-that-failed": [
+   "second coming",
+   "false prophet",
+   "letters of paul"
+  ],
+  "paul-onesimus-and-slavery": [
+   "paul and slavery",
+   "letters of paul",
+   "paul in prison"
+  ],
+  "was-paul-a-roman-citizen": [
+   "roman citizenship",
+   "paul in acts",
+   "paul of tarsus",
+   "acts of the apostles"
+  ],
+  "the-three-wishes": [
+   "second coming",
+   "islam and paul",
+   "case against paul",
+   "paul and jesus"
+  ],
+  "who-was-lying-at-antioch": [
+   "paul and peter",
+   "antioch",
+   "galatians",
+   "paul character"
+  ],
+  "the-ransom-hadith-in-muslim": [
+   "islamic tradition",
+   "atonement",
+   "islam and christianity",
+   "muslim scholars"
+  ],
+  "early-sources-that-skip-the-cross": [
+   "gospels",
+   "paul and james",
+   "jewish christians",
+   "atonement"
+  ],
+  "did-luke-leave-out-the-ransom": [
+   "acts of the apostles",
+   "gospels",
+   "atonement",
+   "pauline doctrine"
+  ],
+  "the-scapegoat-was-not-sacrificed": [
+   "atonement",
+   "law of moses",
+   "old testament",
+   "pauline doctrine"
+  ],
+  "did-isa-make-all-foods-clean": [
+   "law of moses",
+   "paul and peter",
+   "gospels",
+   "isa ibn maryam"
+  ],
+  "idol-meat-paul-against-jerusalem": [
+   "jerusalem council",
+   "paul and james",
+   "corinthians",
+   "law of moses"
+  ],
+  "was-paul-a-henotheist": [
+   "pauline christology",
+   "paul and jesus",
+   "corinthians",
+   "trinity"
+  ],
+  "dying-gods-before-the-cross": [
+   "hellenism",
+   "pauline doctrine",
+   "paul and jesus",
+   "resurrection"
+  ],
+  "forgiveness-without-a-sacrifice": [
+   "atonement",
+   "original sin",
+   "isa ibn maryam",
+   "pauline doctrine"
+  ],
+  "what-no-eye-has-seen": [
+   "corinthians",
+   "old testament",
+   "paul and the tanakh",
+   "islamic tradition"
+  ]
+ },
+ "glossary": {
+  "antioch": "Antioch",
+  "gamaliel": "Gamaliel",
+  "jerusalem council": "Jerusalem Council",
+  "jesus of nazareth": "Jesus of Nazareth",
+  "logos": "Logos",
+  "original sin": "Original sin",
+  "sadducees": "Sadducees",
+  "saul of tarsus": "Saul of Tarsus",
+  "stephen": "Stephen",
+  "tarsus": "Tarsus",
+  "trinity": "Trinity",
+  "typology": "Typology",
+  "pharisees": "Pharisees",
+  "paul of tarsus": "Paul (Saul of Tarsus)",
+  "paul and barnabas": "Barnabas",
+  "paul and peter": "Peter (Cephas)",
+  "pauline doctrine": "Paulinism",
+  "pauline christology": "Christology",
+  "philo": "Philo of Alexandria",
+  "corinth": "Corinth",
+  "damascus road": "Damascus",
+  "isa ibn maryam": "ʿĪsā al-Masīḥ",
+  "injil": "Injīl",
+  "paul and the gentiles": "Gentile",
+  "hellenism": "Hellenism",
+  "rabbinic judaism": "Talmud",
+  "law of moses": "Torah",
+  "ebionites": "Urgemeinde",
+  "jewish christians": "Urgemeinde",
+  "pauline christianity": "Paulinism",
+  "paul character": "Paul's character",
+  "paul conversion": "Paul's conversion",
+  "paul in rome": "Paul in Rome",
+  "paul psychology": "Paul's psychology",
+  "quran": "Qurʾān",
+  "tafsir": "Tafsīr",
+  "ya sin": "Yā Sīn"
+ }
 }
