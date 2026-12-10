@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.87] - 2026-12-10
+
+A new Journal entry. `content_version` is 2.77.87, since a shipped text is added.
+
+### Added
+- Journal: "The scapegoat was not sacrificed" (`journal-the-scapegoat-was-not-sacrificed.json`). Leviticus 16:8-22 (the live goat sent out, the lot for Azazel), the other goat's blood for the sanctuary (16:15-16), the flour offering of 5:11-13, Hebrews 9:22's "almost", Deuteronomy 24:16 and Ezekiel 18:20, Leviticus 18:21 and Jeremiah 7:31 against human sacrifice, Genesis 22:12, al-Ṣāffāt 37:107 and al-Najm 53:38 (Saheeh International), and Paul's Galatians 3:13 and 2 Corinthians 5:21. Tags: `atonement`, `law of moses`, `old testament`, `pauline doctrine`. All quotations, and the statement that Paul's letters do not name the scapegoat, are still to be checked against print.
+
 ## [2.77.86] - 2026-12-10
 
 A new Journal entry. `content_version` is 2.77.86, since a shipped text is added.
