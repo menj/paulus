@@ -49,6 +49,14 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.87 to 2.77.88
+
+- Upload the whole theme folder. `content_version` stays at 2.77.87, so the sync does not run. Clear any page cache so the new print rules are served.
+
+### 2.77.86 to 2.77.87
+
+- Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.87 and the Journal entry "The scapegoat was not sacrificed" is created, once.
+
 ### 2.77.85 to 2.77.86
 
 - Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.86 and the Journal entry "Did ʿĪsā make all foods clean?" is created, once.

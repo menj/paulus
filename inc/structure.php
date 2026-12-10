@@ -1108,6 +1108,8 @@ function paulus_sc_page_hero() {
 		$meta .= '<li' . ( $last ? ' aria-current="page"' : '' ) . '>' . $text . '</li>';
 	}
 	$meta .= '</ol></nav>';
+	// Print and PDF only (hidden on screen in theme.css): the site's name above the head.
+	$meta  = '<p class="paulus-print-only paulus-print-masthead">' . esc_html( get_bloginfo( 'name' ) ) . '</p>' . $meta;
 
 	// A region named by its title: the panel sits between the header and
 	// <main>, and its content must belong to a landmark.
@@ -1163,6 +1165,10 @@ function paulus_sc_page_hero() {
 				: '<li><a href="' . esc_url( get_permalink( $p ) ) . '"><span class="paulus-hero-panel__part-n">' . esc_html( $n ) . '</span> ' . esc_html( get_the_title( $p ) ) . '</a></li>';
 		}
 		$out .= '</ol></nav>';
+	}
+	// Print and PDF only: where the text was printed from.
+	if ( is_singular() ) {
+		$out .= '<p class="paulus-print-only paulus-print-source">' . esc_html( rawurldecode( (string) get_permalink() ) ) . '</p>';
 	}
 	return $out . '</div></div>';
 }
