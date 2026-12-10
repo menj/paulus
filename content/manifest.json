@@ -1,7 +1,7 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.85",
+	"content_version": "2.77.86",
 	"prior_hashes": {
 		"c05-seven-doctrines.json#r77.81": "81d3fee26e13b8c732e01061f60ee054",
 		"dale-b-martin-luke-versus-paul.json#r77.80": "013a5554873013009dc7cb5cab37a02c",
@@ -2060,6 +2060,16 @@
 			"file": "journal-idol-meat-paul-against-jerusalem.json",
 			"image": "met-ring-key",
 			"date": "2026-12-10 09:00:00"
+		},
+		{
+			"slug": "did-isa-make-all-foods-clean",
+			"title": "Did ʿĪsā make all foods clean?",
+			"seo_title": "Did ʿĪsā make all foods clean?",
+			"meta": "Mark 7:19 says he declared all foods clean. The line is the evangelist's comment, Matthew leaves it out, and Peter had never eaten unclean food.",
+			"excerpt": "The bracketed line in Mark 7:19, Matthew's version of the same saying, and what Peter and the Jerusalem church did afterwards.",
+			"file": "journal-did-isa-make-all-foods-clean.json",
+			"image": "photo-carpenters-tools",
+			"date": "2026-12-10 10:00:00"
 		}
 	],
 	"pages": [

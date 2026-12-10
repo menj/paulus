@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.86] - 2026-12-10
+
+A new Journal entry. `content_version` is 2.77.86, since a shipped text is added.
+
+### Added
+- Journal: "Did ʿĪsā make all foods clean?" (`journal-did-isa-make-all-foods-clean.json`). Mark 7:19 as the evangelist's own comment, Matthew 15:17-20 without it, Matthew 5:17-18, Peter in Acts 10:14, the decree of Acts 15:29, Paul in Romans 14:14, the King James reading of the Greek participle, and Āl ʿImrān 3:50 (Saheeh International). Tags: `law of moses`, `paul and peter`, `gospels`, `isa ibn maryam`. All quotations, and the note on the Greek manuscripts, are still to be checked against print.
+
 ## [2.77.85] - 2026-12-10
 
 A new Journal entry. `content_version` is 2.77.85, since a shipped text is added.
