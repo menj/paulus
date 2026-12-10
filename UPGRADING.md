@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.89 to 2.77.90
+
+- Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.90 and the Journal entry "Early sources that skip the cross" is created, once.
+
 ### 2.77.88 to 2.77.89
 
 - Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.89 and the Journal entry "Did Luke leave out the ransom?" is created, once.
