@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.94 to 2.77.95
+
+- Upload the whole theme folder. `content_version` stays at 2.77.94, so the sync does not run. Bible references link to The Bible Exposed from the first page view; to switch them off, or to point them at another address, use Theme Options, Contextual links. A page cache needs clearing so that cached pages show the links.
+
 ### 2.77.93 to 2.77.94
 
 - Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.94 and the chapter "Modern voices, from al-Kairanawī to Shabbir Akhtar" takes its corrected notes. A copy edited by hand is left alone.

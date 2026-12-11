@@ -1,6 +1,6 @@
 # Paulus: single source of truth
 
-Version 2.77.94. This file holds the fixed facts of the theme and the rules every change follows.
+Version 2.77.95. This file holds the fixed facts of the theme and the rules every change follows.
 
 It settles any disagreement between documents on a matter of fact. Where a document and the code or a data file of record disagree, the code or data file is right and the document is fixed, as `README.md`, "Where each fact lives", says. `.claude/FARUQI.md` holds the principle these facts serve; if the two ever pull apart, stop and ask the owner.
 
@@ -51,6 +51,7 @@ Recorded in `CHANGELOG.md` under 2.69.0 (2026-11-03), word for word:
 Other decisions recorded in `README.md` and `LICENSES.md`:
 
 - 2026-10-26: serve a WOFF2 conversion of the KFGQPC HAFS Uthmanic Script, accepting that its licence forbids modifying the font.
+- 2026-12-11: the site links Bible references to The Bible Exposed (https://thebible.exposed), the author's reading site for Scripture (`README.md`, Bible links).
 - 2026-11-01: the English Standard Version is the standard English translation of Scripture, declared on the Sources page. Articles written earlier move across in stages (`README.md`, Editorial conventions, Translation). The owner stated on 2026-11-01 that he holds the licence and permission for it.
 - The header menu carries none of the four pages under The Precedent.
 
@@ -146,6 +147,7 @@ An article shows, in order: the title panel (breadcrumb, title, standfirst, byli
 | `.htaccess` markers | `Block xmlrpc.php`, `Paulus: deny direct core files`, `Paulus maintenance` |
 | Files in wp-content | `paulus-errors/`, `paulus-error-page.css`, `paulus-maintenance.html`, `paulus-incidents.log.php` |
 | Maintenance flag | `.paulus-maintenance` in the site's folder |
+| CSS class and options for Bible links | `paulus-bible-link` on every one; the options `bible_links` and `bible_links_base` (`inc/bible-links.php`); the address form `<base>/bible/<book>/<chapter>/#v<verse>` is the one thebible.exposed serves |
 | CSS classes for contextual links | `paulus-ctx-link` on every one, and `paulus-ctx-link--sister` as well on a link to another site (`inc/links.php`); custom CSS targets these |
 
 ## Contributor rules

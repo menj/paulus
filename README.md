@@ -6,7 +6,7 @@ The theme for **Apostle of Doom**, a Twenty Twenty-Five child theme for a site p
 
 | Item | Value |
 | --- | --- |
-| Version | 2.77.94 (`style.css`; `PAULUS_VERSION` reads it) |
+| Version | 2.77.95 (`style.css`; `PAULUS_VERSION` reads it) |
 | Content version | 2.77.94 (`content/manifest.json`) |
 | Parent | Twenty Twenty-Five 1.5 or later, which must stay installed |
 | WordPress | 6.7 or later, tested up to 7.0 |
@@ -22,7 +22,7 @@ WordPress 6.7 or later, PHP 8.4 or later, and the Twenty Twenty-Five parent them
 
 ## Installation
 
-1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.94) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
+1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.95) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
 2. Select **Install site content** from the prompt shown on the dashboard and, to administrators, on the front page (the same button is under Appearance, Theme Options, Content). This creates the sections, articles, pages, menus, featured images and site icon, and sets word-based permalinks if they are still plain.
 3. Review the Book and Publisher tabs. The order link points to the book's page at Langgam Fikir by default; clear it and the button emails the publisher instead.
 4. On later updates, upload the new zip and open any page as an administrator; the structure brings itself up to date. Read UPGRADING.md first: it lists what an update changes on a live site and what it leaves to you.
@@ -75,7 +75,7 @@ Running the installer again is safe. It leaves existing text alone, moves articl
 | Login | The portrait in the login page's medallion, a logo image address in its place, the tagline, the Greek inscription, application passwords (off by default; option `login_app_passwords`) and the security headers (on by default; `security_headers`). See The login page |
 | Security | Turn off XML-RPC, allow REST changes only from a logged-in browser, hide the user list from visitors (`sec_hide_authors`, on), hold suspected gambling spam as Pending, and answer 410 Gone on the address of removed spam. Below them: the spam scan and the security log |
 | Maintenance | Maintenance mode (the file `.paulus-maintenance`; option `maintenance_mode`) and the email when new fatal errors appear (on; `error_alerts`). See Maintenance and the error watch |
-| Contextual links | Links from the first mention of a subject to the page that treats it: a switch and a limit for links to this site (0 to 15) and to other sites (0 to 10), more phrases as `phrase \| address`, and slugs that never get links. See Links in the text |
+| Contextual links | Links from the first mention of a subject to the page that treats it: a switch and a limit for links to this site (0 to 15) and to other sites (0 to 10), more phrases as `phrase \| address`, and slugs that never get links. See Links in the text The same tab holds the switch for Bible reference links (`bible_links`) and the address of The Bible Exposed (`bible_links_base`). |
 | Journal | The Journal's title, introduction and search description, and the lead and list: category tabs, arrows and motion, an accent colour (`ll_tabs`, `ll_motion`, `ll_accent`; filters `paulus_lead_list_show_tabs`, `paulus_lead_list_motion`, `paulus_lead_list_accent`) |
 | Front page | Search title (shown before "\| Apostle of Doom", up to 32 characters), meta description, kicker, heading, subheading, introduction, hero image, footer description and footer badges (links and images) |
 | Content | Site structure installer, with the structure version on the site beside the one shipped |
@@ -99,7 +99,7 @@ paulus/
   dropins/        the maintenance, database-error and PHP-error pages, copied into wp-content (see Error pages)
   UPGRADING.md    what each update changes on a live site, and what it leaves to you
   content/        manifest.json, images.json (image titles, alt text and figure credits), articles/ (the texts the installer writes); all JSON, read and never executed
-  inc/            defaults, options-fields and options-render, shortcodes, structure, importer, dev-files (the development files clean-up), redirects (every 301, through Rank Math's Redirections when it is on), seo, schema-deep (structured data), figures (church photographs and their credits), media, journal, lead-list (the featured block at the head of the Journal), justify (justified text), contextual-links (in-text links to approved sites, set under Appearance, Contextual Links), quran-text (re-encodes Quranic verses for the Uthmanic face as they render), cite (citation boxes and exports, files in `inc/cite/`), mark (the end mark, files in `inc/mark/`), hreflang (hreflang tags, files in `inc/hreflang/`), forms (the form editor and mail, files in `inc/forms/`), consent (the consent API, files in `inc/consent/`), wiki-card (Wikipedia cards, files in `inc/wiki-card/`), tags (the six lowercase tags of each item, tied to the glossary, `content/tags.json`), plugin-retire (switches off a plugin the theme has taken over), dashboard, links (contextual links in the text), unlist, search-permalinks, hide-login, login, dropins (error pages), honorific (calligraphy after ʿĪsā's name), search (header search, results), article (dates, Key takeaways, the mid-article next step, the study questions' FAQPage), hardening (the user list hidden from visitors)
+  inc/            defaults, options-fields and options-render, shortcodes, structure, importer, dev-files (the development files clean-up), redirects (every 301, through Rank Math's Redirections when it is on), seo, schema-deep (structured data), figures (church photographs and their credits), media, journal, lead-list (the featured block at the head of the Journal), justify (justified text), contextual-links (in-text links to approved sites, set under Appearance, Contextual Links), quran-text (re-encodes Quranic verses for the Uthmanic face as they render), cite (citation boxes and exports, files in `inc/cite/`), mark (the end mark, files in `inc/mark/`), hreflang (hreflang tags, files in `inc/hreflang/`), forms (the form editor and mail, files in `inc/forms/`), consent (the consent API, files in `inc/consent/`), wiki-card (Wikipedia cards, files in `inc/wiki-card/`), tags (the six lowercase tags of each item, tied to the glossary, `content/tags.json`), plugin-retire (switches off a plugin the theme has taken over), dashboard, bible-links (Bible references link to The Bible Exposed), links (contextual links in the text), unlist, search-permalinks, hide-login, login, dropins (error pages), honorific (calligraphy after ʿĪsā's name), search (header search, results), article (dates, Key takeaways, the mid-article next step, the study questions' FAQPage), hardening (the user list hidden from visitors)
   parts/          header, footer
   templates/      front-page, single, page, category, page-book, search, 404
 ```
@@ -293,6 +293,14 @@ Every place that names one of them draws on the register: the title-panel inscri
 
 The buttons carry the swap too: Read the charges ΚΑΤΗΓΟΡΙΑ and About the book ΒΙΒΛΙΟΝ (the words of the section and page they open), and Order the book ΑΓΟΡΑΣΑΤΕ. The search form carries two different words: its field's label, ΕΡΑΥΝΑΤΕ ("search", John 5:39, "Search the scriptures"), and its button's rollover, ΖΗΤΕΙΤΕ ("seek", Matthew 7:7).
 
+## Bible links
+
+`inc/bible-links.php` links each Bible reference in the running text and the footnotes of articles, Journal entries and pages to that chapter and verse in the ESV on The Bible Exposed (https://thebible.exposed), the author's reading site for Scripture. The address is `<base>/bible/<book>/<chapter>/#v<verse>`, the form that site's router serves, and a reference to a chapter alone links to the chapter. A range ("Romans 10:6-8") links to its first verse.
+
+The links are made as the text renders (`the_content`, at 16: after the contextual links, which leave a reference they have already linked alone, and before the contents box), so the stored text is untouched and switching the option off removes every link. A reference is a book's name with its capital, or one of its usual abbreviations ("1 Cor.", "Matt.", "Ps."), followed at once by a chapter the book has, and optionally a colon, a verse and a range. "Mark" or "Job" alone is never a reference, a chapter the book lacks is not linked, and the Qurʾān is not touched. No link is made inside a link, a heading, a quotation, a reference mark, code, Arabic, Hebrew, Syriac or Greek. Every reference is linked, not only the first; each link has the class `paulus-bible-link`. The book list (`paulus_bible_books()`) carries the same 66 slugs and chapter counts as `data/books.json` in the TBE theme, and `tests/bible-links-test.php` compares the two when that repository is beside this one.
+
+Options: `bible_links` (on by default) and `bible_links_base` (default `https://thebible.exposed`; an address that does not begin with http or https falls back to the default). Filter: `paulus_bible_links_enabled`.
+
 ## Links in the text
 
 Where an article, a Journal entry or a page names a thing this site or another site treats at length, `inc/links.php` links its first mention in the running text to that page: the Damascus road, the Jerusalem Council or James the Just to the article here; the Ebionites, the Gospel of Thomas and the four gospels to The Injil (injil.help); Quran 4:157, the Trinity, the Talmud and Ibn Isḥāq to Best of Islam (bestofislam.org); the Council of Nicaea and the Mandaeans to Abrahamic Religions (abrahamic-religions.com); the Euthyphro dilemma and the problem of evil to Compelling Evidence (compelling-evidence.com); apostasy to Murtadd (murtadd.org); Laylat al-Qadr to Lailatulqadar (lailatulqadar.guide). Always an inner page that treats the subject, never a home page or a list.
@@ -369,6 +377,7 @@ To release: bump the version in `style.css`, `readme.txt` (Stable tag and change
 | --- | --- |
 | `paulus_contextual_links_map` | The phrase map from `inc/data/network-links.json` |
 | `paulus_contextual_links_enabled` | Contextual links on a given post |
+| `paulus_bible_links_enabled` | Bible reference links on a given post |
 | `pau_cl_post_types` | The post types that get contextual links (`post`) |
 | `wps_hide_login_signup_enable` | Return false to let `wp-signup.php` and `wp-activate.php` through the private login address (the name the plugin used) |
 | `paulus_cite_*`, `paulus_form_*`, `paulus_consent_*`, `paulus_mark_*`, `paulus_wiki_card_*`, `paulus_hreflang_*` | The hooks of the built-in modules, each under the module's prefix; `grep -rn "apply_filters( 'paulus_form_" inc/forms` lists a module's own |

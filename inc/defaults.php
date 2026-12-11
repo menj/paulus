@@ -122,6 +122,8 @@ function paulus_defaults() {
 		'ctx_sister_max'   => 3,
 		'text_links_map'   => '',
 		'ctx_exclude'      => '',
+		'bible_links'      => 1,
+		'bible_links_base' => 'https://thebible.exposed',
 		'journal_title'    => 'Journal',
 		'journal_intro'    => 'Replies to missionary claims, notes on new sources and news of the book, dated as they are written.',
 		'journal_meta'     => 'Dated replies to missionary claims, notes on new sources and news on the case against Paul of Tarsus. Read the latest entry.',

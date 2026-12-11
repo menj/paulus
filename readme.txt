@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.94
+Stable tag: 2.77.95
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -33,6 +33,7 @@ README.md is the full technical reference. Read UPGRADING.md before you update a
 * Maintenance mode, and an email when new fatal errors appear.
 * Tags on every article and Journal entry: at most six, all lowercase, shown under the byline and linked to a tag page. A tag that names a glossary term shows its definition and links to the glossary, and the glossary links back.
 * Contextual links from the first mention of a subject to the page that treats it, on this site or another.
+* Bible references (1 Corinthians 2:9, Romans 10:6-8, Galatians 3) that link to the verse on The Bible Exposed.
 * Built in, so no separate plugin is needed: justified text, citation boxes and exports, the end mark, hreflang tags, forms (the Contact menu), the consent API, Wikipedia cards, a private login address, unlisted items and clean search addresses. If an older plugin that did the same work is still active, the theme switches it off on your first admin visit and keeps its settings.
 * Bundled fonts, illustrations and licensed photographs, each with its credit line.
 
@@ -50,7 +51,7 @@ Open Appearance, Theme Options. Each tab is a card with a short note at the top.
 * Login: the medallion or logo, the tagline and Greek inscription, application passwords and the security headers.
 * Security: XML-RPC, REST API writes from a browser session only, the user list hidden from visitors, the spam gate and 410 Gone for removed spam. The cleanup tools and reports load under the switches.
 * Maintenance: maintenance mode for FTP updates, and the fatal-error email.
-* Contextual links: links to this site and to other sites, the limit for each, your own phrases and the pages to leave alone.
+* Contextual links: links to this site and to other sites, the limit for each, your own phrases and the pages to leave alone, and the switch and address for the links from Bible references to The Bible Exposed.
 * Journal: the title, introduction and search description of the Journal page, and three lead and list settings (category tabs, arrows and motion, an accent colour).
 * Front page: the hero, the front-page title and description, and the footer text and badges.
 * Content: install or update the shipped content. Text you have edited is kept.
@@ -152,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.95 =
+* Every Bible reference in the text and the footnotes now links to that verse in the ESV on The Bible Exposed. A switch and the site's address are under Theme Options, Contextual links.
 
 = 2.77.94 =
 * The White and Hendrix section of "Modern voices" is checked against the film, and its notes say where each quotation comes from.
@@ -437,6 +441,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.95 =
+No action needed. The links appear on their own; switch them off under Theme Options, Contextual links.
 
 = 2.77.94 =
 Run Install or update under Theme Options, Content, to bring in the checked chapter.
