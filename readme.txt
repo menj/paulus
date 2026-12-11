@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.93
+Stable tag: 2.77.94
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -152,6 +152,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.94 =
+* The White and Hendrix section of "Modern voices" is checked against the film, and its notes say where each quotation comes from.
 
 = 2.77.93 =
 * The chapter "Modern voices, from al-Kairanawī to Shabbir Akhtar" has a new section on two American scholars of early Christianity, L. Michael White and Holland Lee Hendrix, quoted from PBS Frontline.
@@ -434,6 +437,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.94 =
+Run Install or update under Theme Options, Content, to bring in the checked chapter.
 
 = 2.77.93 =
 Run Install or update under Theme Options, Content, to bring in the changed chapter.

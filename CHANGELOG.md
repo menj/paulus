@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.94] - 2026-12-11
+
+A changed chapter. `content_version` is 2.77.94, since a shipped text changes.
+
+### Changed
+- The White and Hendrix section of "Modern voices, from al-Kairanawī to Shabbir Akhtar" (`c10-from-ibn-hazm-to-al-faruqi-2.json`) is checked against the transcripts of both parts of the film. Confirmed in the film: White on Paul as the first writer (Part II, 07:42), Hendrix on the end time (Part I, 59:08) and on the threat to a Roman official (Part I, 93:37). Two quotations ("never expected to die before the kingdom would arrive" and "slightly odd from certain perspectives") are on the PBS page and not in the film's transcript, and the footnotes say so. The film's transcripts name no speakers, so the attributions follow the PBS pages. The old text is in `prior_hashes` (`#r77.94`).
+
 ## [2.77.93] - 2026-12-11
 
 A changed chapter. `content_version` is 2.77.93, since a shipped text changes.
