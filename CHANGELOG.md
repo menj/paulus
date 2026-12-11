@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.93] - 2026-12-11
+
+A changed chapter. `content_version` is 2.77.93, since a shipped text changes.
+
+### Changed
+- "Modern voices, from al-Kairanawī to Shabbir Akhtar" (`c10-from-ibn-hazm-to-al-faruqi-2.json`) gains a section on L. Michael White and Holland Lee Hendrix, from the PBS Frontline series "From Jesus to Christ" (1998): Paul as the earliest voice in the New Testament, the expected kingdom, the dying Messiah as "slightly odd", and the end-time message as a threat to a Roman official. The closing paragraphs now sit under "What the voices show" and read "the other Muslim scholars". The old text is in `prior_hashes` (`#r77.93`). The quotations come from the PBS pages and are still to be checked against the live pages; one is attributed to White by the layout of the page only.
+
 ## [2.77.92] - 2026-12-12
 
 A new Journal entry. `content_version` is 2.77.92, since a shipped text is added.

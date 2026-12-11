@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.92
+Stable tag: 2.77.93
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -152,6 +152,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.93 =
+* The chapter "Modern voices, from al-Kairanawī to Shabbir Akhtar" has a new section on two American scholars of early Christianity, L. Michael White and Holland Lee Hendrix, quoted from PBS Frontline.
 
 = 2.77.92 =
 * A new Journal entry, "What no eye has seen", on the source of 1 Corinthians 2:9: Isaiah, not the Gospel of Thomas, and the Muslim report as no copy of Paul.
@@ -431,6 +434,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.93 =
+Run Install or update under Theme Options, Content, to bring in the changed chapter.
 
 = 2.77.92 =
 Run Install or update under Theme Options, Content, to bring in the new Journal entry.
