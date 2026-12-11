@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.95] - 2026-12-11
+
+A new module. `content_version` stays at 2.77.94, since no shipped text changes.
+
+### Added
+- Bible references link to The Bible Exposed. `inc/bible-links.php` links each reference in the running text and the footnotes ("1 Corinthians 2:9", "Romans 10:6-8", "Galatians 3") to that chapter and verse in the ESV on https://thebible.exposed, as `<base>/bible/<book>/<chapter>/#v<verse>`. A name alone ("Mark", "Job"), a chapter a book lacks and the Qurʾān are left alone, and nothing is linked inside a link, heading, quotation, reference mark, code or Arabic, Hebrew, Syriac or Greek text. The shipped text reaches 1,367 references. Two options on Theme Options, Contextual links: `bible_links` (on) and `bible_links_base`. Filter `paulus_bible_links_enabled`. Test: `tests/bible-links-test.php`.
+
 ## [2.77.94] - 2026-12-11
 
 A changed chapter. `content_version` is 2.77.94, since a shipped text changes.
