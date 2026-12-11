@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.92 to 2.77.93
+
+- Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.93 and the chapter "Modern voices, from al-Kairanawī to Shabbir Akhtar" takes its new section. A copy of that chapter edited by hand is left alone.
+
 ### 2.77.91 to 2.77.92
 
 - Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.92 and the Journal entry "What no eye has seen" is created, once.

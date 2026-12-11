@@ -1,8 +1,9 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.92",
+	"content_version": "2.77.93",
 	"prior_hashes": {
+		"c10-from-ibn-hazm-to-al-faruqi-2.json#r77.93": "fea3dd9a9f2a9787cb39fbf327729e0a",
 		"c05-seven-doctrines.json#r77.81": "81d3fee26e13b8c732e01061f60ee054",
 		"dale-b-martin-luke-versus-paul.json#r77.80": "013a5554873013009dc7cb5cab37a02c",
 		"was-paul-married.json#r77.79": "767de61337ed399684e2b7201a93ef22",
