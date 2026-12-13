@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.95
+Stable tag: 2.77.96
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.96 =
+* Two new Journal entries answering a reader's objections: "Does Paul call Satan a god?", on 2 Corinthians 4:4 and the Greek words for god and ruler, and "Would Satan send Paul to preach Jesus?", on who reports the voice at Damascus and how a message is tested.
 
 = 2.77.95 =
 * Every Bible reference in the text and the footnotes now links to that verse in the ESV on The Bible Exposed. A switch and the site's address are under Theme Options, Contextual links.
@@ -441,6 +444,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.96 =
+Run Install or update under Theme Options, Content, to bring in the two new Journal entries.
 
 = 2.77.95 =
 No action needed. The links appear on their own; switch them off under Theme Options, Contextual links.
