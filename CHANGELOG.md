@@ -7,8 +7,8 @@ All notable changes to this theme are documented here. The format follows [Keep 
 Two new Journal entries. `content_version` is 2.77.96, since shipped texts are added.
 
 ### Added
-- Journal: "Does Paul call Satan a god?" (`journal-does-paul-call-satan-a-god.json`). A reader's reply that the "god" of 2 Corinthians 4:4 is a small-g title like "the ruler of this world" in John 12:31. The entry sets the Greek (`theos` against `archōn`) side by side, reads 1 Corinthians 8:5-6, and sets Sūrah Yā Sīn 36:60 and Ibrāhīm 14:22 against Paul's usage. The site's own claim is stated narrowly: Paul does not call Satan God Almighty, and the site never said he did.
-- Journal: "Would Satan send Paul to preach Jesus?" (`journal-satan-paul-and-damascus.json`). A reader's argument that a Satanic Damascus light would not have told Saul to stop persecuting and to preach. The entry says who reports the words (Luke, three times, and not Paul in Galatians), sets 2 Corinthians 11:14-15, Deuteronomy 13:1-3, Galatians 1:8 and 1 John 4:1 as the test, and answers Ananias, the apostles (Galatians 2:9), 2 Peter 3:15 and "a chosen vessel", with short replies on the thorn and Galatians 3:13. It states that the site has never said Satan appeared to Paul.
+- Journal: "Does Paul call Satan a god?" (`journal-does-paul-call-satan-a-god.json`). A reader's objection that the "god" of 2 Corinthians 4:4 is a small-g title like "the ruler of this world" in John 12:31. The entry sets the Greek (`theos` against `archōn`) side by side, reads 1 Corinthians 8:5-6, and sets Sūrah Yā Sīn 36:60 and Ibrāhīm 14:22 against Paul's usage.
+- Journal: "Would Satan send Paul to preach Jesus?" (`journal-satan-paul-and-damascus.json`). A reader's argument that a Satanic Damascus light would not have told Saul to stop persecuting and to preach. The entry says who reports the words (Luke, three times, and not Paul in Galatians), sets 2 Corinthians 11:14-15, Deuteronomy 13:1-3, Galatians 1:8 and 1 John 4:1 as the test, and answers Ananias, the apostles (Galatians 2:9), 2 Peter 3:15 and "a chosen vessel", with short replies on the thorn and Galatians 3:13.
 
 ## [2.77.95] - 2026-12-11
 
