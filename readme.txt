@@ -155,7 +155,7 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 == Changelog ==
 
 = 2.77.101 =
-* New Journal entry: "Is Simon Magus Paul?", on the Pseudo-Clementine writings and the Jewish followers of Jesus who kept the law.
+* New Journal entry: "Is Simon Magus Paul?", on the Pseudo-Clementine writings and the Jewish followers of Jesus who kept the law. Scheduled for 18 December 2026.
 
 = 2.77.100 =
 * Every permanent redirect now goes through Rank Math Redirections and nowhere else. With that module off, the theme sends no 301.

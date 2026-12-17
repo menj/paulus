@@ -51,7 +51,7 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ### 2.77.100 to 2.77.101
 
-- Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.101 and the Journal entry "Is Simon Magus Paul?" is added. Check its paraphrases and references against print.
+- Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.101 and the Journal entry "Is Simon Magus Paul?" is added, held as scheduled and published on 18 December 2026 at 09:00 (this relies on WordPress's scheduler running: a visit to the site on or after the day). Check its paraphrases and references against print.
 
 ### 2.77.99 to 2.77.100
 

@@ -2,12 +2,12 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
-## [2.77.101] - 2026-12-14
+## [2.77.101] - 2026-12-17
 
 A new Journal entry. `content_version` is 2.77.101, since a shipped text is added.
 
 ### Added
-- Journal: "Is Simon Magus Paul?" (`journal-is-simon-magus-paul.json`), from the gap list. It sets out the Pseudo-Clementine Homilies and Recognitions (the letter of Peter to James, the debate with Simon in Homily 17, the enemy at the temple in Recognitions 1.70-71), Epiphanius on the Ascents of James and Irenaeus on the Ebionites, and the two readings of Simon (a cipher for Paul, or an anti-gnostic figure from Acts 8). It gives the entry's own judgement as a judgement, answers whether the Ebionites were right about Jesus (the Qurʾān on the virgin birth) and whether Islam drew on them (likeness is not descent), and flags every paraphrase and reference to be checked against print. Footnotes `fnj36-1` to `fnj36-13`; tags ebionites, jewish christians, paul and peter, law of moses; cover `met-papyrus-letter`; ESV notice for Galatians 1:11-12.
+- Journal: "Is Simon Magus Paul?" (`journal-is-simon-magus-paul.json`), from the gap list. It sets out the Pseudo-Clementine Homilies and Recognitions (the letter of Peter to James, the debate with Simon in Homily 17, the enemy at the temple in Recognitions 1.70-71), Epiphanius on the Ascents of James and Irenaeus on the Ebionites, and the two readings of Simon (a cipher for Paul, or an anti-gnostic figure from Acts 8). It gives the entry's own judgement as a judgement, answers whether the Ebionites were right about Jesus (the Qurʾān on the virgin birth) and whether Islam drew on them (likeness is not descent), and flags every paraphrase and reference to be checked against print. Footnotes `fnj36-1` to `fnj36-13`; tags ebionites, jewish christians, paul and peter, law of moses; cover `met-papyrus-letter`; ESV notice for Galatians 1:11-12. Dated 18 December 2026, 09:00, so WordPress holds it as scheduled and publishes it that morning.
 
 ## [2.77.100] - 2026-12-17
 
