@@ -299,6 +299,8 @@ The buttons carry the swap too: Read the charges ΚΑΤΗΓΟΡΙΑ and About th
 
 The links are made as the text renders (`the_content`, at 16: after the contextual links, which leave a reference they have already linked alone, and before the contents box), so the stored text is untouched and switching the option off removes every link. A reference is a book's name with its capital, or one of its usual abbreviations ("1 Cor.", "Matt.", "Ps."), followed at once by a chapter the book has, and optionally a colon, a verse and a range. "Mark" or "Job" alone is never a reference, a chapter the book lacks is not linked, and the Qurʾān is not touched. No link is made inside a link, a heading, a quotation, a reference mark, code, Arabic, Hebrew, Syriac or Greek. Every reference is linked, not only the first; each link has the class `paulus-bible-link`. The book list (`paulus_bible_books()`) carries the same 66 slugs and chapter counts as `data/books.json` in the TBE theme, and `tests/bible-links-test.php` compares the two when that repository is beside this one.
 
+A list is linked part by part: "Acts 9; 22; 26" gives three chapter links, and "Romans 3:23, 25; 5:8" gives three verse links. "First Corinthians" and its kin are matched as well as "1 Corinthians". Quotations, headings and reference marks are left as they are.
+
 Options: `bible_links` (on by default) and `bible_links_base` (default `https://thebible.exposed`; an address that does not begin with http or https falls back to the default). Filter: `paulus_bible_links_enabled`.
 
 ## Links in the text
