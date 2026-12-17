@@ -121,4 +121,13 @@ if ( is_readable( $tbe ) ) {
 } else {
 	echo "SKIP the book list is compared with The Bible Exposed when its repository is beside this one\n";
 }
+
+$o = $t( '<p>Acts 9; 22; 26 and Romans 3:23, 25; 5:8 and First Corinthians 2:9, 2 Timothy 3:16</p>' );
+chk( false !== strpos( $o, '>Acts 9</a>; <a' ) && false !== strpos( $o, 'acts/22/"' ) && false !== strpos( $o, 'acts/26/"' ), 'a chapter list links each chapter' );
+chk( false !== strpos( $o, 'romans/3/#v25"' ) && false !== strpos( $o, 'romans/5/#v8"' ), 'a verse list links each verse and chapter:verse' );
+chk( false !== strpos( $o, '1-corinthians/2/#v9"' ) && false !== strpos( $o, '>First Corinthians 2:9</a>' ), 'First Corinthians is linked' );
+chk( false !== strpos( $o, '2-timothy/3/#v16"' ) && false === strpos( $o, '1-corinthians/2/#v2"' ), 'a numbered book after a comma is its own reference' );
+$o = $t( '<p>John 3:16, 5 men came. Mark 4:1; 2 Kings 2:1.</p>' );
+chk( false === strpos( $o, 'john/3/#v5"' ) && false !== strpos( $o, '2-kings/2/#v1"' ), 'prose after a comma is not taken for a verse' );
+
 exit( $fail ? 1 : 0 );

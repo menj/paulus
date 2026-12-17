@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.97] - 2026-12-17
+
+A change to the Bible links. `content_version` stays at 2.77.96, since no shipped text changes.
+
+### Changed
+- `inc/bible-links.php` links every part of a list of references, not only the first: "Acts 9; 22; 26" gives three chapter links, "Romans 3:23, 25; 5:8" gives three verse links (a comma after a verse reads as another verse of that chapter, a semicolon as a new chapter or chapter:verse). A comma is followed only by "and" or a number, so "John 3:16, 5 men" is left alone, and "; 2 Timothy" is read as the book. The forms "First", "Second" and "Third" before the numbered books ("First Corinthians 2:9") are matched too. Quotations, headings and reference marks are still left unlinked. `tests/bible-links-test.php` gains five checks.
+
 ## [2.77.96] - 2026-12-13
 
 Two new Journal entries. `content_version` is 2.77.96, since shipped texts are added.

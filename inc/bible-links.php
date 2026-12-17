@@ -153,6 +153,9 @@ function paulus_bible_pattern() {
 	foreach ( paulus_bible_books() as $slug => $book ) {
 		foreach ( $book[1] as $name ) {
 			$by_name[ $name ] = array( $slug, (int) $book[0] );
+			if ( preg_match( '/^([123]) (.+)$/', $name, $o ) && false === strpos( $name, '.' ) ) {
+				$by_name[ array( '', 'First', 'Second', 'Third' )[ (int) $o[1] ] . ' ' . $o[2] ] = array( $slug, (int) $book[0] );
+			}
 		}
 	}
 	$names = array_keys( $by_name );
@@ -169,9 +172,14 @@ function paulus_bible_pattern() {
 	}
 	$dash    = '(?:\x{2013}|\x{2011}|-|&\#8211;|&\#8209;|&ndash;)';
 	$colon   = '(?::|&\#58;)';
-	$cache   = array(
-		'~(?<![\p{L}\p{N}.])(' . implode( '|', $alts ) . ')(?:' . $space . ')(\d{1,3})(?:' . $colon . '(\d{1,3})(?:' . $dash . '\d{1,3})?|' . $dash . '\d{1,3})?(?![\p{N}])~u',
+	$num   = '\d{1,3}(?:' . $colon . '\d{1,3}(?:' . $dash . '\d{1,3})?|' . $dash . '\d{1,3})?(?![\p{N}])';
+	// Further parts of a list: "; 22", ", 14". A semicolon is not followed by a
+	// capital ("; 2 Timothy" has its own match); a comma only by "and".
+	$tail   = '(?:;\s*' . $num . '(?!\s+\p{Lu})|,\s*' . $num . '(?!\s+(?!and\b)\p{L}))';
+	$cache  = array(
+		'~(?<![\p{L}\p{N}.])(' . implode( '|', $alts ) . ')(?:' . $space . ')(\d{1,3})(?:' . $colon . '(\d{1,3})(?:' . $dash . '\d{1,3})?|' . $dash . '\d{1,3})?(?![\p{N}])((?:\s*' . $tail . ')*)~u',
 		$by_name,
+		'~(;|,)(\s*)(\d{1,3})(?:' . $colon . '(\d{1,3}))?~u',
 	);
 	return $cache;
 }
@@ -183,10 +191,10 @@ function paulus_bible_pattern() {
  * @return string
  */
 function paulus_bible_link_text( $text ) {
-	list( $pattern, $by_name ) = paulus_bible_pattern();
+	list( $pattern, $by_name, $item ) = paulus_bible_pattern();
 	$linked = preg_replace_callback(
 		$pattern,
-		static function ( $m ) use ( $by_name ) {
+		static function ( $m ) use ( $by_name, $item ) {
 			$name = (string) preg_replace( '/(?:\s|&nbsp;|&\#160;|&\#x[aA]0;|\x{00A0})+/u', ' ', $m[1] );
 			if ( ! isset( $by_name[ $name ] ) ) {
 				return $m[0];
@@ -197,7 +205,41 @@ function paulus_bible_link_text( $text ) {
 			if ( $chapter < 1 || $chapter > $chapters || $verse > 176 ) {
 				return $m[0];
 			}
-			return '<a class="paulus-bible-link" href="' . esc_url( paulus_bible_url( $slug, $chapter, $verse ) ) . '" rel="noopener">' . $m[0] . '</a>';
+			$tail = isset( $m[4] ) ? $m[4] : '';
+			$main = substr( $m[0], 0, strlen( $m[0] ) - strlen( $tail ) );
+			$link = static function ( $label, $c, $v ) use ( $slug ) {
+				return '<a class="paulus-bible-link" href="' . esc_url( paulus_bible_url( $slug, $c, $v ) ) . '" rel="noopener">' . $label . '</a>';
+			};
+			$out  = $link( $main, $chapter, $verse );
+			if ( '' !== $tail ) {
+				$last_chapter = $chapter;
+				$has_verse    = $verse > 0;
+				$out         .= preg_replace_callback(
+					$item,
+					static function ( $t ) use ( &$last_chapter, &$has_verse, $link, $chapters ) {
+						$n   = (int) $t[3];
+						$sep = $t[1] . $t[2];
+						if ( isset( $t[4] ) && '' !== $t[4] ) { // chapter:verse.
+							$c = $n;
+							$v = (int) $t[4];
+						} elseif ( ',' === $t[1] && $has_verse ) { // A verse of the same chapter.
+							$c = $last_chapter;
+							$v = $n;
+						} else { // A chapter.
+							$c = $n;
+							$v = 0;
+						}
+						if ( $c < 1 || $c > $chapters || $v > 176 ) {
+							return $t[0];
+						}
+						$last_chapter = $c;
+						$has_verse    = $v > 0;
+						return $sep . $link( substr( $t[0], strlen( $sep ) ), $c, $v );
+					},
+					$tail
+				);
+			}
+			return $out;
 		},
 		$text
 	);
