@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.97
+Stable tag: 2.77.98
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.98 =
+* Bible link lists: a range or an "and" item is linked whole, and each list link carries a full name for screen readers.
 
 = 2.77.97 =
 * Bible links now cover lists ("Acts 9; 22; 26", "Romans 3:23, 25; 5:8") and "First Corinthians" style names.
@@ -447,6 +450,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.98 =
+No action needed.
 
 = 2.77.97 =
 No action needed.

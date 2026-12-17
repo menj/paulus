@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.97 to 2.77.98
+
+- Upload the whole theme folder. `content_version` stays at 2.77.96, so the sync does not run. Clear any page cache.
+
 ### 2.77.96 to 2.77.97
 
 - Upload the whole theme folder. `content_version` stays at 2.77.96, so the sync does not run. Lists of Bible references and "First Corinthians" forms now link; clear any page cache.

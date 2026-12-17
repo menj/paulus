@@ -2,6 +2,17 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.98] - 2026-12-17
+
+Review notes on the Bible link lists. `content_version` stays at 2.77.96, since no shipped text changes.
+
+### Fixed
+- A ranged item in a list ("Romans 3:23; 5:8-10", "John 1:1, 3-5") is linked whole, not only up to the range.
+- An item after "and" ("Acts 9; 22 and 26", ", and 26") is linked; "and" before a word ("3:23 and 5 others") still is not. A non-breaking space entity counts as a space in the checks.
+
+### Changed
+- Each link made for a later item in a list carries an `aria-label` with the full book, chapter and verse ("Romans 5:8"), so it is clear when links are read out of order. The visible text is unchanged. `tests/bible-links-test.php` gains four checks.
+
 ## [2.77.97] - 2026-12-17
 
 A change to the Bible links. `content_version` stays at 2.77.96, since no shipped text changes.

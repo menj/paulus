@@ -20,6 +20,9 @@ function add_filter( $hook, $cb, $pri = 10 ) {
 function paulus_option( $key ) {
 	return $GLOBALS['paulus_bl']['options'][ $key ] ?? '';
 }
+function esc_attr( $s ) {
+	return htmlspecialchars( (string) $s, ENT_QUOTES );
+}
 function esc_url( $u ) {
 	return $u;
 }
@@ -129,5 +132,12 @@ chk( false !== strpos( $o, '1-corinthians/2/#v9"' ) && false !== strpos( $o, '>F
 chk( false !== strpos( $o, '2-timothy/3/#v16"' ) && false === strpos( $o, '1-corinthians/2/#v2"' ), 'a numbered book after a comma is its own reference' );
 $o = $t( '<p>John 3:16, 5 men came. Mark 4:1; 2 Kings 2:1.</p>' );
 chk( false === strpos( $o, 'john/3/#v5"' ) && false !== strpos( $o, '2-kings/2/#v1"' ), 'prose after a comma is not taken for a verse' );
+
+$o = $t( '<p>Romans 3:23; 5:8-10 and Acts 9; 22 and 26, and John 1:1, 3-5.</p>' );
+chk( false !== strpos( $o, '>5:8-10</a>' ) && false !== strpos( $o, '>3-5</a>' ), 'a ranged list item is linked whole' );
+chk( false !== strpos( $o, '>26</a>' ) && false !== strpos( $o, 'acts/26/"' ), 'an item after "and" is linked' );
+chk( false !== strpos( $o, 'aria-label="Romans 5:8"' ) && false !== strpos( $o, 'aria-label="Acts 22"' ), 'a list item names its book, chapter and verse' );
+$o = $t( '<p>Romans 3:23 and 5 others came.</p>' );
+chk( false === strpos( $o, 'romans/5/' ), '"and" before a word is not a list' );
 
 exit( $fail ? 1 : 0 );
