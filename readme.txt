@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.100
+Stable tag: 2.77.101
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.101 =
+* New Journal entry: "Is Simon Magus Paul?", on the Pseudo-Clementine writings and the Jewish followers of Jesus who kept the law. Scheduled for 18 December 2026.
 
 = 2.77.100 =
 * Every permanent redirect now goes through Rank Math Redirections and nowhere else. With that module off, the theme sends no 301.
@@ -456,6 +459,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.101 =
+Run Install or update under Theme Options, Content, to bring in the new Journal entry.
 
 = 2.77.100 =
 Keep Rank Math, Redirections on: without it the old addresses are no longer redirected.

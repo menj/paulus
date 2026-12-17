@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.100 to 2.77.101
+
+- Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.101 and the Journal entry "Is Simon Magus Paul?" is added, held as scheduled and published on 18 December 2026 at 09:00 (this relies on WordPress's scheduler running: a visit to the site on or after the day). Check its paraphrases and references against print.
+
 ### 2.77.99 to 2.77.100
 
 - Upload the whole theme folder. `content_version` stays at 2.77.96, so the sync does not run. Keep Rank Math, Redirections on: it is now the only thing that redirects. If it is off, the renamed and superseded addresses, the old image addresses, `/?s=` searches, `?author=N` and `/?j=N` are no longer redirected. Turn the module on and load one old address once to have the theme write its rule.
@@ -682,7 +686,7 @@ Everything below is a plan, open to change. Each item says why it is here. An it
 
 ### Ideas
 
-- More Journal entries from the gap list: Ibn Taymiyya on Paul and Ibn Saba; Rashīd Riḍā, Jouhar and al-Qurṭubī; the Ebionites and the Pseudo-Clementines beyond what the chapters already cover; and a reply chapter built on the critics' PULL test. Each fills a question that readers raise and the site does not yet answer.
+- More Journal entries from the gap list: Ibn Taymiyya on Paul and Ibn Saba; Rashīd Riḍā, Jouhar and al-Qurṭubī; (done: the Ebionites and the Pseudo-Clementines, in "Is Simon Magus Paul?") and a reply chapter built on the critics' PULL test. Each fills a question that readers raise and the site does not yet answer.
 - A pinned lead among the featured entries. The newest featured entry leads; a pinned one would need a field and a rule for when it stops leading.
 
 - Refuse `wp-admin/includes/*.php` and `wp-config.php` by address in the core-file block. `wp-config.php` holds the database password, and the error logs show bots asking for core files by address.
