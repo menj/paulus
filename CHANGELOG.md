@@ -19,6 +19,7 @@ A new module. `content_version` stays at 2.77.96, since no shipped text changes.
 
 ### Changed
 - Review notes on the screen and the styles: the page heading is visually hidden instead of `display: none`; the undefined `--paulus-ab-ui-border-light` is the existing `-border-med`; the copy button has a visible focus outline; the editor list styles use the class WordPress makes for the block (`.wp-block-abstract-box-abstract`); the hover lift stops under `prefers-reduced-motion`; the live preview clears the Bulletin class; the tab links are plain navigation (`aria-current="page"`), not an incomplete tab pattern.
+- Without Rank Math's Redirections, an author archive (`/author/<login>/`) answers 404 as `?author=N` does, so neither names a login. On the settings screen the subtle text colour is darkened to pass 4.5:1 contrast, and each switch carries its field label as its accessible name.
 - A colour attribute that is not a valid hex colour is left out of the box's inline style, where the plugin wrote an empty variable.
 - The Customizer panel of the plugin and its retired empty stylesheet are not carried over.
 

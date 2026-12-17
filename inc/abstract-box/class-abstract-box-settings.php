@@ -121,15 +121,17 @@ class Paulus_Abstract_Box_Settings {
      *
      * @param string $name    options array key.
      * @param bool   $checked Current value.
+     * @param string $label   The field label, as the accessible name.
      * @return string
      */
-    private function toggle( $name, $checked ) {
+    private function toggle( $name, $checked, $label = '' ) {
         ob_start();
         ?>
         <label class="paulus-ab-toggle">
             <input type="checkbox"
                    name="paulus_abstract_box[<?php echo esc_attr( $name ); ?>]"
                    value="1"
+                   aria-label="<?php echo esc_attr( $label ); ?>"
                    <?php checked( $checked ); ?> />
             <span class="paulus-ab-toggle__track" aria-hidden="true"></span>
         </label>
@@ -223,7 +225,7 @@ class Paulus_Abstract_Box_Settings {
         $this->render_card(
             __( 'Use Theme CSS', 'paulus' ),
             __( 'Leave out the styles of the box and rely on the CSS of the theme.', 'paulus' ),
-            $this->toggle( 'use_theme_css', $opts['use_theme_css'] )
+            $this->toggle( 'use_theme_css', $opts['use_theme_css'], __( 'Use Theme CSS', 'paulus' ) )
         );
 
         ?>
@@ -386,7 +388,7 @@ class Paulus_Abstract_Box_Settings {
         $this->render_card(
             __( 'Enable Schema Output', 'paulus' ),
             __( 'Output schema.org JSON-LD structured data in the page head.', 'paulus' ),
-            $this->toggle( 'enable_schema', $opts['enable_schema'] )
+            $this->toggle( 'enable_schema', $opts['enable_schema'], __( 'Enable Schema Output', 'paulus' ) )
         );
 
         ob_start();
@@ -417,7 +419,7 @@ class Paulus_Abstract_Box_Settings {
         $this->render_card(
             __( 'Enable the Abstract box', 'paulus' ),
             __( 'On: the [abstract] shortcode and block draw the box, with its styles and structured data. Off: they print their text without it.', 'paulus' ),
-            $this->toggle( 'enabled', $opts['enabled'] )
+            $this->toggle( 'enabled', $opts['enabled'], __( 'Enable the Abstract box', 'paulus' ) )
         );
 
         ob_start();
@@ -437,7 +439,7 @@ class Paulus_Abstract_Box_Settings {
         $this->render_card(
             __( 'Hover Effect', 'paulus' ),
             __( 'Enable a subtle lift-and-shadow on hover (desktop only).', 'paulus' ),
-            $this->toggle( 'hover_effect', $opts['hover_effect'] )
+            $this->toggle( 'hover_effect', $opts['hover_effect'], __( 'Hover Effect', 'paulus' ) )
         );
 
         /* ── CSS class reference ─────────────────────────────────── */
