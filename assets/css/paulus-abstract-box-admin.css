@@ -47,9 +47,17 @@
     margin-top: 0;
 }
 
-/* Hide WP default h1 — replaced by header card */
+/* WP default h1 — replaced by the header card, but kept for assistive technology */
 .paulus-abstract-box-settings > h1 {
-    display: none;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
 
 /* ═══════════════════════════════════════════════════════════════════
@@ -277,7 +285,7 @@
     align-items: center;
     justify-content: space-between;
     padding: 10px 20px;
-    border-bottom: 1px solid var(--paulus-ab-ui-border-light);
+    border-bottom: 1px solid var(--paulus-ab-ui-border-med);
 }
 
 .paulus-abstract-box-settings .paulus-ab-colour-row:last-child {
@@ -327,7 +335,7 @@
 }
 
 .paulus-abstract-box-settings .paulus-ab-typo-row--bordered {
-    border-top: 1px solid var(--paulus-ab-ui-border-light);
+    border-top: 1px solid var(--paulus-ab-ui-border-med);
 }
 
 .paulus-abstract-box-settings .paulus-ab-typo-row__label {
@@ -915,7 +923,11 @@
 .paulus-abstract-box-settings .paulus-ab-copy-btn:hover,
 .paulus-abstract-box-settings .paulus-ab-copy-btn:focus {
     opacity: 0.82;
-    outline: none;
+}
+
+.paulus-abstract-box-settings .paulus-ab-copy-btn:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
 }
 
 .paulus-abstract-box-settings .paulus-ab-usage-table {

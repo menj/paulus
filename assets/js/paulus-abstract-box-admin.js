@@ -22,6 +22,7 @@
         'paulus-abstract-box--ruled',
         'paulus-abstract-box--editorial',
         'paulus-abstract-box--summary',
+        'paulus-abstract-box--bulletin',
     ];
 
     var FONT_STACKS = (window.paulusAbstractBoxAdmin && window.paulusAbstractBoxAdmin.fontStacks)

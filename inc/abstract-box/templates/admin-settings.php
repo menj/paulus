@@ -58,7 +58,7 @@ $ab_tab_icons = array(
     </div><!-- .paulus-ab-header -->
 
     <!-- ── Tab navigation ──────────────────────────────────────────── -->
-    <nav class="nav-tab-wrapper paulus-abstract-box-tabs" role="tablist" aria-label="<?php esc_attr_e( 'Settings sections', 'paulus' ); ?>">
+    <nav class="nav-tab-wrapper paulus-abstract-box-tabs" aria-label="<?php esc_attr_e( 'Settings sections', 'paulus' ); ?>">
         <?php
         // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound -- template variables passed from Paulus_Abstract_Box_Settings::render_settings_page(), not globals.
         foreach ( $tabs as $slug => $label ) :
@@ -71,8 +71,7 @@ $ab_tab_icons = array(
         ?>
             <a href="<?php echo esc_url( $tab_url ); ?>"
                class="nav-tab <?php echo $is_active ? 'nav-tab-active' : ''; ?>"
-               role="tab"
-               aria-selected="<?php echo $is_active ? 'true' : 'false'; ?>">
+               <?php echo $is_active ? 'aria-current="page"' : ''; ?>>
                 <?php echo wp_kses( $icon_html, $ab_svg_kses ); ?>
                 <?php echo esc_html( $label ); ?>
             </a>
@@ -80,7 +79,7 @@ $ab_tab_icons = array(
     </nav>
 
     <!-- ── Tab panel ───────────────────────────────────────────────── -->
-    <div class="paulus-ab-tab-panel" role="tabpanel">
+    <div class="paulus-ab-tab-panel">
 
         <?php if ( 'usage' === $active_tab ) : ?>
 

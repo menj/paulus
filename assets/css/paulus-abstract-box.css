@@ -417,3 +417,14 @@
     height: 0.35em;
     background-color: color-mix(in srgb, var(--paulus-ab-bullet-color, var(--paulus-ab-accent-color, #3b82f6)) 55%, transparent);
 }
+
+/* No movement for readers who ask for none; colour and shadow still change. */
+@media (prefers-reduced-motion: reduce) {
+    .paulus-abstract-box {
+        transition: box-shadow 0.01s linear, border-color 0.01s linear, background-color 0.01s linear;
+    }
+    .paulus-abstract-box--hover:hover,
+    .paulus-abstract-box--hover:hover * {
+        transform: none !important;
+    }
+}
