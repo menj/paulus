@@ -59,13 +59,13 @@ if ( in_array( 'rank-math', $argv, true ) ) {
 	$ok  = $ok && is_array( $pre ) && 'https://x.test/search/paul/' === $pre['url_to'] && 301 === $pre['header_code'] && false === paulus_rm_no_query_string( true, $pre );
 	$before = count( \RankMath\Redirections\DB::$rows );
 	$_SERVER['QUERY_STRING'] = '0';
-	// A query of "0" is a query: the rule is not stored.
+	// A query of "0" is a query: the rule is stored without it.
 	try {
-		paulus_redirect( 'https://x.test/b/', 301, 'with/query' );
+		paulus_redirect( 'https://x.test/b/?0', 301, 'with/query' );
 	} catch ( Throwable $e ) {
 		unset( $e );
 	}
-	echo $ok && $before === count( \RankMath\Redirections\DB::$rows ) && ! isset( \RankMath\Redirections\DB::$rows['with/query'] ) ? "rm-ok\n" : "rm-fail\n";
+	echo $ok && $before + 1 === count( \RankMath\Redirections\DB::$rows ) && 'https://x.test/b/' === ( \RankMath\Redirections\DB::$rows['with/query']['url_to'] ?? '' ) ? "rm-ok\n" : "rm-fail\n";
 	exit;
 }
 define( 'PAULUS_SEC_SPAM_MARKER', 'x' );

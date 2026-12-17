@@ -93,9 +93,13 @@ function paulus_rm_store_redirect( $source, $url, $code = 301 ) {
  * @return void
  */
 function paulus_redirect( $url, $code = 301, $source = '' ) {
+	// The rule holds the destination without the visitor's query, which Rank
+	// Math adds itself; this request's 301 keeps it.
+	$query = (string) ( $_SERVER['QUERY_STRING'] ?? '' );
+	$bare  = '' === $query ? $url : (string) preg_replace( '/[?&]' . preg_quote( $query, '/' ) . '$/', '', $url );
 	// No Rank Math Redirections, no rule for the address, or an address that
 	// depends on the query: no 301 exists, and the request carries on.
-	if ( '' === $source || '' !== (string) ( $_SERVER['QUERY_STRING'] ?? '' ) || ! paulus_rm_store_redirect( $source, $url, $code ) ) {
+	if ( '' === $source || ! paulus_rm_store_redirect( $source, $bare, $code ) ) {
 		return;
 	}
 	wp_safe_redirect( $url, $code );
