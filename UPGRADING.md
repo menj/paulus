@@ -49,6 +49,18 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.99 to 2.77.100
+
+- Upload the whole theme folder. `content_version` stays at 2.77.96, so the sync does not run. Keep Rank Math, Redirections on: it is now the only thing that redirects. If it is off, the renamed and superseded addresses, the old image addresses, `/?s=` searches, `?author=N` and `/?j=N` are no longer redirected. Turn the module on and load one old address once to have the theme write its rule.
+
+### 2.77.98 to 2.77.99
+
+- Upload the whole theme folder. `content_version` stays at 2.77.96, so the sync does not run. The Abstract box is on from the first page view; to switch it off, see Settings, Abstract Box, Advanced. If the Abstract Box plugin is active, the theme switches it off and copies its settings once; the plugin's files stay where they are and can be deleted when you are content. Clear any page cache.
+
+### 2.77.97 to 2.77.98
+
+- Upload the whole theme folder. `content_version` stays at 2.77.96, so the sync does not run. Clear any page cache.
+
 ### 2.77.96 to 2.77.97
 
 - Upload the whole theme folder. `content_version` stays at 2.77.96, so the sync does not run. Lists of Bible references and "First Corinthians" forms now link; clear any page cache.

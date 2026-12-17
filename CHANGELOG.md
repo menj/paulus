@@ -2,6 +2,38 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.100] - 2026-12-17
+
+A change to the redirects. `content_version` stays at 2.77.96, since no shipped text changes.
+
+### Changed
+- Every 301 goes through Rank Math's Redirections module and nowhere else. `paulus_redirect()` returns without redirecting when the module (or its table) is missing, when `PAULUS_NO_RM_REDIRECTS` is set, when the address has no fixed source, or when Rank Math could not store the rule; the theme no longer sends a 301 of its own. WordPress core's canonical redirects are the one exception and are left alone; because core would send `?author=N` on to `/author/<login>/`, that query answers 404 while Rank Math's Redirections is off. With the rule stored, the theme sends the one 301 of the request that wrote it, and Rank Math answers every later one. The `?j=N` fold on the home page is now answered through Rank Math's `pre_search` filter (`paulus_fold_query_trap_url()`) and no longer runs on `init`.
+- `tests/redirects-test.php` checks that `paulus_redirect()` sends nothing and returns when Rank Math is off.
+
+## [2.77.99] - 2026-12-17
+
+A new module. `content_version` stays at 2.77.96, since no shipped text changes.
+
+### Added
+- The Abstract Box plugin (2.2.9) is built in: `inc/abstract-box.php` and `inc/abstract-box/`. The `[abstract]` shortcode and the `abstract-box/abstract` block keep their names, so posts written for the plugin need no change. Eight styles, colour presets, six font stacks, a corner radius, a live preview, optional schema.org JSON-LD, and a tabbed screen (Appearance, Schema, Advanced, Usage) under Settings, Abstract Box. The module is on by default; a switch on the Advanced tab turns it off, and the shortcode then prints its text without the box. The styles and scripts are `assets/css/paulus-abstract-box*.css` and `assets/js/paulus-abstract-box-*.js`, the classes `paulus-abstract-box*`, the colour variables `--paulus-ab-*`. The settings of the plugin are copied once from `abstract_box_options` to `paulus_abstract_box`; the plugin is on the retire list and is switched off once the module is whole. `tests/abstract-box-test.php` has 14 checks.
+
+### Changed
+- Review notes on the screen and the styles: the page heading is visually hidden instead of `display: none`; the undefined `--paulus-ab-ui-border-light` is the existing `-border-med`; the copy button has a visible focus outline; the editor list styles use the class WordPress makes for the block (`.wp-block-abstract-box-abstract`); the hover lift stops under `prefers-reduced-motion`; the live preview clears the Bulletin class; the tab links are plain navigation (`aria-current="page"`), not an incomplete tab pattern.
+- Without Rank Math's Redirections, an author archive (`/author/<login>/`) answers 404 as `?author=N` does, so neither names a login. On the settings screen the subtle text colour is darkened to pass 4.5:1 contrast, and each switch carries its field label as its accessible name.
+- A colour attribute that is not a valid hex colour is left out of the box's inline style, where the plugin wrote an empty variable.
+- The Customizer panel of the plugin and its retired empty stylesheet are not carried over.
+
+## [2.77.98] - 2026-12-17
+
+Review notes on the Bible link lists. `content_version` stays at 2.77.96, since no shipped text changes.
+
+### Fixed
+- A ranged item in a list ("Romans 3:23; 5:8-10", "John 1:1, 3-5") is linked whole, not only up to the range.
+- An item after "and" ("Acts 9; 22 and 26", ", and 26") is linked; "and" before a word ("3:23 and 5 others") still is not. A non-breaking space entity counts as a space in the checks.
+
+### Changed
+- Each link made for a later item in a list carries an `aria-label` with the full book, chapter and verse ("Romans 5:8"), so it is clear when links are read out of order. The visible text is unchanged. `tests/bible-links-test.php` gains four checks.
+
 ## [2.77.97] - 2026-12-17
 
 A change to the Bible links. `content_version` stays at 2.77.96, since no shipped text changes.

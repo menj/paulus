@@ -420,6 +420,17 @@ add_action( 'wp_head', 'paulus_canonical_link', 5 );
  */
 function paulus_author_archive_redirect() {
 	$url = paulus_author_redirect_url();
+	// Without Rank Math's Redirections there is no 301 (inc/redirects.php), and
+	// WordPress's own canonical redirect would send ?author=N on to
+	// /author/<login>/ and name the login, and /author/<login>/ names it too:
+	// both answer 404 instead.
+	if ( '' !== $url && ! is_admin() && function_exists( 'paulus_rm_redirections_ready' ) && ! paulus_rm_redirections_ready() ) {
+		global $wp_query;
+		$wp_query->set_404();
+		status_header( 404 );
+		nocache_headers();
+		return;
+	}
 	if ( '' !== $url ) {
 		paulus_redirect( $url );
 	}

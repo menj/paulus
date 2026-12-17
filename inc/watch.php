@@ -572,16 +572,20 @@ add_action( 'wp_dashboard_setup', static function () {
  * Googlebot asked for nearly half a million of them, up to 128,000 a day,
  * each a full render of the home page (the theme never made such links). It
  * is sent to the home page itself, permanently, before WordPress queries the
- * database, so search engines fold them into one and stop asking.
+ * database, so search engines fold them into one and stop asking. Rank Math
+ * answers it through paulus_rm_pre_search() (inc/redirects.php); without Rank
+ * Math's Redirections module the address is not redirected.
+ *
+ * @return string The home page's address, or '' when the request is not one.
  */
-function paulus_fold_query_trap() {
+function paulus_fold_query_trap_url() {
 	$uri = (string) ( $_SERVER['REQUEST_URI'] ?? '' ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
 	$home = (string) wp_parse_url( home_url( '/' ), PHP_URL_PATH );
 	if ( 'GET' === ( $_SERVER['REQUEST_METHOD'] ?? '' ) && preg_match( '#^' . preg_quote( '' === $home ? '/' : $home, '#' ) . '\?j=\d*$#', $uri ) ) {
-		paulus_redirect( home_url( '/' ) );
+		return home_url( '/' );
 	}
+	return '';
 }
-add_action( 'init', 'paulus_fold_query_trap', 0 );
 
 /**
  * An image the theme no longer ships under that name (the WebP copies before
