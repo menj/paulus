@@ -1,7 +1,7 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.96",
+	"content_version": "2.77.101",
 	"prior_hashes": {
 		"journal-was-paul-a-henotheist.json#r77.96": "5a613cf37bdac788573a21b2637e3e4a",
 		"c11-the-verdict.json#r77.96": "d63296eebb738c2f698967cd23247c5b",
@@ -2144,6 +2144,16 @@
 			"file": "journal-satan-paul-and-damascus.json",
 			"image": "dim-oil-lamp-17091611",
 			"date": "2026-12-13 10:00:00"
+		},
+		{
+			"slug": "is-simon-magus-paul",
+			"title": "Is Simon Magus Paul?",
+			"seo_title": "Is Simon Magus Paul?",
+			"meta": "The Pseudo-Clementines never name Paul, but their Simon claims a vision and Peter answers him. What the texts say, and how far it goes.",
+			"excerpt": "A Jewish-Christian romance has Peter refute a man who rests on a vision. What it says, who wrote it, and whether the man is Paul.",
+			"file": "journal-is-simon-magus-paul.json",
+			"image": "met-papyrus-letter",
+			"date": "2026-12-14 09:00:00"
 		}
 	],
 	"pages": [
