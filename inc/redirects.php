@@ -1,7 +1,8 @@
 <?php
 /**
- * Permanent redirects, answered by Rank Math's Redirections module when it
- * is on, and by the theme itself when it is not.
+ * Permanent redirects, answered by Rank Math's Redirections module and by
+ * nothing else. Without that module (or its table) the theme sends no 301:
+ * the address is simply not redirected.
  *
  * Every 301 the theme sends goes through paulus_redirect(). Where the
  * address is a fixed one (a renamed article, a superseded text, an old
@@ -10,9 +11,10 @@
  * and Rank Math answers every later request before WordPress builds the
  * page. Where the address depends on the query (a search from the form,
  * ?author=N) no rule can name it, so Rank Math is asked through its
- * `rank_math/redirection/pre_search` filter instead. Without Rank Math's
- * Redirections module, or without its table, the theme sends the 301 itself,
- * as it always did.
+ * `rank_math/redirection/pre_search` filter instead. The theme sends a 301
+ * itself only for the one request that wrote the rule, and only once Rank
+ * Math holds it; every later request is Rank Math's. The owner set this on
+ * 2026-12-17.
  *
  * Gone addresses (410) are not redirects and never go to Rank Math.
  *
@@ -86,12 +88,14 @@ function paulus_rm_store_redirect( $source, $url, $code = 301 ) {
  *
  * @param string $url    Where to.
  * @param int    $code   Status, 301 by default.
- * @param string $source Path of a fixed old address (no query) to hand to Rank Math as a rule; empty for an address that depends on the query.
+ * @param string $source Path of a fixed old address (no query) to hand to Rank Math as a rule; empty for an address that depends on the query, which Rank Math answers through its filter and the theme never.
  * @return void
  */
 function paulus_redirect( $url, $code = 301, $source = '' ) {
-	if ( '' !== $source && '' === (string) ( $_SERVER['QUERY_STRING'] ?? '' ) ) {
-		paulus_rm_store_redirect( $source, $url, $code );
+	// No Rank Math Redirections, no rule for the address, or an address that
+	// depends on the query: no 301 exists, and the request carries on.
+	if ( '' === $source || '' !== (string) ( $_SERVER['QUERY_STRING'] ?? '' ) || ! paulus_rm_store_redirect( $source, $url, $code ) ) {
+		return;
 	}
 	wp_safe_redirect( $url, $code );
 	exit;
@@ -108,6 +112,12 @@ function paulus_dynamic_redirect_url() {
 	}
 	if ( function_exists( 'paulus_author_redirect_url' ) ) {
 		$url = paulus_author_redirect_url();
+		if ( '' !== $url ) {
+			return $url;
+		}
+	}
+	if ( function_exists( 'paulus_fold_query_trap_url' ) ) {
+		$url = paulus_fold_query_trap_url();
 		if ( '' !== $url ) {
 			return $url;
 		}

@@ -2,6 +2,14 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.100] - 2026-12-17
+
+A change to the redirects. `content_version` stays at 2.77.96, since no shipped text changes.
+
+### Changed
+- Every 301 goes through Rank Math's Redirections module and nowhere else. `paulus_redirect()` returns without redirecting when the module (or its table) is missing, when `PAULUS_NO_RM_REDIRECTS` is set, when the address has no fixed source, or when Rank Math could not store the rule; the theme no longer sends a 301 of its own. With the rule stored, the theme sends the one 301 of the request that wrote it, and Rank Math answers every later one. The `?j=N` fold on the home page is now answered through Rank Math's `pre_search` filter (`paulus_fold_query_trap_url()`) and no longer runs on `init`.
+- `tests/redirects-test.php` checks that `paulus_redirect()` sends nothing and returns when Rank Math is off.
+
 ## [2.77.99] - 2026-12-17
 
 A new module. `content_version` stays at 2.77.96, since no shipped text changes.

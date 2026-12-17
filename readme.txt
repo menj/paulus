@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.99
+Stable tag: 2.77.100
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.100 =
+* Every permanent redirect now goes through Rank Math Redirections and nowhere else. With that module off, the theme sends no 301.
 
 = 2.77.99 =
 * The Abstract Box plugin is now part of the theme: the [abstract] shortcode and block, eight styles, colours and font on one tabbed screen under Settings, Abstract Box. On by default.
@@ -453,6 +456,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.100 =
+Keep Rank Math, Redirections on: without it the old addresses are no longer redirected.
 
 = 2.77.99 =
 No action needed. If the Abstract Box plugin is active, the theme switches it off and keeps its settings.

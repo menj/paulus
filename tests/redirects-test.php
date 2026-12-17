@@ -77,7 +77,13 @@ $check = function ( $label, $got, $want ) use ( &$fails ) {
 	}
 };
 
-// Without Rank Math the theme answers itself: nothing is handed over.
+// Without Rank Math there is no 301: nothing is handed over, and paulus_redirect() returns.
+$returned = false;
+paulus_redirect( 'https://x.test/b/', 301, 'old/post' );
+paulus_redirect( 'https://x.test/b/' );
+$returned = true;
+$check( 'no Rank Math, paulus_redirect() sends nothing and returns', $returned, true );
+
 $check( 'no Rank Math, not ready', paulus_rm_redirections_ready(), false );
 $check( 'no Rank Math, no rule stored', paulus_rm_store_redirect( 'old', 'https://x.test/new/' ), false );
 $check( 'pre_search leaves a null answer', paulus_rm_pre_search( null, '', '' ), null );
