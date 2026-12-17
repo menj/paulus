@@ -1,6 +1,6 @@
 # Paulus: single source of truth
 
-Version 2.77.98. This file holds the fixed facts of the theme and the rules every change follows.
+Version 2.77.99. This file holds the fixed facts of the theme and the rules every change follows.
 
 It settles any disagreement between documents on a matter of fact. Where a document and the code or a data file of record disagree, the code or data file is right and the document is fixed, as `README.md`, "Where each fact lives", says. `.claude/FARUQI.md` holds the principle these facts serve; if the two ever pull apart, stop and ask the owner.
 
@@ -52,6 +52,7 @@ Other decisions recorded in `README.md` and `LICENSES.md`:
 
 - 2026-10-26: serve a WOFF2 conversion of the KFGQPC HAFS Uthmanic Script, accepting that its licence forbids modifying the font.
 - 2026-12-11: the site links Bible references to The Bible Exposed (https://thebible.exposed), the author's reading site for Scripture (`README.md`, Bible links).
+- 2026-12-17: the Abstract Box plugin is built into the theme as a module, on by default (`README.md`, Abstract box). The owner asked for it on 2026-12-17.
 - 2026-11-01: the English Standard Version is the standard English translation of Scripture, declared on the Sources page. Articles written earlier move across in stages (`README.md`, Editorial conventions, Translation). The owner stated on 2026-11-01 that he holds the licence and permission for it.
 - The header menu carries none of the four pages under The Precedent.
 
@@ -131,7 +132,7 @@ An article shows, in order: the title panel (breadcrumb, title, standfirst, byli
 
 ## Plugins the theme has taken over
 
-- A plugin whose work the theme does itself is built in as a module, and the theme switches the plugin off (`inc/plugin-retire.php`, the filter `paulus_retired_plugins`), silently, only once the module is loaded and whole (`paulus_<name>_ready()` answers true), and deletes nothing. The owner set this on 2026-11-19. The plugins are Auto Justify Content, CitePress, Endmark, HrefMaster, Contact Form 7, WP Consent API, Wikipedia Preview, WPS Hide Login, Unlist Posts & Pages and Pretty Search Permalinks.
+- A plugin whose work the theme does itself is built in as a module, and the theme switches the plugin off (`inc/plugin-retire.php`, the filter `paulus_retired_plugins`), silently, only once the module is loaded and whole (`paulus_<name>_ready()` answers true), and deletes nothing. The owner set this on 2026-11-19. The plugins are Auto Justify Content, Abstract Box, CitePress, Endmark, HrefMaster, Contact Form 7, WP Consent API, Wikipedia Preview, WPS Hide Login, Unlist Posts & Pages and Pretty Search Permalinks.
 - A built-in module carries no trace of the plugin it replaces, by the owner's decision of 2026-11-20: its functions, classes, constants, hooks, CSS classes, handles, text domain, file names, menu labels, comments and documents use the theme's own names and the name of the feature. Four things keep an old name, and no others: the detection (the list in `inc/plugin-retire.php` and the check at the head of a module for what only the plugin defines); stored data and the public contracts that existing content holds (a form's post type and option, shortcodes and blocks, hreflang post meta, the options a module reads once from an earlier copy); the consent API's function names and script handle, which other plugins call; and the licence notices (`LICENSES.md` and a `license.txt` beside the code), which the GPL and MIT licences require for other people's code and which the owner's request to remove them did not override.
 - The end mark is fixed by the owner's decision of 2026-11-19: the cameo of Paul, `assets/images/paulus-mark.webp`, 28 px. The End mark screen controls where and when it appears, not what it shows; pages never carry it (`get_settings()` removes `page` from the types, and the screen does not offer it); `get_settings()` forces the symbol, image, size and SVG settings.
 - A plugin taken over needs its licence checked first: GPL v2 or later, MIT, or the owner's own. A plugin without such a licence is not copied into the theme.
@@ -140,7 +141,7 @@ An article shows, in order: the title panel (breadcrumb, title, standfirst, byli
 
 | Kind | Names |
 |---|---|
-| Option | `paulus_options` (every Theme Options field, among them the six `justify_*` keys), `paulus_journal_shipped`, `paulus_justify_imported` (set once the Auto Justify Content options have been copied), the plugin's own `ajc_*` options, read once and left in place, and the CitePress options `paulus_citepress` (its settings), `paulus_citepress_db` (the analytics table's schema version) and `paulus_citepress_imported`; the analytics table is `{prefix}paulus_citepress_analytics`; the Endmark options `paulus_endmark`, `paulus_endmark_presets`, `paulus_endmark_version`, `paulus_endmark_network` and `paulus_endmark_imported`; and the HrefMaster options `paulus_hreflang_post_types`, `paulus_hreflang_admin_bar`, `paulus_hreflang_html_lang`, `paulus_hreflang_woo_shop`, `paulus_hreflang_scheme` and `paulus_hreflang_imported` |
+| Option | `paulus_options` (every Theme Options field, among them the six `justify_*` keys), `paulus_journal_shipped`, `paulus_justify_imported` (set once the Auto Justify Content options have been copied), the plugin's own `ajc_*` options, read once and left in place, and the CitePress options `paulus_citepress` (its settings), `paulus_citepress_db` (the analytics table's schema version) and `paulus_citepress_imported`; the analytics table is `{prefix}paulus_citepress_analytics`; the Abstract Box options `paulus_abstract_box` (its settings, among them `enabled`, on by default) and `paulus_abstract_box_imported`; the Endmark options `paulus_endmark`, `paulus_endmark_presets`, `paulus_endmark_version`, `paulus_endmark_network` and `paulus_endmark_imported`; and the HrefMaster options `paulus_hreflang_post_types`, `paulus_hreflang_admin_bar`, `paulus_hreflang_html_lang`, `paulus_hreflang_woo_shop`, `paulus_hreflang_scheme` and `paulus_hreflang_imported` |
 | Post meta | `_paulus_endmark_disable` (renamed from the plugin's `_endmark_disable`), `hreflang-<code>` and `_hrefmaster_html_lang` (HrefMaster's, kept), `_paulus_order`, `_paulus_label`, `_paulus_series`, `_paulus_series_title`, `_paulus_part_no`, `_paulus_parts`, `_paulus_takeaways`, `_paulus_reviewed` |
 | Term meta | `paulus_order` |
 | Constants | `PAULUS_HIDE_LOGIN`, `PAULUS_SECURITY_LOCK`, `PAULUS_SPAM_THRESHOLD`, `PAULUS_KEEP_DOTFILES`, `PAULUS_ALLOW_CORE_FILES`, `PAULUS_SCHEMA_AUTHOR_NAME`, `PAULUS_SCHEMA_AUTHOR_URL` |

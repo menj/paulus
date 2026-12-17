@@ -31,6 +31,11 @@ function paulus_retired_plugins() {
 			'where' => __( 'Theme Options, Justify', 'paulus' ),
 			'ready' => 'paulus_justify_ready',
 		),
+		'abstract-box/abstract-box.php' => array(
+			'name'  => 'Abstract Box',
+			'where' => __( 'Settings, Abstract Box', 'paulus' ),
+			'ready' => 'paulus_abstract_box_ready',
+		),
 		'citepress/citepress.php' => array(
 			'name'  => 'CitePress',
 			'where' => __( 'the Citations menu', 'paulus' ),

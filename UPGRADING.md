@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.98 to 2.77.99
+
+- Upload the whole theme folder. `content_version` stays at 2.77.96, so the sync does not run. The Abstract box is on from the first page view; to switch it off, see Settings, Abstract Box, Advanced. If the Abstract Box plugin is active, the theme switches it off and copies its settings once; the plugin's files stay where they are and can be deleted when you are content. Clear any page cache.
+
 ### 2.77.97 to 2.77.98
 
 - Upload the whole theme folder. `content_version` stays at 2.77.96, so the sync does not run. Clear any page cache.

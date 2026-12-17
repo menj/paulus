@@ -2,6 +2,17 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.99] - 2026-12-17
+
+A new module. `content_version` stays at 2.77.96, since no shipped text changes.
+
+### Added
+- The Abstract Box plugin (2.2.9) is built in: `inc/abstract-box.php` and `inc/abstract-box/`. The `[abstract]` shortcode and the `abstract-box/abstract` block keep their names, so posts written for the plugin need no change. Eight styles, colour presets, six font stacks, a corner radius, a live preview, optional schema.org JSON-LD, and a tabbed screen (Appearance, Schema, Advanced, Usage) under Settings, Abstract Box. The module is on by default; a switch on the Advanced tab turns it off, and the shortcode then prints its text without the box. The styles and scripts are `assets/css/paulus-abstract-box*.css` and `assets/js/paulus-abstract-box-*.js`, the classes `paulus-abstract-box*`, the colour variables `--paulus-ab-*`. The settings of the plugin are copied once from `abstract_box_options` to `paulus_abstract_box`; the plugin is on the retire list and is switched off once the module is whole. `tests/abstract-box-test.php` has 14 checks.
+
+### Changed
+- A colour attribute that is not a valid hex colour is left out of the box's inline style, where the plugin wrote an empty variable.
+- The Customizer panel of the plugin and its retired empty stylesheet are not carried over.
+
 ## [2.77.98] - 2026-12-17
 
 Review notes on the Bible link lists. `content_version` stays at 2.77.96, since no shipped text changes.
