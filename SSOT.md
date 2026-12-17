@@ -52,7 +52,7 @@ Other decisions recorded in `README.md` and `LICENSES.md`:
 
 - 2026-10-26: serve a WOFF2 conversion of the KFGQPC HAFS Uthmanic Script, accepting that its licence forbids modifying the font.
 - 2026-12-11: the site links Bible references to The Bible Exposed (https://thebible.exposed), the author's reading site for Scripture (`README.md`, Bible links).
-- 2026-12-17: every 301 goes through Rank Math's Redirections module and nowhere else; with the module off, the theme sends no 301 and the address is not redirected (`inc/redirects.php`; `README.md`, Redirects). The owner set this on 2026-12-17.
+- 2026-12-17: every 301 goes through Rank Math's Redirections module and nowhere else, with the exception of WordPress core's own canonical redirects; with the module off, the theme sends no 301 and the address is not redirected, and `?author=N` for a visitor answers 404 so core does not name a login (`inc/redirects.php`; `README.md`, Redirects). The owner set this on 2026-12-17.
 - 2026-12-17: the Abstract Box plugin is built into the theme as a module, on by default (`README.md`, Abstract box). The owner asked for it on 2026-12-17.
 - 2026-11-01: the English Standard Version is the standard English translation of Scripture, declared on the Sources page. Articles written earlier move across in stages (`README.md`, Editorial conventions, Translation). The owner stated on 2026-11-01 that he holds the licence and permission for it.
 - The header menu carries none of the four pages under The Precedent.

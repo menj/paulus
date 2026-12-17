@@ -13,8 +13,9 @@
  * ?author=N) no rule can name it, so Rank Math is asked through its
  * `rank_math/redirection/pre_search` filter instead. The theme sends a 301
  * itself only for the one request that wrote the rule, and only once Rank
- * Math holds it; every later request is Rank Math's. The owner set this on
- * 2026-12-17.
+ * Math holds it; every later request is Rank Math's. The one exception is
+ * WordPress core's own canonical redirects, which the theme leaves alone. The
+ * owner set this on 2026-12-17.
  *
  * Gone addresses (410) are not redirects and never go to Rank Math.
  *
