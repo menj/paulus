@@ -1,8 +1,10 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.94",
+	"content_version": "2.77.96",
 	"prior_hashes": {
+		"journal-was-paul-a-henotheist.json#r77.96": "5a613cf37bdac788573a21b2637e3e4a",
+		"c11-the-verdict.json#r77.96": "d63296eebb738c2f698967cd23247c5b",
 		"c10-from-ibn-hazm-to-al-faruqi-2.json#r77.94": "43194611b89c83be2f06fa6a477894e1",
 		"c10-from-ibn-hazm-to-al-faruqi-2.json#r77.93": "fea3dd9a9f2a9787cb39fbf327729e0a",
 		"c05-seven-doctrines.json#r77.81": "81d3fee26e13b8c732e01061f60ee054",
@@ -2122,6 +2124,26 @@
 			"file": "journal-what-no-eye-has-seen.json",
 			"image": "met-diploma",
 			"date": "2026-12-12 09:00:00"
+		},
+		{
+			"slug": "does-paul-call-satan-a-god",
+			"title": "Does Paul call Satan a god?",
+			"seo_title": "Does Paul call Satan a god?",
+			"meta": "2 Corinthians 4:4 calls Satan 'the god of this age'. What the Greek says, how John's 'ruler' differs, and what the Qurʾān says of Satan.",
+			"excerpt": "A reader says the small-g god in 2 Corinthians 4:4 matches John's 'ruler of this world'. The Greek words, and the Qurʾān on Satan, side by side.",
+			"file": "journal-does-paul-call-satan-a-god.json",
+			"image": "empty-stone-throne-ruins-33175020",
+			"date": "2026-12-13 09:00:00"
+		},
+		{
+			"slug": "satan-paul-and-damascus",
+			"title": "Would Satan send Paul to preach Jesus?",
+			"seo_title": "Satan, Paul and Damascus",
+			"meta": "If the Damascus light had been Satan, why those words? Who reports them, what Paul says of disguises, and what Ananias and Peter add.",
+			"excerpt": "A reader asks why Satan would stop a persecutor and send him to preach. Who reports the voice, and what the Bible says about testing a message.",
+			"file": "journal-satan-paul-and-damascus.json",
+			"image": "dim-oil-lamp-17091611",
+			"date": "2026-12-13 10:00:00"
 		}
 	],
 	"pages": [

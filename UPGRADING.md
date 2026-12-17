@@ -49,9 +49,13 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.96 to 2.77.97
+
+- Upload the whole theme folder. `content_version` stays at 2.77.96, so the sync does not run. Lists of Bible references and "First Corinthians" forms now link; clear any page cache.
+
 ### 2.77.95 to 2.77.96
 
-- Upload the whole theme folder. `content_version` stays at 2.77.94, so the sync does not run. Lists of Bible references and "First Corinthians" forms now link; clear any page cache.
+- Upload the whole theme folder, then run Install or update under Theme Options, Content: `content_version` moves to 2.77.96 and the Journal entries "Does Paul call Satan a god?" and "Would Satan send Paul to preach Jesus?" are created, once.
 
 ### 2.77.94 to 2.77.95
 

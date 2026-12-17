@@ -2,12 +2,23 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
-## [2.77.96] - 2026-12-17
+## [2.77.97] - 2026-12-17
 
-A change to the Bible links. `content_version` stays at 2.77.94, since no shipped text changes.
+A change to the Bible links. `content_version` stays at 2.77.96, since no shipped text changes.
 
 ### Changed
 - `inc/bible-links.php` links every part of a list of references, not only the first: "Acts 9; 22; 26" gives three chapter links, "Romans 3:23, 25; 5:8" gives three verse links (a comma after a verse reads as another verse of that chapter, a semicolon as a new chapter or chapter:verse). A comma is followed only by "and" or a number, so "John 3:16, 5 men" is left alone, and "; 2 Timothy" is read as the book. The forms "First", "Second" and "Third" before the numbered books ("First Corinthians 2:9") are matched too. Quotations, headings and reference marks are still left unlinked. `tests/bible-links-test.php` gains five checks.
+
+## [2.77.96] - 2026-12-13
+
+Two new Journal entries. `content_version` is 2.77.96, since shipped texts are added.
+
+### Added
+- Journal: "Does Paul call Satan a god?" (`journal-does-paul-call-satan-a-god.json`). A reader's objection that the "god" of 2 Corinthians 4:4 is a small-g title like "the ruler of this world" in John 12:31. The entry sets the Greek (`theos` against `archōn`) side by side, reads 1 Corinthians 8:5-6, and sets Sūrah Yā Sīn 36:60 and Ibrāhīm 14:22 against Paul's usage.
+- Journal: "Would Satan send Paul to preach Jesus?" (`journal-satan-paul-and-damascus.json`). A reader's argument that a Satanic Damascus light would not have told Saul to stop persecuting and to preach. The entry says who reports the words (Luke, three times, and not Paul in Galatians), sets 2 Corinthians 11:14-15, Deuteronomy 13:1-3, Galatians 1:8 and 1 John 4:1 as the test, and answers Ananias, the apostles (Galatians 2:9), 2 Peter 3:15 and "a chosen vessel", with short replies on the thorn and Galatians 3:13.
+
+### Changed
+- A footnote in "The verdict" (`c11-the-verdict.json`) no longer adds that neither verse says Paul's teaching came from Satan; it keeps the quotations and the label "the site's own judgment". "Was Paul a henotheist?" links to "Does Paul call Satan a god?" at 2 Corinthians 4:4. Earlier hashes are recorded in `prior_hashes`.
 
 ## [2.77.95] - 2026-12-11
 

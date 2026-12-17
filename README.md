@@ -6,8 +6,8 @@ The theme for **Apostle of Doom**, a Twenty Twenty-Five child theme for a site p
 
 | Item | Value |
 | --- | --- |
-| Version | 2.77.96 (`style.css`; `PAULUS_VERSION` reads it) |
-| Content version | 2.77.94 (`content/manifest.json`) |
+| Version | 2.77.97 (`style.css`; `PAULUS_VERSION` reads it) |
+| Content version | 2.77.96 (`content/manifest.json`) |
 | Parent | Twenty Twenty-Five 1.5 or later, which must stay installed |
 | WordPress | 6.7 or later, tested up to 7.0 |
 | PHP | 8.4 or later |
@@ -22,7 +22,7 @@ WordPress 6.7 or later, PHP 8.4 or later, and the Twenty Twenty-Five parent them
 
 ## Installation
 
-1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.96) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
+1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.97) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
 2. Select **Install site content** from the prompt shown on the dashboard and, to administrators, on the front page (the same button is under Appearance, Theme Options, Content). This creates the sections, articles, pages, menus, featured images and site icon, and sets word-based permalinks if they are still plain.
 3. Review the Book and Publisher tabs. The order link points to the book's page at Langgam Fikir by default; clear it and the button emails the publisher instead.
 4. On later updates, upload the new zip and open any page as an administrator; the structure brings itself up to date. Read UPGRADING.md first: it lists what an update changes on a live site and what it leaves to you.
@@ -298,8 +298,6 @@ The buttons carry the swap too: Read the charges ΚΑΤΗΓΟΡΙΑ and About th
 `inc/bible-links.php` links each Bible reference in the running text and the footnotes of articles, Journal entries and pages to that chapter and verse in the ESV on The Bible Exposed (https://thebible.exposed), the author's reading site for Scripture. The address is `<base>/bible/<book>/<chapter>/#v<verse>`, the form that site's router serves, and a reference to a chapter alone links to the chapter. A range ("Romans 10:6-8") links to its first verse.
 
 The links are made as the text renders (`the_content`, at 16: after the contextual links, which leave a reference they have already linked alone, and before the contents box), so the stored text is untouched and switching the option off removes every link. A reference is a book's name with its capital, or one of its usual abbreviations ("1 Cor.", "Matt.", "Ps."), followed at once by a chapter the book has, and optionally a colon, a verse and a range. "Mark" or "Job" alone is never a reference, a chapter the book lacks is not linked, and the Qurʾān is not touched. No link is made inside a link, a heading, a quotation, a reference mark, code, Arabic, Hebrew, Syriac or Greek. Every reference is linked, not only the first; each link has the class `paulus-bible-link`. The book list (`paulus_bible_books()`) carries the same 66 slugs and chapter counts as `data/books.json` in the TBE theme, and `tests/bible-links-test.php` compares the two when that repository is beside this one.
-
-A list is linked part by part: "Acts 9; 22; 26" gives three chapter links, and "Romans 3:23, 25; 5:8" gives three verse links. "First Corinthians" and its kin are matched as well as "1 Corinthians". Quotations, headings and reference marks are left as they are.
 
 Options: `bible_links` (on by default) and `bible_links_base` (default `https://thebible.exposed`; an address that does not begin with http or https falls back to the default). Filter: `paulus_bible_links_enabled`.
 
