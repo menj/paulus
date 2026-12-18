@@ -4,7 +4,7 @@
  * Tabs (with arrow-key support and remembered selection), colour
  * pickers, conditional rows and the live preview.
  *
- * @package Read_More_Gate
+ * @package Paulus
  * @version 1.1.0
  */
 ( function ( $ ) {

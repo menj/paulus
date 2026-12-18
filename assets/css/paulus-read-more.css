@@ -6,20 +6,20 @@
  * browser without :has() support, these selectors match nothing and the
  * article shows in full.
  *
- * The content container is found with :has(> .paulus-read-more-gate), so the module
+ * The content container is found with :has(> .paulus-read-more-fold), so the module
  * works with any theme markup (.entry-content, .wp-block-post-content
  * and so on) without wrapping the article in an extra element.
  *
- * @package Read_More_Gate
+ * @package Paulus
  * @version 1.1.0
  */
 
-.paulus-read-more-gate {
+.paulus-read-more-fold {
 	display: none;
 }
 
 /* Folded container. */
-.paulus-read-more-on :has(> .paulus-read-more-gate):not(.paulus-read-more-open) {
+.paulus-read-more-on :has(> .paulus-read-more-fold):not(.paulus-read-more-open) {
 	position: relative;
 	max-height: var(--paulus-read-more-height, 600px);
 	overflow: hidden;
@@ -27,7 +27,7 @@
 
 /* Clip vertically only, so wide and full-width blocks keep their bleed. */
 @supports (overflow: clip) {
-	.paulus-read-more-on :has(> .paulus-read-more-gate):not(.paulus-read-more-open) {
+	.paulus-read-more-on :has(> .paulus-read-more-fold):not(.paulus-read-more-open) {
 		overflow-x: visible;
 		overflow-y: clip;
 	}
@@ -46,7 +46,7 @@
 }
 
 /* Fade and button, pinned to the visible bottom edge of the fold. */
-.paulus-read-more-on :has(> .paulus-read-more-gate):not(.paulus-read-more-open) > .paulus-read-more-gate {
+.paulus-read-more-on :has(> .paulus-read-more-fold):not(.paulus-read-more-open) > .paulus-read-more-fold {
 	position: absolute;
 	right: 0;
 	bottom: 0;
@@ -64,7 +64,7 @@
 	pointer-events: none;
 }
 
-.paulus-read-more-gate__button {
+.paulus-read-more-fold__button {
 	appearance: none;
 	display: inline-flex;
 	align-items: center;
@@ -91,14 +91,14 @@
 	transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
-.paulus-read-more-gate__button:hover,
-.paulus-read-more-gate__button:focus-visible {
+.paulus-read-more-fold__button:hover,
+.paulus-read-more-fold__button:focus-visible {
 	border-color: var(--paulus-read-more-button-hover-bg, #111111);
 	background: var(--paulus-read-more-button-hover-bg, #111111);
 	color: var(--paulus-read-more-button-hover-text, #ffffff);
 }
 
-.paulus-read-more-gate__button:focus-visible {
+.paulus-read-more-fold__button:focus-visible {
 	outline: 2px solid var(--paulus-read-more-button-hover-bg, #111111);
 	outline-offset: 3px;
 }
@@ -109,19 +109,19 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-	.paulus-read-more-gate__button {
+	.paulus-read-more-fold__button {
 		transition: none;
 	}
 }
 
 /* Printing always gives the full article. */
 @media print {
-	.paulus-read-more-on :has(> .paulus-read-more-gate) {
+	.paulus-read-more-on :has(> .paulus-read-more-fold) {
 		max-height: none !important;
 		overflow: visible !important;
 	}
 
-	.paulus-read-more-gate {
+	.paulus-read-more-fold {
 		display: none !important;
 	}
 }
