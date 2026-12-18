@@ -36,6 +36,11 @@ function paulus_retired_plugins() {
 			'where' => __( 'Settings, Abstract Box', 'paulus' ),
 			'ready' => 'paulus_abstract_box_ready',
 		),
+		'read-more-gate/read-more-gate.php' => array(
+			'name'  => 'Read More Gate',
+			'where' => __( 'Appearance, Read More', 'paulus' ),
+			'ready' => 'paulus_read_more_ready',
+		),
 		'citepress/citepress.php' => array(
 			'name'  => 'CitePress',
 			'where' => __( 'the Citations menu', 'paulus' ),

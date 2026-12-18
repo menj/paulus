@@ -1,0 +1,429 @@
+/**
+ * Read More gate: settings screen styles.
+ *
+ * Minimal layout on a white card, with the admin colour scheme's accent
+ * colour for active and focused states.
+ *
+ * @package Read_More_Gate
+ * @version 1.1.0
+ */
+
+.paulus-read-more-admin {
+	--paulus-read-more-a-accent: var(--wp-admin-theme-color, #2271b1);
+	--paulus-read-more-a-text: #1e1e1e;
+	--paulus-read-more-a-muted: #646970;
+	--paulus-read-more-a-line: #e2e4e7;
+	--paulus-read-more-a-soft: #f6f7f7;
+	--paulus-read-more-a-surface: #ffffff;
+	--paulus-read-more-a-radius: 8px;
+	max-width: 920px;
+	color: var(--paulus-read-more-a-text);
+}
+
+.paulus-read-more-admin [hidden] {
+	display: none !important;
+}
+
+/* Header ----------------------------------------------------------------- */
+
+.paulus-read-more-admin__header {
+	margin: 24px 0 24px;
+}
+
+.paulus-read-more-admin .paulus-read-more-admin__title {
+	margin: 0 0 6px;
+	padding: 0;
+	font-size: 24px;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.paulus-read-more-admin__lead {
+	max-width: 62ch;
+	margin: 0;
+	color: var(--paulus-read-more-a-muted);
+	font-size: 14px;
+	line-height: 1.6;
+}
+
+/* Tabs ------------------------------------------------------------------- */
+
+.paulus-read-more-tabs {
+	display: flex;
+	gap: 4px;
+	margin: 0 0 24px;
+	border-bottom: 1px solid var(--paulus-read-more-a-line);
+}
+
+.paulus-read-more-tabs__tab {
+	appearance: none;
+	margin: 0 0 -1px;
+	padding: 12px 16px;
+	border: 0;
+	border-bottom: 2px solid transparent;
+	background: none;
+	color: var(--paulus-read-more-a-muted);
+	font-size: 14px;
+	font-weight: 500;
+	cursor: pointer;
+	transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.paulus-read-more-tabs__tab:hover {
+	color: var(--paulus-read-more-a-text);
+}
+
+.paulus-read-more-tabs__tab.is-active {
+	border-bottom-color: var(--paulus-read-more-a-accent);
+	color: var(--paulus-read-more-a-text);
+}
+
+.paulus-read-more-tabs__tab:focus-visible {
+	border-radius: 2px;
+	outline: 2px solid var(--paulus-read-more-a-accent);
+	outline-offset: -2px;
+	box-shadow: none;
+}
+
+/* Card and rows ---------------------------------------------------------- */
+
+.paulus-read-more-card {
+	border: 1px solid var(--paulus-read-more-a-line);
+	border-radius: var(--paulus-read-more-a-radius);
+	background: var(--paulus-read-more-a-surface);
+}
+
+.paulus-read-more-field {
+	display: grid;
+	grid-template-columns: 220px minmax(0, 1fr);
+	gap: 8px 32px;
+	padding: 20px 24px;
+	border-top: 1px solid var(--paulus-read-more-a-line);
+}
+
+.paulus-read-more-card > .paulus-read-more-field:first-child {
+	border-top: 0;
+}
+
+.paulus-read-more-field__label {
+	padding-top: 6px;
+	font-weight: 500;
+}
+
+.paulus-read-more-field__help {
+	max-width: 58ch;
+	margin: 8px 0 0;
+	color: var(--paulus-read-more-a-muted);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+.paulus-read-more-admin input[type="text"],
+.paulus-read-more-admin input[type="number"] {
+	min-height: 36px;
+	border-color: #c3c4c7;
+	border-radius: 6px;
+	box-shadow: none;
+}
+
+.paulus-read-more-admin input[type="text"]:focus,
+.paulus-read-more-admin input[type="number"]:focus {
+	border-color: var(--paulus-read-more-a-accent);
+	box-shadow: 0 0 0 1px var(--paulus-read-more-a-accent);
+}
+
+/* Number with unit ------------------------------------------------------- */
+
+.paulus-read-more-number {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.paulus-read-more-number input[type="number"] {
+	width: 110px;
+}
+
+.paulus-read-more-number__unit {
+	color: var(--paulus-read-more-a-muted);
+}
+
+/* Switch ----------------------------------------------------------------- */
+
+.paulus-read-more-switch {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 12px;
+	padding-top: 4px;
+	cursor: pointer;
+}
+
+.paulus-read-more-switch input {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: 0;
+	opacity: 0;
+}
+
+.paulus-read-more-switch__track {
+	position: relative;
+	flex: none;
+	width: 36px;
+	height: 20px;
+	border-radius: 999px;
+	background: #c3c4c7;
+	transition: background-color 0.15s ease;
+}
+
+.paulus-read-more-switch__track::after {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	background: #ffffff;
+	transition: transform 0.15s ease;
+}
+
+.paulus-read-more-switch input:checked + .paulus-read-more-switch__track {
+	background: var(--paulus-read-more-a-accent);
+}
+
+.paulus-read-more-switch input:checked + .paulus-read-more-switch__track::after {
+	transform: translateX(16px);
+}
+
+.paulus-read-more-switch input:focus-visible + .paulus-read-more-switch__track {
+	outline: 2px solid var(--paulus-read-more-a-accent);
+	outline-offset: 2px;
+}
+
+/* Segmented control ------------------------------------------------------ */
+
+.paulus-read-more-segmented {
+	display: inline-flex;
+	padding: 3px;
+	border-radius: 8px;
+	background: var(--paulus-read-more-a-soft);
+}
+
+.paulus-read-more-segmented__item {
+	position: relative;
+	cursor: pointer;
+}
+
+.paulus-read-more-segmented__item input {
+	position: absolute;
+	opacity: 0;
+}
+
+.paulus-read-more-segmented__item span {
+	display: block;
+	padding: 7px 16px;
+	border-radius: 6px;
+	color: var(--paulus-read-more-a-muted);
+	font-weight: 500;
+}
+
+.paulus-read-more-segmented__item input:checked + span {
+	background: var(--paulus-read-more-a-surface);
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+	color: var(--paulus-read-more-a-text);
+}
+
+.paulus-read-more-segmented__item input:focus-visible + span {
+	outline: 2px solid var(--paulus-read-more-a-accent);
+	outline-offset: 1px;
+}
+
+/* Checkbox lists --------------------------------------------------------- */
+
+.paulus-read-more-checklist {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+	gap: 8px 16px;
+	padding-top: 4px;
+}
+
+.paulus-read-more-checklist--scroll {
+	max-height: 240px;
+	padding: 12px;
+	overflow-y: auto;
+	border: 1px solid var(--paulus-read-more-a-line);
+	border-radius: 6px;
+}
+
+.paulus-read-more-check {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.paulus-read-more-check input {
+	margin: 0;
+}
+
+/* Colour schemes --------------------------------------------------------- */
+
+.paulus-read-more-schemes {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+	gap: 12px;
+}
+
+.paulus-read-more-schemes__item {
+	position: relative;
+	cursor: pointer;
+}
+
+.paulus-read-more-schemes__item input {
+	position: absolute;
+	opacity: 0;
+}
+
+.paulus-read-more-schemes__card {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	padding: 12px;
+	border: 1px solid var(--paulus-read-more-a-line);
+	border-radius: var(--paulus-read-more-a-radius);
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.paulus-read-more-schemes__item input:checked + .paulus-read-more-schemes__card {
+	border-color: var(--paulus-read-more-a-accent);
+	box-shadow: 0 0 0 1px var(--paulus-read-more-a-accent);
+}
+
+.paulus-read-more-schemes__item input:focus-visible + .paulus-read-more-schemes__card {
+	outline: 2px solid var(--paulus-read-more-a-accent);
+	outline-offset: 2px;
+}
+
+.paulus-read-more-schemes__swatch {
+	display: flex;
+}
+
+.paulus-read-more-schemes__swatch i {
+	display: block;
+	width: 22px;
+	height: 22px;
+	margin-right: -6px;
+	border: 2px solid var(--paulus-read-more-a-surface);
+	border-radius: 50%;
+	box-shadow: 0 0 0 1px var(--paulus-read-more-a-line);
+}
+
+.paulus-read-more-schemes__swatch .paulus-read-more-schemes__custom {
+	background: conic-gradient(#e64545, #e6c845, #45e67a, #45b3e6, #8a45e6, #e64545);
+}
+
+.paulus-read-more-schemes__name {
+	font-weight: 500;
+}
+
+/* Custom colours --------------------------------------------------------- */
+
+.paulus-read-more-colours {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+	gap: 16px 24px;
+}
+
+.paulus-read-more-colour label {
+	display: block;
+	margin-bottom: 6px;
+	color: var(--paulus-read-more-a-muted);
+	font-size: 13px;
+}
+
+/* Preview ---------------------------------------------------------------- */
+
+.paulus-read-more-preview__page {
+	position: relative;
+	height: 240px;
+	padding: 28px 32px;
+	overflow: hidden;
+	box-sizing: border-box;
+	border: 1px solid var(--paulus-read-more-a-line);
+	border-radius: var(--paulus-read-more-a-radius);
+	background: var(--paulus-read-more-p-fade, #ffffff);
+}
+
+.paulus-read-more-preview__line {
+	display: block;
+	height: 10px;
+	margin-bottom: 14px;
+	border-radius: 5px;
+	background: var(--paulus-read-more-p-text, #111111);
+	opacity: 0.16;
+}
+
+.paulus-read-more-preview__gate {
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
+	height: var(--paulus-read-more-p-fade-height, 160px);
+	padding-bottom: 24px;
+	box-sizing: border-box;
+	background: linear-gradient(to bottom, transparent 0%, var(--paulus-read-more-p-fade, #ffffff) 72%);
+}
+
+.paulus-read-more-preview__button {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	padding: 0 28px;
+	box-sizing: border-box;
+	border: 1px solid var(--paulus-read-more-p-border, #111111);
+	border-radius: var(--paulus-read-more-p-radius, 4px);
+	background: var(--paulus-read-more-p-bg, #ffffff);
+	color: var(--paulus-read-more-p-text, #111111);
+	font-size: 15px;
+	font-weight: 500;
+	transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.paulus-read-more-preview__page:hover .paulus-read-more-preview__button {
+	border-color: var(--paulus-read-more-p-hover-bg, #111111);
+	background: var(--paulus-read-more-p-hover-bg, #111111);
+	color: var(--paulus-read-more-p-hover-text, #ffffff);
+}
+
+/* Actions ---------------------------------------------------------------- */
+
+.paulus-read-more-actions {
+	margin: 24px 0 0;
+}
+
+.paulus-read-more-actions .button-primary {
+	min-height: 40px;
+	padding: 0 20px;
+	border-radius: 6px;
+}
+
+/* Small screens ---------------------------------------------------------- */
+
+@media (max-width: 782px) {
+	.paulus-read-more-field {
+		grid-template-columns: minmax(0, 1fr);
+		padding: 16px;
+	}
+
+	.paulus-read-more-field__label {
+		padding-top: 0;
+	}
+
+	.paulus-read-more-tabs {
+		overflow-x: auto;
+	}
+}
