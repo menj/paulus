@@ -8,8 +8,8 @@
  * the settings are under Appearance, Read More.
  *
  * On the first load, paulus_read_more_import() takes over the settings of an
- * earlier standalone copy (the plugin Read More Gate), under the theme's own
- * names. inc/plugin-retire.php switches a leftover copy of that plugin off,
+ * earlier standalone plugin, under the theme's own
+ * names. inc/plugin-retire.php switches a leftover copy off,
  * and this module adds nothing while it is still loaded.
  *
  * @package Paulus

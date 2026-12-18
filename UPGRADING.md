@@ -51,7 +51,7 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ### 2.77.101 to 2.77.102
 
-- Upload the whole theme folder. `content_version` stays at 2.77.101, so the sync does not run. Long Journal entries fold from the first page view; to switch the fold off or to change it, see Appearance, Read More. If the Read More Gate plugin is active, the theme switches it off and copies its settings once (not its post types: the fold is for the Journal only); its files stay where they are and can be deleted when you are content. Clear any page cache. Check a long entry on a phone and on a dark colour scheme.
+- Upload the whole theme folder. `content_version` stays at 2.77.101, so the sync does not run. Long Journal entries fold from the first page view; to switch the fold off or to change it, see Appearance, Read More. If the standalone Read More plugin is active, the theme switches it off and copies its settings once (not its post types: the fold is for the Journal only); its files stay where they are and can be deleted when you are content. Clear any page cache. Check a long entry on a phone and on a dark colour scheme.
 
 ### 2.77.100 to 2.77.101
 

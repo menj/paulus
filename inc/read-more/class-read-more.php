@@ -18,7 +18,7 @@ defined( 'ABSPATH' ) || exit;
 
 
 /**
- * Read More gate module.
+ * Read more module.
  */
 final class Paulus_Read_More {
 

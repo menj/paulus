@@ -37,7 +37,7 @@ function paulus_retired_plugins() {
 			'ready' => 'paulus_abstract_box_ready',
 		),
 		'read-more-gate/read-more-gate.php' => array(
-			'name'  => 'Read More Gate',
+			'name'  => 'Read More',
 			'where' => __( 'Appearance, Read More', 'paulus' ),
 			'ready' => 'paulus_read_more_ready',
 		),

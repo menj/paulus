@@ -1,5 +1,5 @@
 /**
- * Read More gate: front-end behaviour.
+ * Read more: front-end behaviour.
  *
  * Opens the fold when the reader presses the button, when keyboard focus
  * moves into the folded part, or when a link targets an anchor inside it

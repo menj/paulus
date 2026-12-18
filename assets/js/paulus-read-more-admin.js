@@ -1,5 +1,5 @@
 /**
- * Read More gate: settings screen behaviour.
+ * Read more: settings screen behaviour.
  *
  * Tabs (with arrow-key support and remembered selection), colour
  * pickers, conditional rows and the live preview.
