@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.109
+Stable tag: 2.77.111
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,12 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.111 =
+* The Qurʾān is now quoted in the translation of Abdullah Yusuf Ali throughout the site.
+
+= 2.77.110 =
+* Scripture quotations in the recent Journal entries checked, and four passages corrected or made more exact.
 
 = 2.77.109 =
 * New Journal entry: "Muhammad Ali Jauhar on Paul: pages from prison". The chapter "Modern voices" links to it.
@@ -485,6 +491,12 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.111 =
+The English of the Qurʾān changes to Abdullah Yusuf Ali in 48 texts on the next sync. No other change.
+
+= 2.77.110 =
+Corrections to two Journal entries and five chapters on the next sync. No other change.
 
 = 2.77.109 =
 One new Journal entry and one updated chapter on the next sync. No other change.
