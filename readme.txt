@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.116
+Stable tag: 2.77.117
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.117 =
+* New Journal entry: The righteous shall live by his faith: the word Paul left out.
 
 = 2.77.116 =
 * The Islamic view of Paul is answered in brief, with a table of the scholars who judged him, a table of the reports said to favour him, and a new answer on whether Muslims invented the charge. Contextual links now go straight to the current addresses, without a redirect.
@@ -506,6 +509,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.117 =
+One new Journal entry, and small changes in one article on the next sync.
 
 = 2.77.116 =
 Four texts change on the next sync. Contextual links use the current addresses.

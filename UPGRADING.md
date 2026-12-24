@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.116 to 2.77.117
+
+- Upload the whole theme folder. `content_version` is 2.77.117, so the sync adds one Journal entry and updates one article.
+
 ### 2.77.115 to 2.77.116
 
 - Upload the whole theme folder. `content_version` is 2.77.116, so the sync updates four texts.
@@ -747,7 +751,8 @@ Everything below is a plan, open to change. Each item says why it is here. An it
 
 ### Ideas
 
-- The gap list of Journal entries is finished (done: Jauhar, in "Muhammad Ali Jauhar on Paul"; the critics' PAUL acronym, in "P, A, U, L: four arguments for Paul, answered"; al-Qurṭubī, in "Al-Qurṭubī on Paul"; Rashīd Riḍā, in the chapter "Modern voices"; Ibn Taymiyyah, in "Ibn Taymiyyah on Paul"; the Ebionites and the Pseudo-Clementines, in "Is Simon Magus Paul?"; the guesses about Paul's wife, in "Four guesses about Paul's wife").
+- Gap list of Journal entries, second round. The first list ran out, so every article was searched for topics of Paul's that the site did not treat. Open: the last Adam and the "spiritual body" (1 Corinthians 15); baptism on behalf of the dead (1 Corinthians 15:29); the "lawless one" (2 Thessalonians 2); the veil of Moses (2 Corinthians 3); believers before unbelieving judges (1 Corinthians 6). Done: Habakkuk 2:4, in "The righteous shall live by his faith".
+- The first gap list is finished (done: Jauhar, in "Muhammad Ali Jauhar on Paul"; the critics' PAUL acronym, in "P, A, U, L: four arguments for Paul, answered"; al-Qurṭubī, in "Al-Qurṭubī on Paul"; Rashīd Riḍā, in the chapter "Modern voices"; Ibn Taymiyyah, in "Ibn Taymiyyah on Paul"; the Ebionites and the Pseudo-Clementines, in "Is Simon Magus Paul?"; the guesses about Paul's wife, in "Four guesses about Paul's wife").
 - A pinned lead among the featured entries. The newest featured entry leads; a pinned one would need a field and a rule for when it stops leading.
 
 - Refuse `wp-admin/includes/*.php` and `wp-config.php` by address in the core-file block. `wp-config.php` holds the database password, and the error logs show bots asking for core files by address.

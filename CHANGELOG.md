@@ -2,6 +2,19 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.117] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.117, since shipped text changes.
+
+### Added
+- Journal: "The righteous shall live by his faith: the word Paul left out" (`journal-habakkuk-the-word-paul-cut.json`, dated 2027-01-12 09:00, cover `paul-dunce-ink`). It sets Habakkuk 2:4 in Hebrew and Greek beside Romans 1:17 and Galatians 3:11, with the Qumran commentary, Makkot 24a, Hebrews, James and the opening of al-Bukhārī's Book of Faith.
+
+### Changed
+- `c06-twisting-the-scriptures-3.json` links to the new entry.
+
+### Fixed
+- `c06-twisting-the-scriptures-3.json`: the Greek given for "as it is written" was not Paul's. It now reads *kathōs gegraptai*, as in 1 Corinthians 2:9.
+
 ## [2.77.116] - 2026-12-28
 
 The Islamic view of Paul is answered in brief on the pages that treat it, and the contextual links stop passing through redirects. `content_version` is 2.77.116, since shipped text changes in four files.
