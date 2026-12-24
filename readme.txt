@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.105
+Stable tag: 2.77.106
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,11 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.106 =
+* New Journal entry: "Ibn Taymiyyah on Paul", with volume and page for each passage.
+* The chapter on the early Islamic record quotes Ibn Taymiyyah in the words found on the page it cites.
+* "Sam Shamoun on Paul, checked" no longer promises a second entry.
 
 = 2.77.105 =
 * Five core pages gain a short section each, answering what Sam Shamoun said of Paul on the PBD Podcast: "Was Paul the founder of Christianity?", "By their fruits", "How Paul came to own the New Testament", "Seven doctrines: the law and the covenant" and "Women, slaves, Caesar and the witnesses of conscience". Each links to the Journal entry.
@@ -471,6 +476,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.106 =
+One new Journal entry and two corrected texts on the next sync. No other change.
 
 = 2.77.105 =
 Five pages are updated on the next sync. No other change.

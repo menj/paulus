@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.105 to 2.77.106
+
+- Upload the whole theme folder. `content_version` is 2.77.106, so the sync adds one Journal entry and updates one chapter and one Journal entry. Nothing else changes.
+
 ### 2.77.104 to 2.77.105
 
 - Upload the whole theme folder. `content_version` is 2.77.105, so the sync updates five pages (the chapters named in CHANGELOG.md). Nothing else changes.
@@ -702,7 +706,7 @@ Everything below is a plan, open to change. Each item says why it is here. An it
 
 ### Ideas
 
-- More Journal entries from the gap list: Ibn Taymiyya on Paul and Ibn Saba; Rashīd Riḍā, Jouhar and al-Qurṭubī; (done: the Ebionites and the Pseudo-Clementines, in "Is Simon Magus Paul?"; the guesses about Paul's wife, in "Four guesses about Paul's wife") and a reply chapter built on the critics' PULL test. Each fills a question that readers raise and the site does not yet answer.
+- More Journal entries from the gap list: Rashīd Riḍā, Jouhar and al-Qurṭubī; (done: Ibn Taymiyyah, in "Ibn Taymiyyah on Paul"; the Ebionites and the Pseudo-Clementines, in "Is Simon Magus Paul?"; the guesses about Paul's wife, in "Four guesses about Paul's wife") and a reply chapter built on the critics' PULL test. Each fills a question that readers raise and the site does not yet answer.
 - A pinned lead among the featured entries. The newest featured entry leads; a pinned one would need a field and a rule for when it stops leading.
 
 - Refuse `wp-admin/includes/*.php` and `wp-config.php` by address in the core-file block. `wp-config.php` holds the database password, and the error logs show bots asking for core files by address.

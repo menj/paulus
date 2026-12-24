@@ -2,6 +2,17 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.106] - 2026-12-27
+
+A new Journal entry and two corrections. `content_version` is 2.77.106, since shipped text changes.
+
+### Added
+- Journal: "Ibn Taymiyyah on Paul" (`journal-ibn-taymiyyah-on-paul.json`, dated 2026-12-29 09:00, cover `paul-portrait-stone`). It gives his passages on Paul from *Minhāj al-Sunnah*, *al-Jawāb al-Ṣaḥīḥ* and *Majmūʿ al-Fatāwā*, read at shamela.ws, with volume and page, his judgement on the al-Shaʿbī report, and a note that the letter *al-Jawāb al-Ṣaḥīḥ* answers is by Paul of Antioch. The translations are ours and are flagged to be checked against print.
+
+### Fixed
+- `c10-the-early-islamic-record-2.json`: the Arabic quoted from *Majmūʿ al-Fatāwā* 28:483 is not on that page. The sentence that is there replaces it, with its transliteration and translation, and the section links to the new entry.
+- `journal-sam-shamoun-on-paul.json`: the promise of a separate entry on his claims about Islam is removed, since the site answers only what he said of Paul.
+
 ## [2.77.105] - 2026-12-27
 
 Five pages gain a section. `content_version` is 2.77.105, since shipped text changes.
