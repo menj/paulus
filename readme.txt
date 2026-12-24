@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.102
+Stable tag: 2.77.103
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.103 =
+* New Journal entry: "Four guesses about Paul's wife", from four Christian writers on the question. It sets out what each answer rests on, tests the steps against Galatians and 1 Corinthians, and ends on what the verses allow. Dated 25 December 2026.
 
 = 2.77.102 =
 * Read More is now part of the theme, for Journal entries only: a long entry folds behind a fade and a "Read Full Article" button, with the whole text left in the page for search engines. Settings under Appearance, Read More. On by default.
@@ -462,6 +465,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.103 =
+A new Journal entry is added on the next sync. No other change.
 
 = 2.77.102 =
 No action needed. Long Journal entries fold from the first page view; if the standalone Read More plugin is active, the theme switches it off and keeps its settings.
