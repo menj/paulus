@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.119
+Stable tag: 2.77.120
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.120 =
+* New Journal entry: The last Adam: the half-verse Paul added to Genesis.
 
 = 2.77.119 =
 * New Journal entry: The veil of Moses: the motive Paul added.
@@ -515,6 +518,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.120 =
+One new Journal entry, and a small change in one article on the next sync.
 
 = 2.77.119 =
 One new Journal entry, and small changes in two texts on the next sync.

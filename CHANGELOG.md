@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.120] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.120, since shipped text changes.
+
+### Added
+- Journal: "The last Adam: the half-verse Paul added to Genesis" (`journal-the-last-adam.json`, dated 2027-01-19 09:00, cover `wind-blowing-dust-desert-5976943`). It sets 1 Corinthians 15:35-50 beside Genesis 2:7, Philo, Luke 24, the prophets, the Qurʾān and al-Bukhārī nos. 3349 and 4935.
+
+### Changed
+- `c06-twisting-the-scriptures-2.json` links to the new entry.
+
 ## [2.77.119] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.119, since shipped text changes.

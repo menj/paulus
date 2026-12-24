@@ -1,8 +1,9 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.119",
+	"content_version": "2.77.120",
 	"prior_hashes": {
+		"c06-twisting-the-scriptures-2.json#r77.119": "69d594a7446d61d3d6891584c2b1dcbe",
 		"c06-the-gospels-and-the-new-covenant.json#r77.118": "7b1dcd67e1a705a4d5fd1d6d69bce7fa",
 		"answers.json#r77.118": "2a677d06a56819f41abc7899ab572683",
 		"c06-twisting-the-scriptures-3.json#r77.116": "277590263c065768c36064d0c9143598",
@@ -2336,6 +2337,16 @@
 			"file": "journal-the-veil-of-moses.json",
 			"image": "rembrandt-moses",
 			"date": "2027-01-14 09:00:00"
+		},
+		{
+			"slug": "the-last-adam",
+			"title": "The last Adam: the half-verse Paul added to Genesis",
+			"seo_title": "The last Adam: Paul and Genesis",
+			"meta": "Paul calls Jesus the last Adam and says it is written. Genesis 2:7 has only one Adam. Compare the texts side by side.",
+			"excerpt": "Paul quotes Genesis on the making of Adam and adds a second Adam, a life-giving spirit. Genesis, the prophets, Luke and the Qurʾān are set beside him.",
+			"file": "journal-the-last-adam.json",
+			"image": "wind-blowing-dust-desert-5976943",
+			"date": "2027-01-19 09:00:00"
 		}
 	],
 	"pages": [
