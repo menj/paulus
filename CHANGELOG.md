@@ -2,6 +2,14 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.115] - 2026-12-28
+
+Two texts link to the full Muslim reply on islamicdilemma.info. `content_version` is 2.77.115, since shipped text changes in two files.
+
+### Changed
+- `islamic-dilemma.json`: the "Further reading on the Islamic dilemma" box lists Islamic Dilemma Is No Dilemma, linked to `https://islamicdilemma.info/muslim-response/`.
+- `answers.json`: the answer to "Does the Qurʾān confirm the New Testament?" ends with a link to the same page.
+
 ## [2.77.114] - 2026-12-28
 
 The older notes to Islamic sources were checked in Arabic on al-Maktabah al-Shāmilah. `content_version` is 2.77.114, since shipped text changes in 23 files.
