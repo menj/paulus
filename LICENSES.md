@@ -22,7 +22,7 @@ Two typefaces are not free for a public site. Sabon Next LT is a Monotype font w
 
 ## Scripture
 
-The Greek of the New Testament passages quoted in the articles is from the SBL Greek New Testament (SBLGNT), edited by Michael W. Holmes, copyright 2010 Society of Biblical Literature and Logos Bible Software, used under the Creative Commons Attribution 4.0 International licence (https://creativecommons.org/licenses/by/4.0/); the textual apparatus sigla were removed. The English beneath it is the King James Version, in the public domain outside the United Kingdom. Qurʾānic verses are quoted in Arabic with English renderings following Saheeh International, as the Sources page states.
+The Greek of the New Testament passages quoted in the articles is from the SBL Greek New Testament (SBLGNT), edited by Michael W. Holmes, copyright 2010 Society of Biblical Literature and Logos Bible Software, used under the Creative Commons Attribution 4.0 International licence (https://creativecommons.org/licenses/by/4.0/); the textual apparatus sigla were removed. The English beneath it is the King James Version, in the public domain outside the United Kingdom. Qurʾānic verses are quoted in Arabic with the English translation of Abdullah Yusuf Ali (first published 1934–1937), as the Sources page states.
 
 ## Icons
 

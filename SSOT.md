@@ -1,6 +1,6 @@
 # Paulus: single source of truth
 
-Version 2.77.110. This file holds the fixed facts of the theme and the rules every change follows.
+Version 2.77.111. This file holds the fixed facts of the theme and the rules every change follows.
 
 It settles any disagreement between documents on a matter of fact. Where a document and the code or a data file of record disagree, the code or data file is right and the document is fixed, as `README.md`, "Where each fact lives", says. `.claude/FARUQI.md` holds the principle these facts serve; if the two ever pull apart, stop and ask the owner.
 
@@ -83,7 +83,7 @@ The suffix " | Apostle of Doom" is 18 characters (3 for " | ", 15 for the name),
 
 | Key | Holds | Rule |
 |---|---|---|
-| `content_version` | The version of the shipped content (2.77.110) | The automatic sync runs only when this differs from the site's record; Install or update under Theme Options, Content runs it at any time. Raise it with any change the sync carries: shipped text, titles, search titles, descriptions, images, the structure or the menu. Leave it alone when none of these changes |
+| `content_version` | The version of the shipped content (2.77.111) | The automatic sync runs only when this differs from the site's record; Install or update under Theme Options, Content runs it at any time. Raise it with any change the sync carries: shipped text, titles, search titles, descriptions, images, the structure or the menu. Leave it alone when none of these changes |
 | `nav_version` | The version of the header menu | Raise it, with `content_version`, when the menu's shipped links change |
 | `parts` | The three sections, in order | Each has `slug`, `name`, `description`, `seo_title`, `meta` and an image |
 | `posts` | The 56 articles of the reading path (16 in The Man, 28 in The Charges, 12 in The Witnesses) | Array order is the reading order. `part` names the section, and `label`, `series`, `series_title`, `part_no` and `parts` set the counts. `was` names a text's earlier file, so its recorded hashes carry over; `was_slug` renames a post in place |
@@ -164,6 +164,8 @@ All English prose follows the `anti-ai-writing-style` skill: no contractions, no
 ### Scripture
 
 The Greek of the New Testament is the SBL Greek New Testament. The English beneath it is the English Standard Version, except in articles not yet moved across, which still carry the King James Version. ESV wording comes from the text the ESV API supplies and is never typed from memory, and every quoted phrase is checked word for word against it. A page that quotes the ESV ends with `[paulus_esv_notice]`, Crossway's notice, and its footnotes read "(SBLGNT; ESV)". An article moves across whole, picture captions included, so no article mixes two translations. Quotations from scholars, ancient writers and translated commentary keep their authors' wording. The ESV is never quoted in material released under a Creative Commons licence.
+
+The Qurʾān is quoted in English from Abdullah Yusuf Ali only, in the wording the later editions print, with "Allah" for "God" and "messenger" for "apostle" (from 2.77.111). The Sources page declares it.
 
 ### Quoting commentary
 

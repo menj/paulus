@@ -2,6 +2,18 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.111] - 2026-12-28
+
+The Qurʾān is quoted in the translation of Abdullah Yusuf Ali throughout the site, by the owner's rule. `content_version` is 2.77.111, since shipped text changes.
+
+### Changed
+- 48 texts in `content/articles/` move from Saheeh International to Abdullah Yusuf Ali: the quotations, the figure captions, the footnotes and the entry on the Sources page. Sentences that lead into a quotation are adjusted where the new wording needs it. The old texts are added to `prior_hashes`.
+- The wording is that of the later editions, with "Allah" for "God" and "messenger" for "apostle". The online text reads "one Allah" in 4:171, 5:73, 9:31 and 18:110; these are corrected to "One God", as the 1946 printing has it.
+- The rule is recorded in `.claude/CLAUDE.md`, `README.md` and `SSOT.md`, and `LICENSES.md` names the translation.
+
+### Added
+- `tests/quran-translation-test.php` fails if an article names another translation or carries a phrase of the old one.
+
 ## [2.77.110] - 2026-12-28
 
 Corrections after the Bible and Qurʾān quotations in the six latest Journal entries, and in the matching chapter sections, were compared with the ESV and Saheeh International. The quoted words all matched. `content_version` is 2.77.110, since shipped text changes.

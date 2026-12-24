@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.110 to 2.77.111
+
+- Upload the whole theme folder. `content_version` is 2.77.111, so the sync updates 48 articles, pages and Journal entries. An article edited on the site is left as it is, so check any such article for the old translation of the Qurʾān.
+
 ### 2.77.109 to 2.77.110
 
 - Upload the whole theme folder. `content_version` is 2.77.110, so the sync updates two Journal entries and five chapters. Nothing else changes.
@@ -703,7 +707,7 @@ Everything below is a plan, open to change. Each item says why it is here. An it
 
 ### Next
 
-- Check the Journal quotations against print. The entries from 2.77.82 to 2.77.92 quote or paraphrase the ESV, Saheeh International, the Didache, Justin, Plutarch, Herodotus, Livy, al-Nawawī, Origen, Jerome, 1 Clement and Thomas, and each footnote that says "check against print" waits for the owner or an editor with the volume and page.
+- Check the Journal quotations against print. The entries from 2.77.82 to 2.77.92 quote or paraphrase the ESV, the Didache, Justin, Plutarch, Herodotus, Livy, al-Nawawī, Origen, Jerome, 1 Clement and Thomas, and each footnote that says "check against print" waits for the owner or an editor with the volume and page.
 - Check the Print and Save as PDF layout on the live site. It was tested through Chromium with fallback fonts only; look at the theme's own fonts, the page numbers and the "References" heading, and clear the page caches first.
 - Mobile follow-ups from the 2.77.24 audit: raise the 12 to 13.6 px kickers, labels and colophon to 14 px, and reserve space on the chronology page (layout shift 0.075 at 375 px). Both change the design, so they wait for the owner.
 - Finish the move to the ESV. Articles written before 1 November 2026 still quote the King James Version beneath the Greek, and the Sources page says so. Each moves across whole, picture captions included, so no article mixes two translations. The largest are left for last: *ʿĪsā in his own words*, *The prayer ʿĪsā taught*, *Original sin*, *The Greek body and the Jewish bed* and *Justification by faith*.
