@@ -2,6 +2,19 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.119] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.119, since shipped text changes.
+
+### Added
+- Journal: "The veil of Moses: the motive Paul added" (`journal-the-veil-of-moses.json`, dated 2027-01-14 09:00, cover `rembrandt-moses`). It sets 2 Corinthians 3 beside Exodus 34, with Targum Onkelos, Rashi, Ibn Ezra, the Gospels, the Qurʾān and al-Bukhārī no. 3.
+
+### Changed
+- `c06-the-gospels-and-the-new-covenant.json` links to the new entry.
+
+### Fixed
+- `answers.json`: "is a "the ministry of death"" in the answer on the law now reads as a sentence.
+
 ## [2.77.118] - 2026-12-28
 
 Pullquotes. `content_version` stays 2.77.117, since no shipped text changes.
