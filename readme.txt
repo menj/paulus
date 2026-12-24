@@ -155,7 +155,7 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 == Changelog ==
 
 = 2.77.113 =
-* The Journal entry on Sam Shamoun is rewritten: his words are quoted in full from the transcript, with links to the time in the video, and each is answered.
+* The Journal entry on Sam Shamoun is rewritten: his words are quoted in full from the transcript, with links to the time in the video, and each is answered. Two tables and two diagrams set out the comparison he makes.
 
 = 2.77.112 =
 * One word corrected in a quotation of the Qurʾān (35:18), after a check against printed editions.

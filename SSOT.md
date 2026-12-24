@@ -37,6 +37,7 @@ Copied word for word from `.claude/CLAUDE.md`.
 - Every page title reads `<page title, keyword or description> | <site name>` and stays under 60 characters. The theme builds it in `paulus_seo_title()` (`inc/seo.php`) and holds it to `PAULUS_TITLE_MAX`, 50, the stricter limit in force; with " | Apostle of Doom" that leaves 32 characters for a page's `seo_title` in `content/manifest.json`. Any new page, article or section gets a `seo_title` within that, and a changed one is checked before it is committed. The owner set this rule on 2026-10-31.
 - Never concede any point to the Islamophobes or critics of Islam. This is a hard rule that must never be violated. The owner set it on 2026-11-30.
 - BCE and CE are used only where the context requires them: a BCE date, a span that crosses from BCE to CE, or a bare year that could be mistaken for something else. They are not written after years whose era is plain from the text, and never after a modern year. The owner set this rule on 2026-11-30.
+- Islamic sources, those on the Sīrah above all, are taken from al-Maktabah al-Shāmilah (https://shamela.ws): read there in Arabic, and cited with the edition, volume, page and the address of the page. The owner set this rule on 2026-12-24.
 
 Made in the owner's brief of 5 November 2026 and not yet in `.claude/CLAUDE.md`; when the owner adds them there, these lines are their copy:
 

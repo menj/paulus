@@ -6,8 +6,12 @@ All notable changes to this theme are documented here. The format follows [Keep 
 
 Sam Shamoun's words on Paul were compared with the transcript of the programme. `content_version` is 2.77.113, since shipped text changes. The transcript itself has not been compared with the sound of the video.
 
+### Added
+- Flow diagrams for articles: `<figure class="paulus-flow">` in `assets/css/theme.css`, two lanes of steps joined by arrows, in plain HTML lists that follow the colour scheme. No script.
+
 ### Changed
 - `journal-sam-shamoun-on-paul.json` is rewritten. His words are now quoted in full, in blockquotes that match the transcript word for word, and each footnote links to the time in the video. Every passage is answered.
+- The comparison of Paul with the Prophet has two tables (what Paul said of his opponents, and the two side by side) and two diagrams (who speaks for each man, and where each places marriage).
 - New sections answer his comparison of Paul with the Prophet, and his use of Romans 5:13 for those who never heard.
 
 ### Fixed

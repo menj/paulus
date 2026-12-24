@@ -51,7 +51,7 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ### 2.77.112 to 2.77.113
 
-- Upload the whole theme folder. `content_version` is 2.77.113, so the sync updates one Journal entry and three chapters. Nothing else changes.
+- Upload the whole theme folder. `content_version` is 2.77.113, so the sync updates one Journal entry and three chapters. `assets/css/theme.css` gains the rules for flow diagrams.
 
 ### 2.77.111 to 2.77.112
 
