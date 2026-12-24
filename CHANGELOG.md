@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.105] - 2026-12-27
+
+Five pages gain a section. `content_version` is 2.77.105, since shipped text changes.
+
+### Changed
+- `c09-the-church-that-followed-paul.json`, `c04-by-their-fruits.json`, `c06-owning-the-new-testament.json`, `c05-seven-doctrines-2.json` and `c13-women-slaves-and-caesar.json` each gain a short section (and one footnote) answering what Sam Shamoun said of Paul on PBD Podcast 907: his admission that Christianity is Pauline, the character claim, "half the New Testament", the seed and "rubbish" readings, and the charge against Islam over slavery set beside Paul's own words. Each links to "Sam Shamoun on Paul, checked". The old texts are added to `prior_hashes`. His claims about Islam are not taken up, since they are not about Paul.
+
 ## [2.77.104] - 2026-12-26
 
 A new Journal entry. `content_version` is 2.77.104, since a shipped text is added.
