@@ -2,6 +2,25 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.113] - 2026-12-28
+
+Sam Shamoun's words on Paul were compared with the transcript of the programme. `content_version` is 2.77.113, since shipped text changes. The transcript itself has not been compared with the sound of the video.
+
+### Added
+- Flow diagrams for articles: `<figure class="paulus-flow">` in `assets/css/theme.css`, two lanes of steps joined by arrows, in plain HTML lists that follow the colour scheme. No script.
+
+### Changed
+- `journal-sam-shamoun-on-paul.json` is rewritten. His words are now quoted in full, in blockquotes that match the transcript word for word, and each footnote links to the time in the video. Every passage is answered.
+- The comparison of Paul with the Prophet has two tables (what Paul said of his opponents, and the two side by side) and two diagrams (who speaks for each man, and where each places marriage).
+- New sections answer his comparison of Paul with the Prophet, and his use of Romans 5:13 for those who never heard.
+
+### Fixed
+- What the entry says of Paul's marriage now agrees with `was-paul-married.json` and `journal-four-guesses-about-pauls-wife.json`: unmarried when he wrote, and unknown before that. The opening of `was-paul-married.json` says "with him", since Clement of Alexandria, whom it quotes, believed that Paul had a wife at home.
+- The quotation on husbands had lost its last words, "than Muhammad".
+- The reply on Romans 11 left out that Paul calls Israel "beloved for the sake of their forefathers" there. It now says so.
+- Paul's share of the New Testament is counted from the SBL Greek New Testament: 23.5 per cent for the thirteen letters, 17.4 for the seven. The notes asking for a check are removed here and in `c06-owning-the-new-testament.json`.
+- `c13-women-slaves-and-caesar.json` quotes "the hero of Christianity" exactly, and `c05-seven-doctrines-2.json` no longer implies that he named Galatians 3:16.
+
 ## [2.77.112] - 2026-12-28
 
 The Yusuf Ali quotations were compared with scans of three printed editions (1946, Delhi 1961, and a later revised edition). `content_version` is 2.77.112, since shipped text changes.

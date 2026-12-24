@@ -785,6 +785,26 @@ body.paulus-scheme-paper .paulus-single .paulus-prose > p:first-child:not(.paulu
    the same list in the title panel would repeat it a screen apart, so it gives way. */
 @media (min-width: 1240px) { body.single .paulus-hero-panel__series { display: none; } }
 
+/* Flow diagrams (.paulus-flow): two lanes of steps joined by arrows, in plain
+ * HTML lists, so they take the scheme's colours and read in order without CSS. */
+.paulus-flow { margin: 2.5rem 0; padding: 1.1rem 0 1.2rem; border-top: 2px solid var(--t-accent); border-bottom: 1px solid var(--t-rule); font-family: var(--t-garamond); }
+.paulus-flow__head { display: flex; flex-direction: column; gap: 0.2rem; margin-bottom: 1rem; }
+.paulus-prose .paulus-flow__head { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
+.paulus-flow__title { font-family: var(--t-display); font-weight: 700; font-size: 1.15rem; line-height: 1.25; color: var(--t-ink); }
+.paulus-flow__note { font-family: var(--t-label); font-size: 0.74rem; color: var(--t-muted); }
+.paulus-flow__lanes { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: start; }
+.paulus-prose .paulus-flow__label { margin: 0 0 0.6rem; font-family: var(--t-label); font-size: 0.8rem; color: var(--t-accent); text-align: left; }
+.paulus-prose .paulus-flow__steps { list-style: none; margin: 0; padding: 0; }
+.paulus-prose .paulus-flow__step { position: relative; margin: 0 0 1.6rem; padding: 0.65rem 0.8rem; border: 1px solid var(--t-rule); background: var(--t-surface); line-height: 1.35; text-align: left; }
+.paulus-prose .paulus-flow__step:last-child { margin-bottom: 0; }
+.paulus-prose .paulus-flow__step::before { content: none; }
+.paulus-flow__step:not(:last-child)::after { content: "\2193"; content: "\2193" / ""; position: absolute; left: 0; right: 0; top: 100%; height: 1.6rem; line-height: 1.6rem; text-align: center; color: var(--t-accent); }
+.paulus-prose .paulus-flow__step.is-key { border-left: 4px solid var(--t-accent); }
+.paulus-flow__step strong { display: block; font-size: 1rem; color: var(--t-ink); }
+.paulus-flow__step span { display: block; font-size: 0.92rem; color: var(--t-muted); }
+@media (max-width: 600px) { .paulus-flow__lanes { grid-template-columns: 1fr; } }
+@media print { .paulus-flow { break-inside: avoid; } .paulus-flow__lanes { grid-template-columns: 1fr 1fr; } }
+
 /* Data charts ([paulus_chart]): labelled bars with their values written out,
  * in the scheme's accent. Rows the text discusses (.is-key) are drawn at full
  * strength, the rest muted; in paired charts the earlier year is lighter. */

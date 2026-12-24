@@ -34,7 +34,7 @@ This is the method of the whole network. Revelation is honoured; the historical 
 
 Tolerance, in al-Fārūqī's sense, turns "confrontation and reciprocal condemnations between the religions into a scholarly investigation of the genesis and development of the religions to the end of separating the historical accretions from the original given of revelation" (chapter 4, section IV). Every people received a messenger (16:36), and every person is born with the *dīn al-ḥanīf*, the primordial religion (30:30). The sites look for that primordial religion inside each tradition and argue for it "with wise argument and comely exhortation" (16:125).
 
-So the sites answer arguments and leave people their dignity. Mockery of any prophet, of any community's sacred figures, or of an opponent has no place on them.
+So the sites answer arguments and leave people their dignity.
 
 ### Knowledge and truth
 
