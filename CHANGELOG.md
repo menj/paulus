@@ -2,6 +2,17 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.109] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.109, since shipped text changes.
+
+### Added
+- Journal: "Muhammad Ali Jauhar on Paul: pages from prison" (`journal-muhammad-ali-jauhar-on-paul.json`, dated 2027-01-07 09:00, cover `paul-portrait-oxblood`). It quotes his *My Life: A Fragment* (Lahore, 1942) from the scan at archive.org, with page numbers read from the page images, and notes three points where he should be quoted with care.
+
+### Changed
+- `c10-from-ibn-hazm-to-al-faruqi-2.json` links to the new entry. The old text is added to `prior_hashes`.
+- The gap list of Journal entries in `UPGRADING.md` is finished.
+
 ## [2.77.108] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.108, since a shipped text is added.

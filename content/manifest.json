@@ -1,7 +1,7 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.108",
+	"content_version": "2.77.109",
 	"prior_hashes": {
 		"journal-was-paul-a-henotheist.json#r77.96": "5a613cf37bdac788573a21b2637e3e4a",
 		"c11-the-verdict.json#r77.96": "d63296eebb738c2f698967cd23247c5b",
@@ -9,6 +9,7 @@
 		"c10-from-ibn-hazm-to-al-faruqi-2.json#r77.93": "fea3dd9a9f2a9787cb39fbf327729e0a",
 		"c05-seven-doctrines.json#r77.81": "81d3fee26e13b8c732e01061f60ee054",
 		"dale-b-martin-luke-versus-paul.json#r77.80": "013a5554873013009dc7cb5cab37a02c",
+		"c10-from-ibn-hazm-to-al-faruqi-2.json#r77.108": "466443e793d40aeb61c864b89e45b552",
 		"journal-sam-shamoun-on-paul.json#r77.105": "dd51f307482881f51239b8c28a38ba4c",
 		"c10-the-early-islamic-record-2.json#r77.105": "1076d631a2d00f21e309910e45086a3c",
 		"c09-the-church-that-followed-paul.json#r77.104": "372c4887ac591cb87d351f864caa92b6",
@@ -2212,6 +2213,16 @@
 			"file": "journal-four-arguments-for-paul.json",
 			"image": "paul-portrait-face",
 			"date": "2027-01-05 09:00:00"
+		},
+		{
+			"slug": "muhammad-ali-jauhar-on-paul",
+			"title": "Muhammad Ali Jauhar on Paul: pages from prison",
+			"seo_title": "Muhammad Ali Jauhar on Paul",
+			"meta": "In prison in 1923 the Khilafat leader wrote that Europe's Christianity was the teaching of Saul of Tarsus. His pages on Paul, with references.",
+			"excerpt": "A Khilafat leader and newspaper editor, writing in prison, asks who won in Europe: ʿĪsā, or Plato and Pythagoras.",
+			"file": "journal-muhammad-ali-jauhar-on-paul.json",
+			"image": "paul-portrait-oxblood",
+			"date": "2027-01-07 09:00:00"
 		}
 	],
 	"pages": [
