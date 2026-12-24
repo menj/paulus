@@ -1,0 +1,93 @@
+/*
+ * Pullquotes (inc/pullquote.php) and the editor's Pullquote block, drawn
+ * alike in the theme's own manner: the double rules of its quotations, its
+ * heading face, and the quotation mark set in the diamond of the drop cap.
+ * With the Ornament switch on, ornament.css makes it an inscribed tablet: a
+ * limestone face, Greek-key bands and the mark struck on a bronze prutah.
+ * Every colour here is a scheme token.
+ */
+.paulus-pullquote,
+.wp-block-pullquote {
+	--pq-line: var(--t-accent, var(--wp--preset--color--accent));
+	--pq-seal: 3.4rem;
+	position: relative;
+	box-sizing: border-box;
+	margin: calc(2.5rem + var(--pq-seal) / 2) 0 2.75rem;
+	padding: calc(var(--pq-seal) / 2 + 1.1rem) clamp(1rem, 5vw, 3rem) 1.7rem;
+	border: 0;
+	border-top: 3px double var(--pq-line);
+	border-bottom: 3px double var(--pq-line);
+	background: none;
+	color: var(--t-ink, var(--wp--preset--color--contrast));
+	text-align: center;
+	break-inside: avoid;
+}
+
+/* The block's inner quotation is not a second box. */
+.paulus-prose .wp-block-pullquote blockquote,
+.wp-block-pullquote blockquote { margin: 0; padding: 0; border: 0; background: none; }
+.paulus-prose .wp-block-pullquote blockquote::before { content: none; }
+
+/* The mark, over the top edge */
+.paulus-pullquote::before,
+.wp-block-pullquote::before {
+	content: "\201C";
+	content: "\201C" / "";
+	position: absolute;
+	z-index: 1;
+	top: calc(var(--pq-seal) / -2 - 2px);
+	left: calc(50% - var(--pq-seal) / 2);
+	box-sizing: border-box;
+	width: var(--pq-seal);
+	height: var(--pq-seal);
+	padding-top: 0.13em;
+	overflow: hidden;
+	background: linear-gradient(var(--pq-line), var(--pq-line));
+	clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+	color: var(--t-on-accent, var(--wp--preset--color--on-accent));
+	font-family: var(--t-garamond, var(--wp--preset--font-family--garamond));
+	font-size: 3.2rem;
+	font-weight: 700;
+	line-height: 1;
+	text-align: center;
+}
+
+/* The words: heading face, the key phrase in the accent colour */
+.paulus-prose .paulus-pullquote .paulus-pullquote__text,
+.paulus-prose .wp-block-pullquote p,
+.wp-block-pullquote p {
+	max-width: 30em;
+	margin: 0 auto;
+	font-family: var(--t-display, var(--wp--preset--font-family--display));
+	font-size: clamp(1.2rem, 2.7vw, 1.5rem);
+	font-style: normal;
+	font-weight: 400;
+	line-height: 1.5;
+	text-align: center !important; /* over the justified text of phones */
+	text-align-last: center !important;
+	text-wrap: balance;
+	hyphens: manual;
+	-webkit-hyphens: manual;
+}
+.paulus-pullquote strong,
+.wp-block-pullquote p strong {
+	color: var(--t-accent-deep, var(--wp--preset--color--accent));
+	font-weight: 700;
+}
+.wp-block-pullquote cite {
+	display: block;
+	margin-top: 0.8rem;
+	font-family: var(--t-label, var(--wp--preset--font-family--label));
+	font-size: 0.8rem;
+	font-style: normal;
+	text-align: center;
+	text-transform: none;
+}
+
+/* The sentence is in the text already, so the printed page and the PDF leave it out. */
+.paulus-printsheet .paulus-pullquote { display: none; }
+@media print {
+	.paulus-pullquote { display: none !important; }
+	.wp-block-pullquote::before,
+	.wp-block-pullquote::after { content: none !important; }
+}

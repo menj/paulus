@@ -95,6 +95,7 @@ function paulus_fields() {
 				'read_top'      => array( __( 'Back-to-top button on long pages', 'paulus' ), 'checkbox' ),
 				'article_takeaways' => array( __( 'Key takeaways above an article\'s contents, where the article has some (written in the Key takeaways and review box on the post screen)', 'paulus' ), 'checkbox' ),
 				'article_mid_next'  => array( __( 'One line before an article\'s third section, pointing to its study questions, or else to the next article', 'paulus' ), 'checkbox' ),
+				'article_pullquote' => array( __( 'A pullquote in every article and Journal entry: a sentence from the text, set as a tablet. Place a Pullquote block in the editor to choose your own', 'paulus' ), 'checkbox' ),
 			),
 		),
 		'justify'    => array(

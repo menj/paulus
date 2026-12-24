@@ -144,6 +144,7 @@ function paulus_defaults() {
 		'll_accent'        => '',
 		'article_takeaways' => 1,
 		'article_mid_next'  => 1,
+		'article_pullquote' => 1,
 		'media_no_sizes'   => 1,
 		'media_no_scaled'  => 1,
 		// Front page.
