@@ -2,6 +2,20 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.116] - 2026-12-28
+
+The Islamic view of Paul is answered in brief on the pages that treat it, and the contextual links stop passing through redirects. `content_version` is 2.77.116, since shipped text changes in four files.
+
+### Added
+- `c10-no-prophet-between.json`: a direct answer to "What do Muslims believe about Paul?" near the opening, and a closing table of eleven scholars with volume and page.
+- `c10-no-prophet-between-2.json`: Ibn Kathīr's own argument on Sūrah Yā Sīn 36:14, quoted from vol. 6, p. 573, in place of two paragraphs that rested on the word *mursalīn*; al-Baghawī on 9:30; and a table of the reports said to favour Paul.
+- `answers.json`: "Did Muslims invent the charge against Paul?", answering the Christ Community Chapel talk of 2015.
+
+### Fixed
+- `inc/data/network-links.json`: 56 paths on this site carried the old section prefix (`/the-charges/typology/`) and reached the article through a 301. They now give the current address (`/typology/`). The sister themes' copies of the file need the same change.
+- The example address in Theme Options, Contextual links, is a current one.
+- `appendices.json`: a broken `span` tag around the Arabic of the hadith of the prison called Būlus.
+
 ## [2.77.115] - 2026-12-28
 
 Two texts link to the full Muslim reply on islamicdilemma.info. `content_version` is 2.77.115, since shipped text changes in two files.
