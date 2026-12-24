@@ -1,7 +1,7 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.104",
+	"content_version": "2.77.105",
 	"prior_hashes": {
 		"journal-was-paul-a-henotheist.json#r77.96": "5a613cf37bdac788573a21b2637e3e4a",
 		"c11-the-verdict.json#r77.96": "d63296eebb738c2f698967cd23247c5b",
@@ -9,6 +9,11 @@
 		"c10-from-ibn-hazm-to-al-faruqi-2.json#r77.93": "fea3dd9a9f2a9787cb39fbf327729e0a",
 		"c05-seven-doctrines.json#r77.81": "81d3fee26e13b8c732e01061f60ee054",
 		"dale-b-martin-luke-versus-paul.json#r77.80": "013a5554873013009dc7cb5cab37a02c",
+		"c09-the-church-that-followed-paul.json#r77.104": "372c4887ac591cb87d351f864caa92b6",
+		"c04-by-their-fruits.json#r77.104": "35578c12e87d2e47b3676ab2b586bd39",
+		"c06-owning-the-new-testament.json#r77.104": "c4c3e9a8a6394f360c71495a39bca6ea",
+		"c05-seven-doctrines-2.json#r77.104": "77366977c5e214f9c0415cd9f972be5f",
+		"c13-women-slaves-and-caesar.json#r77.104": "b58795646cd8d880b36674051c629d64",
 		"was-paul-married.json#r77.103": "6d2a600d35308c5f34ab0c96a5c40a31",
 		"was-paul-married.json#r77.79": "767de61337ed399684e2b7201a93ef22",
 		"c02-who-was-paul.json#r77.78": "74745148b87f9e9a8a2d7822f61d2aa9",
