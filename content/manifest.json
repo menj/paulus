@@ -1,8 +1,9 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.120",
+	"content_version": "2.77.121",
 	"prior_hashes": {
+		"journal-paul-and-the-return-that-failed.json#r77.120": "4f3308e1aa08df12618f4756a1e7bfbd",
 		"c06-twisting-the-scriptures-2.json#r77.119": "69d594a7446d61d3d6891584c2b1dcbe",
 		"c06-the-gospels-and-the-new-covenant.json#r77.118": "7b1dcd67e1a705a4d5fd1d6d69bce7fa",
 		"answers.json#r77.118": "2a677d06a56819f41abc7899ab572683",
@@ -2347,6 +2348,16 @@
 			"file": "journal-the-last-adam.json",
 			"image": "wind-blowing-dust-desert-5976943",
 			"date": "2027-01-19 09:00:00"
+		},
+		{
+			"slug": "the-lawless-one",
+			"title": "The lawless one: a riddle in Paul's name",
+			"seo_title": "The lawless one: Paul's riddle",
+			"meta": "2 Thessalonians warns of a man of lawlessness and a secret restrainer. Augustine could not explain it. Read what changed and why.",
+			"excerpt": "One letter says the day comes like a thief, the next lists what must happen first. Who wrote it, what was the restrainer, and whom does the word \"lawless\" fit?",
+			"file": "journal-the-lawless-one.json",
+			"image": "dark-thunderclouds-storm-1019991",
+			"date": "2027-01-21 09:00:00"
 		}
 	],
 	"pages": [
