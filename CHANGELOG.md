@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.104] - 2026-12-26
+
+A new Journal entry. `content_version` is 2.77.104, since a shipped text is added.
+
+### Added
+- Journal: "Sam Shamoun on Paul, checked" (`journal-sam-shamoun-on-paul.json`, dated 2026-12-26 09:00, cover `paul-portrait-mirror`). It sets the claims he made about Paul on the PBD Podcast, episode 907 (16 December 2026), beside the letters and the sources, with the time code of each, keeps what he concedes (Pauline Christianity, Jesus wrote nothing, Paul's reach) and names him. Quotations come from the automatic transcript and are flagged to be checked against the video and in print.
+
 ## [2.77.103] - 2026-12-24
 
 A new Journal entry. `content_version` is 2.77.103, since a shipped text is added.

@@ -1,7 +1,7 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.103",
+	"content_version": "2.77.104",
 	"prior_hashes": {
 		"journal-was-paul-a-henotheist.json#r77.96": "5a613cf37bdac788573a21b2637e3e4a",
 		"c11-the-verdict.json#r77.96": "d63296eebb738c2f698967cd23247c5b",
@@ -2165,6 +2165,16 @@
 			"file": "journal-four-guesses-about-pauls-wife.json",
 			"image": "el-greco-peter-paul",
 			"date": "2026-12-25 09:00:00"
+		},
+		{
+			"slug": "sam-shamoun-on-paul",
+			"title": "Sam Shamoun on Paul, checked",
+			"seo_title": "Sam Shamoun on Paul, checked",
+			"meta": "What Sam Shamoun said of Paul on the PBD Podcast, with the time of each claim, checked against the letters and the sources.",
+			"excerpt": "A Christian apologist praised Paul on a large podcast. Each claim is set beside what Paul wrote, and what he concedes is kept.",
+			"file": "journal-sam-shamoun-on-paul.json",
+			"image": "paul-portrait-mirror",
+			"date": "2026-12-26 09:00:00"
 		}
 	],
 	"pages": [
