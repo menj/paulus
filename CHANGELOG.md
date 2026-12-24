@@ -2,6 +2,17 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.110] - 2026-12-28
+
+Corrections after the Bible and Qurʾān quotations in the six latest Journal entries, and in the matching chapter sections, were compared with the ESV and Saheeh International. The quoted words all matched. `content_version` is 2.77.110, since shipped text changes.
+
+### Fixed
+- `journal-four-guesses-about-pauls-wife.json` said that the usual critical text of Matthew 19:29 lacks "wife". That holds for Nestle-Aland 28, but the SBL Greek New Testament prints it, and the entry now names the editions.
+- `journal-sam-shamoun-on-paul.json` notes that the ESV prints 1 Corinthians 7:1 as words from the Corinthians' letter. Two notes asking for a check are removed, since it is done.
+- `c13-women-slaves-and-caesar.json`: the section on the PBD Podcast now includes Paul's allowance in 1 Corinthians 7:21.
+- `c05-seven-doctrines-2.json`: Philippians 3:7-9 is described more exactly.
+- A doubled "about" in one footnote of each of the five chapters with a PBD Podcast section.
+
 ## [2.77.109] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.109, since shipped text changes.

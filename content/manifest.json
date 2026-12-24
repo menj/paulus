@@ -1,7 +1,7 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.109",
+	"content_version": "2.77.110",
 	"prior_hashes": {
 		"journal-was-paul-a-henotheist.json#r77.96": "5a613cf37bdac788573a21b2637e3e4a",
 		"c11-the-verdict.json#r77.96": "d63296eebb738c2f698967cd23247c5b",
@@ -9,6 +9,13 @@
 		"c10-from-ibn-hazm-to-al-faruqi-2.json#r77.93": "fea3dd9a9f2a9787cb39fbf327729e0a",
 		"c05-seven-doctrines.json#r77.81": "81d3fee26e13b8c732e01061f60ee054",
 		"dale-b-martin-luke-versus-paul.json#r77.80": "013a5554873013009dc7cb5cab37a02c",
+		"journal-sam-shamoun-on-paul.json#r77.109": "30feb9d5d3f4b776948b47aefc834acc",
+		"journal-four-guesses-about-pauls-wife.json#r77.109": "4529c8b1c383caf439ba278b09864a41",
+		"c13-women-slaves-and-caesar.json#r77.109": "e2d9b3c2365811916b5f429ee3357454",
+		"c05-seven-doctrines-2.json#r77.109": "e9ad4dc6dc69605cb87510c664057988",
+		"c04-by-their-fruits.json#r77.109": "cca0ba577213f70d0bea68889e1527d5",
+		"c06-owning-the-new-testament.json#r77.109": "857aaf58f7e838e2c7655de9daf1f1a1",
+		"c09-the-church-that-followed-paul.json#r77.109": "ea228f42cde65b9c9c7648e29da93254",
 		"c10-from-ibn-hazm-to-al-faruqi-2.json#r77.108": "466443e793d40aeb61c864b89e45b552",
 		"journal-sam-shamoun-on-paul.json#r77.105": "dd51f307482881f51239b8c28a38ba4c",
 		"c10-the-early-islamic-record-2.json#r77.105": "1076d631a2d00f21e309910e45086a3c",
