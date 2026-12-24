@@ -1,8 +1,10 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.117",
+	"content_version": "2.77.119",
 	"prior_hashes": {
+		"c06-the-gospels-and-the-new-covenant.json#r77.118": "7b1dcd67e1a705a4d5fd1d6d69bce7fa",
+		"answers.json#r77.118": "2a677d06a56819f41abc7899ab572683",
 		"c06-twisting-the-scriptures-3.json#r77.116": "277590263c065768c36064d0c9143598",
 		"appendices.json#r77.115": "5af704efedbff597c4864f342e00dd1a",
 		"c10-no-prophet-between-2.json#r77.115": "9057ea0a04867a8eb128497490a142bc",
@@ -2324,6 +2326,16 @@
 			"file": "journal-habakkuk-the-word-paul-cut.json",
 			"image": "paul-dunce-ink",
 			"date": "2027-01-12 09:00:00"
+		},
+		{
+			"slug": "the-veil-of-moses",
+			"title": "The veil of Moses: the motive Paul added",
+			"seo_title": "The veil of Moses and Paul",
+			"meta": "Paul says Moses veiled his face to hide a fading glory. Exodus 34 says no such thing. Compare the two accounts side by side.",
+			"excerpt": "Exodus says Moses covered his shining face after he had given Israel God's words. Paul says he did it so that they would not see the glory end.",
+			"file": "journal-the-veil-of-moses.json",
+			"image": "rembrandt-moses",
+			"date": "2027-01-14 09:00:00"
 		}
 	],
 	"pages": [
