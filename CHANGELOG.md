@@ -2,6 +2,21 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.116] - 2026-12-28
+
+A new page answers what Muslims believe about Paul, and the contextual links stop passing through redirects. `content_version` is 2.77.116, since shipped text changes in five files and one page is added.
+
+### Added
+- The page `/what-muslims-believe-about-paul/`: the Islamic view of Paul in brief, with a table of the scholars who judged his teaching, a table of the reports said to favour him, and an answer to the Christ Community Chapel talk of 2015. It is listed on the Sitemap page under "Questions about Paul, answered".
+
+### Changed
+- `questions.json`, `answers.json`, `paul-at-a-glance.json` and `c10-no-prophet-between.json` link to the new page.
+
+### Fixed
+- `inc/data/network-links.json`: 56 paths on this site carried the old section prefix (`/the-charges/typology/`) and reached the article through a 301. They now give the current address (`/typology/`). The sister themes' copies of the file need the same change.
+- The example address in Theme Options, Contextual links, is a current one.
+- `appendices.json`: a broken `span` tag around the Arabic of the hadith of the prison called Būlus.
+
 ## [2.77.115] - 2026-12-28
 
 Two texts link to the full Muslim reply on islamicdilemma.info. `content_version` is 2.77.115, since shipped text changes in two files.

@@ -114,7 +114,7 @@ function paulus_ctx_own_url( $path ) {
 /**
  * Every phrase with its address and kind ("own" for this site, "sister" for
  * the others), the lines on Theme Options first. A line's address is a path
- * on this site ("/the-man/the-damascus-road/"), or an address on this site or
+ * on this site ("/the-damascus-road/"), or an address on this site or
  * on one of the sites the map names; any other site is refused. The first
  * entry for a phrase wins, capitals aside.
  *

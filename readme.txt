@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.115
+Stable tag: 2.77.116
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.116 =
+* New page: What do Muslims believe about Paul? Contextual links now go straight to the current addresses, without a redirect.
 
 = 2.77.115 =
 * "The Islamic dilemma and the letters of Paul" and the Answers page link to the full Muslim reply on Islamic Dilemma Is No Dilemma.
@@ -503,6 +506,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.116 =
+One new page, and small changes in five texts on the next sync. Contextual links use the current addresses.
 
 = 2.77.115 =
 Two texts gain a link on the next sync. No other change.

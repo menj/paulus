@@ -1,8 +1,13 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.115",
+	"content_version": "2.77.116",
 	"prior_hashes": {
+		"appendices.json#r77.115": "5af704efedbff597c4864f342e00dd1a",
+		"questions.json#r77.115": "dbe9bb185d9cdac6967dc9775ed1c752",
+		"paul-at-a-glance.json#r77.115": "1ba77f334ea5051316da88e85d916479",
+		"answers.json#r77.115": "88c196a33906a22f51248384a33288b6",
+		"c10-no-prophet-between.json#r77.115": "9cf08d9d8172a43c0a8bc9d44007082f",
 		"islamic-dilemma.json#r77.114": "093bcc4643a1c7c580c5a4b71e7802ab",
 		"answers.json#r77.114": "b2eb700e953ce48db39b9583dd433550",
 		"journal-was-paul-a-henotheist.json#r77.96": "5a613cf37bdac788573a21b2637e3e4a",
@@ -2441,6 +2446,16 @@
 			"file": "an-invitation-to-christians.json",
 			"image": "photo-open-doorway",
 			"order": 17
+		},
+		{
+			"slug": "what-muslims-believe-about-paul",
+			"meta": "What do Muslims believe about Paul? Neither prophet nor disciple. Who said what, when and on which page, in one table. Read on.",
+			"title": "What do Muslims believe about Paul?",
+			"seo_title": "What Muslims believe about Paul",
+			"excerpt": "The Islamic view of Paul in brief: what the Qurʾān and the hadith say, what Muslim scholars wrote from the ninth century to the present with volume and page, and what to make of the reports that seem to speak well of him.",
+			"file": "what-muslims-believe-about-paul.json",
+			"image": "paul-portrait-mirror-stone",
+			"order": 18
 		},
 		{
 			"slug": "the-verdict",
