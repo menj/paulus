@@ -1711,7 +1711,7 @@ function paulus_sc_sitemap() {
 	}
 	// The short pages that each answer one question about Paul.
 	$answers = array();
-	foreach ( array( 'meaning-of-the-name-paul', 'saul-in-the-bible', 'pauls-missionary-journeys', 'was-paul-married', 'apostle-to-the-gentiles', 'what-muslims-believe-about-paul' ) as $slug ) {
+	foreach ( array( 'meaning-of-the-name-paul', 'saul-in-the-bible', 'pauls-missionary-journeys', 'was-paul-married', 'apostle-to-the-gentiles' ) as $slug ) {
 		$page = get_page_by_path( $slug );
 		if ( $page && 'publish' === $page->post_status ) {
 			$answers[] = $item( $page );

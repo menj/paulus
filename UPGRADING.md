@@ -51,7 +51,7 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ### 2.77.115 to 2.77.116
 
-- Upload the whole theme folder. `content_version` is 2.77.116, so the sync adds the page `/what-muslims-believe-about-paul/` and updates five texts.
+- Upload the whole theme folder. `content_version` is 2.77.116, so the sync updates four texts.
 - Copy `inc/data/network-links.json` to the sister themes that carry it: the file is kept the same in all of them.
 
 ### 2.77.114 to 2.77.115

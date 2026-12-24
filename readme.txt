@@ -155,7 +155,7 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 == Changelog ==
 
 = 2.77.116 =
-* New page: What do Muslims believe about Paul? Contextual links now go straight to the current addresses, without a redirect.
+* The Islamic view of Paul is answered in brief, with a table of the scholars who judged him, a table of the reports said to favour him, and a new answer on whether Muslims invented the charge. Contextual links now go straight to the current addresses, without a redirect.
 
 = 2.77.115 =
 * "The Islamic dilemma and the letters of Paul" and the Answers page link to the full Muslim reply on Islamic Dilemma Is No Dilemma.
@@ -508,7 +508,7 @@ Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 == Upgrade Notice ==
 
 = 2.77.116 =
-One new page, and small changes in five texts on the next sync. Contextual links use the current addresses.
+Four texts change on the next sync. Contextual links use the current addresses.
 
 = 2.77.115 =
 Two texts gain a link on the next sync. No other change.
