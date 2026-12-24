@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.107] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.107, since a shipped text is added.
+
+### Added
+- Journal: "Al-Qurṭubī on Paul: who may speak for God?" (`journal-al-qurtubi-on-paul.json`, dated 2026-12-31 09:00, cover `paul-portrait-ink`). It gives the argument of Abū al-ʿAbbās al-Qurṭubī (d. 1258) in *al-Iʿlām*, read at shamela.ws, that Paul's rulings bind no one because he is neither a prophet nor a messenger. It tells him apart from the Qurʾān commentator, sets the story of King Paul apart from history, and flags its translations to be checked against print.
+
+### Changed
+- The roadmap in `UPGRADING.md` drops Rashīd Riḍā from the gap list, since the chapter "Modern voices" already gives his verdict on Paul.
+
 ## [2.77.106] - 2026-12-27
 
 A new Journal entry and two corrections. `content_version` is 2.77.106, since shipped text changes.

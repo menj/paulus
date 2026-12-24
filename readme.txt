@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.106
+Stable tag: 2.77.107
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.107 =
+* New Journal entry: "Al-Qurṭubī on Paul: who may speak for God?", with pages for each passage.
 
 = 2.77.106 =
 * New Journal entry: "Ibn Taymiyyah on Paul", with volume and page for each passage.
@@ -476,6 +479,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.107 =
+One new Journal entry on the next sync. No other change.
 
 = 2.77.106 =
 One new Journal entry and two corrected texts on the next sync. No other change.
