@@ -7,7 +7,7 @@ All notable changes to this theme are documented here. The format follows [Keep 
 Pullquotes. `content_version` stays 2.77.117, since no shipped text changes.
 
 ### Added
-- Every article, Journal entry and eleven reader's guides (112 texts) show a pullquote: a sentence from the text in a framed card with large quotation marks at two corners, in the colours of the active scheme (`inc/pullquote.php`, `assets/css/pullquote.css`, `content/pullquotes.json`).
+- Every article, Journal entry and eleven reader's guides (112 texts) show a pullquote: a sentence from the text on an inscribed tablet with Greek-key bands and the quotation mark on a bronze prutah, or between double rules with the mark in a diamond when the Ornament switch is off (`inc/pullquote.php`, `assets/css/pullquote.css`, `assets/css/ornament.css`, `content/pullquotes.json`).
 - The editor's Pullquote block has the same look, and replaces the automatic pullquote in the post that holds it.
 - Theme Options, Reading: a switch for the automatic pullquotes (`article_pullquote`, on by default).
 - `tests/pullquote-test.php`.

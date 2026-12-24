@@ -155,7 +155,7 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 == Changelog ==
 
 = 2.77.118 =
-* New: a pullquote in every article and Journal entry, in a framed card that follows the colour scheme. The Pullquote block has the same look. The switch is in Theme Options, Reading.
+* New: a pullquote in every article and Journal entry, set as an inscribed tablet that follows the colour scheme. The Pullquote block has the same look. The switch is in Theme Options, Reading.
 
 = 2.77.117 =
 * New Journal entry: The righteous shall live by his faith: the word Paul left out.

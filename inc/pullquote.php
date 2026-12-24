@@ -1,7 +1,7 @@
 <?php
 /**
  * Pullquotes: every article, Journal entry and reader's guide shows at least
- * one, a sentence of its own set in a framed card in the middle of the text.
+ * one, a sentence of its own set as a card in the middle of the text.
  *
  * The chosen sentences are in content/pullquotes.json, by slug: "text" is a
  * sentence word for word from the article, "strong" the phrase in bold, and
@@ -12,7 +12,8 @@
  * Pullquote block keeps that one and gets no other.
  *
  * The sentence is already in the text, so the card is hidden from screen
- * readers, search snippets and print. Styles: assets/css/pullquote.css.
+ * readers, search snippets and print. Styles: assets/css/pullquote.css,
+ * and its tablet form in assets/css/ornament.css.
  *
  * @package Paulus
  */

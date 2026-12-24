@@ -1,90 +1,82 @@
 /*
  * Pullquotes (inc/pullquote.php) and the editor's Pullquote block, drawn
- * alike: a plain card with a hairline frame, broken at the top left and the
- * bottom right by the quotation marks. Every colour is a scheme token.
+ * alike in the theme's own manner: the double rules of its quotations, its
+ * heading face, and the quotation mark set in the diamond of the drop cap.
+ * With the Ornament switch on, ornament.css makes it an inscribed tablet: a
+ * limestone face, Greek-key bands and the mark struck on a bronze prutah.
+ * Every colour here is a scheme token.
  */
 .paulus-pullquote,
 .wp-block-pullquote {
-	--pq-card: color-mix(in srgb, var(--t-surface, var(--wp--preset--color--surface)) 55%, var(--t-on-accent, var(--wp--preset--color--on-accent)));
 	--pq-line: var(--t-accent, var(--wp--preset--color--accent));
-	--pq-pad: clamp(1rem, 3.5vw, 1.9rem);
-	--pq-gap: 3rem;
+	--pq-seal: 3.4rem;
 	position: relative;
 	box-sizing: border-box;
-	margin: 2.75rem 0;
-	padding: var(--pq-pad);
+	margin: calc(2.5rem + var(--pq-seal) / 2) 0 2.75rem;
+	padding: calc(var(--pq-seal) / 2 + 1.1rem) clamp(1rem, 5vw, 3rem) 1.7rem;
 	border: 0;
-	background: var(--pq-card);
+	border-top: 3px double var(--pq-line);
+	border-bottom: 3px double var(--pq-line);
+	background: none;
 	color: var(--t-ink, var(--wp--preset--color--contrast));
+	text-align: center;
 	break-inside: avoid;
 }
 
-/* The frame */
-.paulus-pullquote__text,
+/* The block's inner quotation is not a second box. */
 .paulus-prose .wp-block-pullquote blockquote,
-.wp-block-pullquote blockquote {
-	margin: 0;
-	padding: clamp(2.4rem, 6vw, 3.4rem) clamp(1.1rem, 6vw, 3.4rem);
-	border: 1px solid var(--pq-line);
-	background: none;
-}
+.wp-block-pullquote blockquote { margin: 0; padding: 0; border: 0; background: none; }
 .paulus-prose .wp-block-pullquote blockquote::before { content: none; }
 
-/* The marks, each covering its corner of the frame */
-.paulus-pullquote::before,
-.paulus-pullquote::after,
-.wp-block-pullquote::before,
-.wp-block-pullquote::after {
-	position: absolute;
-	z-index: 1;
-	width: var(--pq-gap);
-	height: var(--pq-gap);
-	overflow: hidden;
-	background: var(--pq-card);
-	color: var(--pq-line);
-	font-family: var(--t-garamond, var(--wp--preset--font-family--garamond));
-	font-size: 5.4rem;
-	font-weight: 700;
-	line-height: 1;
-}
+/* The mark, over the top edge */
 .paulus-pullquote::before,
 .wp-block-pullquote::before {
 	content: "\201C";
 	content: "\201C" / "";
-	top: calc(var(--pq-pad) - 0.2rem);
-	left: calc(var(--pq-pad) - 0.2rem);
-	text-align: left;
-}
-.paulus-pullquote::after,
-.wp-block-pullquote::after {
-	content: "\201D";
-	content: "\201D" / "";
-	right: calc(var(--pq-pad) - 0.2rem);
-	bottom: calc(var(--pq-pad) - 0.2rem);
-	text-align: right;
+	position: absolute;
+	z-index: 1;
+	top: calc(var(--pq-seal) / -2 - 2px);
+	left: calc(50% - var(--pq-seal) / 2);
+	box-sizing: border-box;
+	width: var(--pq-seal);
+	height: var(--pq-seal);
+	padding-top: 0.13em;
+	overflow: hidden;
+	background: linear-gradient(var(--pq-line), var(--pq-line));
+	clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+	color: var(--t-on-accent, var(--wp--preset--color--on-accent));
+	font-family: var(--t-garamond, var(--wp--preset--font-family--garamond));
+	font-size: 3.2rem;
+	font-weight: 700;
+	line-height: 1;
+	text-align: center;
 }
 
-/* The words */
+/* The words: heading face, the key phrase in the accent colour */
 .paulus-prose .paulus-pullquote .paulus-pullquote__text,
 .paulus-prose .wp-block-pullquote p,
 .wp-block-pullquote p {
-	max-width: none;
-	font-family: var(--t-garamond, var(--wp--preset--font-family--garamond));
-	font-size: clamp(1.25rem, 2.6vw, 1.5rem);
+	max-width: 30em;
+	margin: 0 auto;
+	font-family: var(--t-display, var(--wp--preset--font-family--display));
+	font-size: clamp(1.2rem, 2.7vw, 1.5rem);
 	font-style: normal;
-	line-height: 1.55;
+	font-weight: 400;
+	line-height: 1.5;
 	text-align: center !important; /* over the justified text of phones */
 	text-align-last: center !important;
-	text-wrap: pretty;
+	text-wrap: balance;
 	hyphens: manual;
 	-webkit-hyphens: manual;
 }
-.paulus-prose .paulus-pullquote .paulus-pullquote__text { margin: 0; }
-.paulus-prose .wp-block-pullquote p,
-.wp-block-pullquote p { margin: 0; }
+.paulus-pullquote strong,
+.wp-block-pullquote p strong {
+	color: var(--t-accent-deep, var(--wp--preset--color--accent));
+	font-weight: 700;
+}
 .wp-block-pullquote cite {
 	display: block;
-	margin-top: 0.9rem;
+	margin-top: 0.8rem;
 	font-family: var(--t-label, var(--wp--preset--font-family--label));
 	font-size: 0.8rem;
 	font-style: normal;
@@ -97,5 +89,5 @@
 @media print {
 	.paulus-pullquote { display: none !important; }
 	.wp-block-pullquote::before,
-	.wp-block-pullquote::after { content: none; }
+	.wp-block-pullquote::after { content: none !important; }
 }
