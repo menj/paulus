@@ -1,0 +1,101 @@
+/*
+ * Pullquotes (inc/pullquote.php) and the editor's Pullquote block, drawn
+ * alike: a plain card with a hairline frame, broken at the top left and the
+ * bottom right by the quotation marks. Every colour is a scheme token.
+ */
+.paulus-pullquote,
+.wp-block-pullquote {
+	--pq-card: color-mix(in srgb, var(--t-surface, var(--wp--preset--color--surface)) 55%, var(--t-on-accent, var(--wp--preset--color--on-accent)));
+	--pq-line: var(--t-accent, var(--wp--preset--color--accent));
+	--pq-pad: clamp(1rem, 3.5vw, 1.9rem);
+	--pq-gap: 3rem;
+	position: relative;
+	box-sizing: border-box;
+	margin: 2.75rem 0;
+	padding: var(--pq-pad);
+	border: 0;
+	background: var(--pq-card);
+	color: var(--t-ink, var(--wp--preset--color--contrast));
+	break-inside: avoid;
+}
+
+/* The frame */
+.paulus-pullquote__text,
+.paulus-prose .wp-block-pullquote blockquote,
+.wp-block-pullquote blockquote {
+	margin: 0;
+	padding: clamp(2.4rem, 6vw, 3.4rem) clamp(1.1rem, 6vw, 3.4rem);
+	border: 1px solid var(--pq-line);
+	background: none;
+}
+.paulus-prose .wp-block-pullquote blockquote::before { content: none; }
+
+/* The marks, each covering its corner of the frame */
+.paulus-pullquote::before,
+.paulus-pullquote::after,
+.wp-block-pullquote::before,
+.wp-block-pullquote::after {
+	position: absolute;
+	z-index: 1;
+	width: var(--pq-gap);
+	height: var(--pq-gap);
+	overflow: hidden;
+	background: var(--pq-card);
+	color: var(--pq-line);
+	font-family: var(--t-garamond, var(--wp--preset--font-family--garamond));
+	font-size: 5.4rem;
+	font-weight: 700;
+	line-height: 1;
+}
+.paulus-pullquote::before,
+.wp-block-pullquote::before {
+	content: "\201C";
+	content: "\201C" / "";
+	top: calc(var(--pq-pad) - 0.2rem);
+	left: calc(var(--pq-pad) - 0.2rem);
+	text-align: left;
+}
+.paulus-pullquote::after,
+.wp-block-pullquote::after {
+	content: "\201D";
+	content: "\201D" / "";
+	right: calc(var(--pq-pad) - 0.2rem);
+	bottom: calc(var(--pq-pad) - 0.2rem);
+	text-align: right;
+}
+
+/* The words */
+.paulus-prose .paulus-pullquote .paulus-pullquote__text,
+.paulus-prose .wp-block-pullquote p,
+.wp-block-pullquote p {
+	max-width: none;
+	font-family: var(--t-garamond, var(--wp--preset--font-family--garamond));
+	font-size: clamp(1.25rem, 2.6vw, 1.5rem);
+	font-style: normal;
+	line-height: 1.55;
+	text-align: center !important; /* over the justified text of phones */
+	text-align-last: center !important;
+	text-wrap: pretty;
+	hyphens: manual;
+	-webkit-hyphens: manual;
+}
+.paulus-prose .paulus-pullquote .paulus-pullquote__text { margin: 0; }
+.paulus-prose .wp-block-pullquote p,
+.wp-block-pullquote p { margin: 0; }
+.wp-block-pullquote cite {
+	display: block;
+	margin-top: 0.9rem;
+	font-family: var(--t-label, var(--wp--preset--font-family--label));
+	font-size: 0.8rem;
+	font-style: normal;
+	text-align: center;
+	text-transform: none;
+}
+
+/* The sentence is in the text already, so the printed page and the PDF leave it out. */
+.paulus-printsheet .paulus-pullquote { display: none; }
+@media print {
+	.paulus-pullquote { display: none !important; }
+	.wp-block-pullquote::before,
+	.wp-block-pullquote::after { content: none; }
+}

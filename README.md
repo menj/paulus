@@ -6,7 +6,7 @@ The theme for **Apostle of Doom**, a Twenty Twenty-Five child theme for a site p
 
 | Item | Value |
 | --- | --- |
-| Version | 2.77.117 (`style.css`; `PAULUS_VERSION` reads it) |
+| Version | 2.77.118 (`style.css`; `PAULUS_VERSION` reads it) |
 | Content version | 2.77.117 (`content/manifest.json`) |
 | Parent | Twenty Twenty-Five 1.5 or later, which must stay installed |
 | WordPress | 6.7 or later, tested up to 7.0 |
@@ -22,7 +22,7 @@ WordPress 6.7 or later, PHP 8.4 or later, and the Twenty Twenty-Five parent them
 
 ## Installation
 
-1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.117) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
+1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.118) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
 2. Select **Install site content** from the prompt shown on the dashboard and, to administrators, on the front page (the same button is under Appearance, Theme Options, Content). This creates the sections, articles, pages, menus, featured images and site icon, and sets word-based permalinks if they are still plain.
 3. Review the Book and Publisher tabs. The order link points to the book's page at Langgam Fikir by default; clear it and the button emails the publisher instead.
 4. On later updates, upload the new zip and open any page as an administrator; the structure brings itself up to date. Read UPGRADING.md first: it lists what an update changes on a live site and what it leaves to you.
@@ -70,6 +70,7 @@ Running the installer again is safe. It leaves existing text alone, moves articl
 | Catalogue record | The book's library record for the book page: title and statement of responsibility, physical description, language, notes (one per line), subject headings (one per line), ISBNs as catalogued (one per line) and Bib ID. Edition, imprint and OCLC number come from the Book tab |
 | Publisher | Name, registration number, email and website (shown on the book page); address and telephone, published in the structured data only |
 | Colors | First-century ornament switch (on by default). Named scheme: Ochre (book cover, default), Vellum, Oxblood, Ink, Paper, Graphite |
+| Pullquotes | Every article and Journal entry, and eleven reader's guides, show one sentence of their own in a framed card, centred, with a phrase in bold and large quotation marks at two corners, in the colours of the active scheme. The sentences are in `content/pullquotes.json` (`text`, `strong`, optional `at` from 0 to 1 for the depth). A post with no entry, or one edited so that the sentence is gone, gets a sentence picked from its own text. A Pullquote block placed in the editor takes the same look and replaces the automatic one. On by default; the switch is in Theme Options, Reading. The card is hidden from screen readers, search snippets, print and the PDF, since its words are already in the text (`inc/pullquote.php`, `assets/css/pullquote.css`) |
 | Reading | Five reading aids, each on by default. The progress bar can be shown on articles, Journal entries and pages (each its own switch), at the top or the bottom of the screen, 1 to 12 pixels high, in a bar colour and a track colour (hex codes; left empty they follow the colour scheme), and is chosen on the server so a page that should not have it never loads it. The other aids: the left and right arrow keys for the previous and next article in the reading order (ignored in form fields and while the image viewer is open); a resume prompt on long articles and pages, which offers to return a reader to the section where they stopped and never moves the page by itself (position kept only in the reader's browser, for sixty days, and cleared on reaching the end); a copy-link button in the share row; and a back-to-top button. All respect reduced motion and are left out of print. Two switches for articles, both on by default: Key takeaways above the contents (`article_takeaways`), and a one-line next step before the third section (`article_mid_next`) |
 | Media | Keep only the original of each upload (no resized copies), and never scale down large uploads |
 | Login | The portrait in the login page's medallion, a logo image address in its place, the tagline, the Greek inscription, application passwords (off by default; option `login_app_passwords`) and the security headers (on by default; `security_headers`). See The login page |
@@ -88,7 +89,7 @@ Defaults live in `paulus_defaults()` in `inc/defaults.php`. The fields themselve
 
 ```
 paulus/
-  assets/css/     theme.css, schemes.css, ornament.css, fonts.css, print.css, admin.css, article.css (the article page's additions)
+  assets/css/     theme.css, schemes.css, ornament.css, fonts.css, print.css, admin.css, article.css (the article page's additions), pullquote.css (the framed pullquote)
   assets/js/      admin.js, lightbox-init.js (editor images into the lightbox), reader.js (section marking in the article rail), print.js (Print and Save as PDF), vendor/html2pdf.bundle.min.js (0.14.0, MIT; the unminified bundle and the licence files sit beside it)
   assets/fonts/   WOFF2 fonts (Cinzel, Dubidam and Dubidam Arabic, Sabon Next LT, EB Garamond, Special Elite, Arslan Wessam, KFGQPC HAFS Uthmanic Script)
   assets/icons/   share marks from the Minimalist Social Icons pack (facebook, x, whatsapp, telegram), the theme's email, print and search marks, a Save as PDF mark (a page with a folded corner and a download arrow, drawn in the text colour like the rest), and social/ with the full pack (45 platforms) for the footer
@@ -366,6 +367,7 @@ php tests/theme-files-test.php
 php tests/wiki-card-test.php
 php tests/watch-report-test.php
 php tests/article-test.php
+php tests/pullquote-test.php
 php tests/lead-list-test.php
 php tests/script-lang-test.php
 php tests/supersede-test.php

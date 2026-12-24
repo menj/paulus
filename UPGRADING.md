@@ -49,6 +49,11 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.117 to 2.77.118
+
+- Upload the whole theme folder. No text changes, so there is no sync. Clear the page cache so that the pullquotes and their stylesheet appear.
+- To leave the automatic pullquotes out, switch them off in Theme Options, Reading.
+
 ### 2.77.116 to 2.77.117
 
 - Upload the whole theme folder. `content_version` is 2.77.117, so the sync adds one Journal entry and updates one article.

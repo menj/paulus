@@ -1,6 +1,6 @@
 # Paulus: single source of truth
 
-Version 2.77.117. This file holds the fixed facts of the theme and the rules every change follows.
+Version 2.77.118. This file holds the fixed facts of the theme and the rules every change follows.
 
 It settles any disagreement between documents on a matter of fact. Where a document and the code or a data file of record disagree, the code or data file is right and the document is fixed, as `README.md`, "Where each fact lives", says. `.claude/FARUQI.md` holds the principle these facts serve; if the two ever pull apart, stop and ask the owner.
 
@@ -124,6 +124,8 @@ On a live site the first request after a version change removes the dot entries,
 ## The article page
 
 An article shows, in order: the title panel (breadcrumb, title, standfirst, byline with the reading time, then the dates and "Last reviewed"), the share row, the text with Key takeaways above its contents tablet and one line before its third section, the references, the author note, the reading-order band, "More from" the section and `[paulus_book_teaser]`. The byline names `book_author` as it always has. No piece but the book teaser mentions the book's price or its order link, and no new piece may (`tests/article-test.php`). The FAQPage of the study questions is built only from the `paulus-questions` lists a page shows, word for word. It stays although the page shows no answers, under the owner decision of 2026-11-03 above.
+
+Every article and Journal entry shows at least one pullquote. A new one gets an entry in `content/pullquotes.json` before it is committed: a sentence word for word from its own text, never a quotation from scripture or another writer, with one phrase in bold. `tests/pullquote-test.php` fails when an entry is missing or its sentence is no longer in the text. The card is added when the page is shown and is never written into the saved text.
 
 ## Print and PDF
 

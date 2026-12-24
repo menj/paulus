@@ -90,7 +90,7 @@ if ( file_exists( paulus_maintenance_flag() ) && ! paulus_maintenance_bypass() )
  * @return string[]
  */
 function paulus_theme_files() {
-	return array( 'defaults', 'options-fields', 'options-render', 'shortcodes', 'structure', 'importer', 'redirects', 'seo', 'figures', 'media', 'charts', 'dashboard', 'journal', 'lead-list', 'justify', 'cite', 'abstract-box', 'read-more', 'mark', 'hreflang', 'forms', 'consent', 'wiki-card', 'plugin-retire', 'schema-deep', 'unlist', 'search-permalinks', 'hide-login', 'login', 'security-detector', 'security', 'hardening', 'dev-files', 'dropins', 'honorific', 'search', 'links', 'bible-links', 'quran-text', 'watch-report', 'watch', 'renamed', 'article', 'tags', 'script-lang', 'supersede' );
+	return array( 'defaults', 'options-fields', 'options-render', 'shortcodes', 'structure', 'importer', 'redirects', 'seo', 'figures', 'media', 'charts', 'dashboard', 'journal', 'lead-list', 'justify', 'cite', 'abstract-box', 'read-more', 'mark', 'hreflang', 'forms', 'consent', 'wiki-card', 'plugin-retire', 'schema-deep', 'unlist', 'search-permalinks', 'hide-login', 'login', 'security-detector', 'security', 'hardening', 'dev-files', 'dropins', 'honorific', 'search', 'links', 'bible-links', 'quran-text', 'watch-report', 'watch', 'renamed', 'article', 'pullquote', 'tags', 'script-lang', 'supersede' );
 }
 
 /**
@@ -978,7 +978,7 @@ add_action( 'after_setup_theme', 'paulus_theme_setup' );
  * Editor gets the same schemes and type.
  */
 function paulus_editor_styles() {
-	add_editor_style( array( 'assets/css/fonts.css', 'assets/css/schemes.css', 'assets/css/theme.css' ) );
+	add_editor_style( array( 'assets/css/fonts.css', 'assets/css/schemes.css', 'assets/css/theme.css', 'assets/css/pullquote.css' ) );
 }
 add_action( 'after_setup_theme', 'paulus_editor_styles' );
 
