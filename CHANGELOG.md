@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.108] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.108, since a shipped text is added.
+
+### Added
+- Journal: "P, A, U, L: four arguments for Paul, answered" (`journal-four-arguments-for-paul.json`, dated 2027-01-05 09:00, cover `paul-portrait-face`). It answers the four-letter case Vocab Malone made in debate (Preserved, Apostolic, Understanding, Life) from Paul's letters and the gospels, and takes up only what he said of Paul. His words come from an automatic transcript and are flagged to be checked against the video.
+
+### Fixed
+- The roadmap in `UPGRADING.md` called this the "PULL test". The acronym is PAUL.
+
 ## [2.77.107] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.107, since a shipped text is added.

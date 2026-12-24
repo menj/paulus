@@ -1,7 +1,7 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.107",
+	"content_version": "2.77.108",
 	"prior_hashes": {
 		"journal-was-paul-a-henotheist.json#r77.96": "5a613cf37bdac788573a21b2637e3e4a",
 		"c11-the-verdict.json#r77.96": "d63296eebb738c2f698967cd23247c5b",
@@ -2202,6 +2202,16 @@
 			"file": "journal-al-qurtubi-on-paul.json",
 			"image": "paul-portrait-ink",
 			"date": "2026-12-31 09:00:00"
+		},
+		{
+			"slug": "four-arguments-for-paul",
+			"title": "P, A, U, L: four arguments for Paul, answered",
+			"seo_title": "Four arguments for Paul",
+			"meta": "Preserved, Apostolic, Understanding, Life: an apologist's four-letter case for Paul, with each letter set beside what Paul wrote.",
+			"excerpt": "An apologist spells his case for Paul in four letters. Each is checked against Paul's own words, and one of them against the Gospel of John.",
+			"file": "journal-four-arguments-for-paul.json",
+			"image": "paul-portrait-face",
+			"date": "2027-01-05 09:00:00"
 		}
 	],
 	"pages": [
