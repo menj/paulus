@@ -2,6 +2,22 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.114] - 2026-12-28
+
+The older notes to Islamic sources were checked in Arabic on al-Maktabah al-Shāmilah. `content_version` is 2.77.114, since shipped text changes in 23 files.
+
+### Changed
+- Notes to al-Bukhārī, Muslim, al-Tirmidhī, al-Ṭabarī, al-Baghawī, al-Qurṭubī, Ibn Kathīr, al-Thaʿlabī, al-Nawawī, Ibn Hishām, Ibn Taymiyyah, Ibn ʿAsākir, ʿAbd al-Jabbār, al-Malaṭī and al-Shahrastānī give edition, volume, page and a link to the page.
+- `journal-sam-shamoun-on-paul.json` links its sentence on Paul's marriage to `was-paul-married` and `four-guesses-about-pauls-wife`.
+
+### Fixed
+- `c10-the-early-islamic-record-2.json`: two quotations given to ʿAbd al-Jabbār were not found in the printed *Tathbīt*, and are replaced with passages from vol. 1, pp. 156 and 158. The quotation from al-Shahrastānī did not match the book and now does. The two chapters in part 13 that repeated the first are corrected with it.
+- The same article no longer gives al-Malaṭī as a source for the saying about Paul, which is not in the printed text consulted.
+- Ibn ʿAsākir's report from Wahb ibn Munabbih is in vol. 15, p. 333, and not vol. 5.
+- The pages given for al-Ṭabarī's *Tārīkh* and al-Qurṭubī on 61:14 were wrong. They are vol. 1, p. 603 and vol. 18, p. 90.
+- `c10-no-prophet-between-2.json` gives the names of the three messengers in 36:14 as the commentaries have them.
+- `journal-the-ransom-hadith-in-muslim.json` follows what al-Nawawī writes, and the notes asking for a check are removed there and in `journal-what-no-eye-has-seen.json`.
+
 ## [2.77.113] - 2026-12-28
 
 Sam Shamoun's words on Paul were compared with the transcript of the programme. `content_version` is 2.77.113, since shipped text changes. The transcript itself has not been compared with the sound of the video.
