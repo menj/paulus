@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.111 to 2.77.112
+
+- Upload the whole theme folder. `content_version` is 2.77.112, so the sync updates one Journal entry. Nothing else changes.
+
 ### 2.77.110 to 2.77.111
 
 - Upload the whole theme folder. `content_version` is 2.77.111, so the sync updates 48 articles, pages and Journal entries. An article edited on the site is left as it is, so check any such article for the old translation of the Qurʾān.

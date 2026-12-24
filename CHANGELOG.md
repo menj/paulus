@@ -2,6 +2,13 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.112] - 2026-12-28
+
+The Yusuf Ali quotations were compared with scans of three printed editions (1946, Delhi 1961, and a later revised edition). `content_version` is 2.77.112, since shipped text changes.
+
+### Fixed
+- `journal-the-ransom-hadith-in-muslim.json` quotes 35:18 as printed, "bear another's burden". The online text has "burdens".
+
 ## [2.77.111] - 2026-12-28
 
 The Qurʾān is quoted in the translation of Abdullah Yusuf Ali throughout the site, by the owner's rule. `content_version` is 2.77.111, since shipped text changes.
