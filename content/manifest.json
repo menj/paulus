@@ -1,8 +1,10 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.114",
+	"content_version": "2.77.115",
 	"prior_hashes": {
+		"islamic-dilemma.json#r77.114": "093bcc4643a1c7c580c5a4b71e7802ab",
+		"answers.json#r77.114": "b2eb700e953ce48db39b9583dd433550",
 		"journal-was-paul-a-henotheist.json#r77.96": "5a613cf37bdac788573a21b2637e3e4a",
 		"c11-the-verdict.json#r77.96": "d63296eebb738c2f698967cd23247c5b",
 		"c10-from-ibn-hazm-to-al-faruqi-2.json#r77.94": "43194611b89c83be2f06fa6a477894e1",
