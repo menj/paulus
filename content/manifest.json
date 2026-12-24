@@ -1,7 +1,7 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.105",
+	"content_version": "2.77.106",
 	"prior_hashes": {
 		"journal-was-paul-a-henotheist.json#r77.96": "5a613cf37bdac788573a21b2637e3e4a",
 		"c11-the-verdict.json#r77.96": "d63296eebb738c2f698967cd23247c5b",
@@ -9,6 +9,8 @@
 		"c10-from-ibn-hazm-to-al-faruqi-2.json#r77.93": "fea3dd9a9f2a9787cb39fbf327729e0a",
 		"c05-seven-doctrines.json#r77.81": "81d3fee26e13b8c732e01061f60ee054",
 		"dale-b-martin-luke-versus-paul.json#r77.80": "013a5554873013009dc7cb5cab37a02c",
+		"journal-sam-shamoun-on-paul.json#r77.105": "dd51f307482881f51239b8c28a38ba4c",
+		"c10-the-early-islamic-record-2.json#r77.105": "1076d631a2d00f21e309910e45086a3c",
 		"c09-the-church-that-followed-paul.json#r77.104": "372c4887ac591cb87d351f864caa92b6",
 		"c04-by-their-fruits.json#r77.104": "35578c12e87d2e47b3676ab2b586bd39",
 		"c06-owning-the-new-testament.json#r77.104": "c4c3e9a8a6394f360c71495a39bca6ea",
@@ -2180,6 +2182,16 @@
 			"file": "journal-sam-shamoun-on-paul.json",
 			"image": "paul-portrait-mirror",
 			"date": "2026-12-26 09:00:00"
+		},
+		{
+			"slug": "ibn-taymiyyah-on-paul",
+			"title": "Ibn Taymiyyah on Paul",
+			"seo_title": "Ibn Taymiyyah on Paul",
+			"meta": "What Ibn Taymiyyah wrote of Paul: how his teaching spread, the voice on the road, Ibn Sabaʾ, and a report he weighed. With volume and page.",
+			"excerpt": "Few followers, a doctrine of excess and the backing of kings: how Ibn Taymiyyah explains Paul, and the rule for visions he applied to himself.",
+			"file": "journal-ibn-taymiyyah-on-paul.json",
+			"image": "paul-portrait-stone",
+			"date": "2026-12-29 09:00:00"
 		}
 	],
 	"pages": [
