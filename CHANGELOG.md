@@ -9,6 +9,9 @@ A new Journal entry. `content_version` is 2.77.103, since a shipped text is adde
 ### Added
 - Journal: "Four guesses about Paul's wife" (`journal-four-guesses-about-pauls-wife.json`, dated 2026-12-25 09:00, cover `el-greco-peter-paul`). It sets out four Christian answers (a widower, a wife left behind, a loss, a broken betrothal) from Denny Burk, Wyatt Houtz (The PostBarthian), the Walking With Giants summary of Houtz, and Alwyn Lau on Medium; tests the steps against Galatians 1 and 2, 1 Corinthians 7 and 9:5 and the church writers; and closes on what the page "Was Paul married?" already holds. Every quotation and reference is flagged to be checked against print.
 
+### Changed
+- "Was Paul married?" (`was-paul-married.json`) gains a short section, "Later guesses", a line in "In short" and a footnote, answering the widower and the abandoned-wife claims from Paul's own text and linking to the new entry. The old text is added to `prior_hashes`.
+
 ## [2.77.102] - 2026-12-18
 
 A new module. `content_version` stays at 2.77.101, since no shipped text changes.

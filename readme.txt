@@ -155,7 +155,7 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 == Changelog ==
 
 = 2.77.103 =
-* New Journal entry: "Four guesses about Paul's wife", from four Christian writers on the question. It sets out what each answer rests on, tests the steps against Galatians and 1 Corinthians, and ends on what the verses allow. Dated 25 December 2026.
+* New Journal entry: "Four guesses about Paul's wife", from four Christian writers on the question. It sets out what each answer rests on, tests the steps against Galatians and 1 Corinthians, and ends on what the verses allow. Dated 25 December 2026. The page "Was Paul married?" gains a short section on the same claims.
 
 = 2.77.102 =
 * Read More is now part of the theme, for Journal entries only: a long entry folds behind a fade and a "Read Full Article" button, with the whole text left in the page for search engines. Settings under Appearance, Read More. On by default.
