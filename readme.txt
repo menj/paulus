@@ -499,7 +499,7 @@ Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 == Upgrade Notice ==
 
 = 2.77.113 =
-A rewritten Journal entry and small corrections to three chapters on the next sync. No other change.
+A rewritten Journal entry and small corrections to four other articles on the next sync. No other change.
 
 = 2.77.112 =
 One word corrected in one Journal entry on the next sync. No other change.

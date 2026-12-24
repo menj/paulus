@@ -15,6 +15,7 @@ Sam Shamoun's words on Paul were compared with the transcript of the programme. 
 - New sections answer his comparison of Paul with the Prophet, and his use of Romans 5:13 for those who never heard.
 
 ### Fixed
+- What the entry says of Paul's marriage now agrees with `was-paul-married.json` and `journal-four-guesses-about-pauls-wife.json`: unmarried when he wrote, and unknown before that. The opening of `was-paul-married.json` says "with him", since Clement of Alexandria, whom it quotes, believed that Paul had a wife at home.
 - The quotation on husbands had lost its last words, "than Muhammad".
 - The reply on Romans 11 left out that Paul calls Israel "beloved for the sake of their forefathers" there. It now says so.
 - Paul's share of the New Testament is counted from the SBL Greek New Testament: 23.5 per cent for the thirteen letters, 17.4 for the seven. The notes asking for a check are removed here and in `c06-owning-the-new-testament.json`.
