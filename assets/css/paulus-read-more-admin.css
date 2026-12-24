@@ -1,10 +1,10 @@
 /**
- * Read More gate: settings screen styles.
+ * Read more: settings screen styles.
  *
  * Minimal layout on a white card, with the admin colour scheme's accent
  * colour for active and focused states.
  *
- * @package Read_More_Gate
+ * @package Paulus
  * @version 1.1.0
  */
 
@@ -364,7 +364,7 @@
 	opacity: 0.16;
 }
 
-.paulus-read-more-preview__gate {
+.paulus-read-more-preview__fold {
 	position: absolute;
 	right: 0;
 	bottom: 0;

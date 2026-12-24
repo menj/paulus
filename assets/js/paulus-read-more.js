@@ -1,12 +1,12 @@
 /**
- * Read More gate: front-end behaviour.
+ * Read more: front-end behaviour.
  *
  * Opens the fold when the reader presses the button, when keyboard focus
  * moves into the folded part, or when a link targets an anchor inside it
  * (footnotes, headings). Configuration comes from window.paulusReadMore, which
  * the inline flag script in <head> sets.
  *
- * @package Read_More_Gate
+ * @package Paulus
  * @version 1.1.0
  */
 ( function () {
@@ -162,9 +162,9 @@
 		style.setProperty( '--paulus-read-more-button-hover-text', background );
 	}
 
-	function setup( gate ) {
-		var container = gate.parentElement;
-		var button = gate.querySelector( '.paulus-read-more-gate__button' );
+	function setup( fold ) {
+		var container = fold.parentElement;
+		var button = fold.querySelector( '.paulus-read-more-fold__button' );
 
 		if ( ! container || ! button ) {
 			return;
@@ -185,7 +185,7 @@
 
 		// Tabbing into a link below the fold opens the article.
 		container.addEventListener( 'focusin', function ( event ) {
-			if ( isActive() && ! isOpen( container ) && ! gate.contains( event.target ) ) {
+			if ( isActive() && ! isOpen( container ) && ! fold.contains( event.target ) ) {
 				open( container, { instant: true } );
 			}
 		} );
@@ -197,7 +197,7 @@
 	}
 
 	function init() {
-		Array.prototype.forEach.call( document.querySelectorAll( '.paulus-read-more-gate' ), setup );
+		Array.prototype.forEach.call( document.querySelectorAll( '.paulus-read-more-fold' ), setup );
 
 		if ( ! containers.length ) {
 			return;

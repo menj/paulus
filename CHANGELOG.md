@@ -2,12 +2,22 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.103] - 2026-12-24
+
+A new Journal entry. `content_version` is 2.77.103, since a shipped text is added.
+
+### Added
+- Journal: "Four guesses about Paul's wife" (`journal-four-guesses-about-pauls-wife.json`, dated 2026-12-25 09:00, cover `el-greco-peter-paul`). It sets out four Christian answers (a widower, a wife left behind, a loss, a broken betrothal) from Denny Burk, Wyatt Houtz (The PostBarthian), the Walking With Giants summary of Houtz, and Alwyn Lau on Medium; tests the steps against Galatians 1 and 2, 1 Corinthians 7 and 9:5 and the church writers; and closes on what the page "Was Paul married?" already holds. Every quotation and reference is flagged to be checked against print.
+
+### Changed
+- "Was Paul married?" (`was-paul-married.json`) gains a short section, "Later guesses", a line in "In short" and a footnote, answering the widower and the abandoned-wife claims from Paul's own text and linking to the new entry. The old text is added to `prior_hashes`.
+
 ## [2.77.102] - 2026-12-18
 
 A new module. `content_version` stays at 2.77.101, since no shipped text changes.
 
 ### Added
-- The Read More Gate plugin (1.1.0) is built in: `inc/read-more.php` and `inc/read-more/`. A long Journal entry folds behind a fade and a "Read Full Article" button; the whole text stays in the HTML for every visitor and crawler, and the entry shows in full without JavaScript, without CSS `:has()` and in print. Three tabs under Appearance, Read More (General, Appearance, Advanced), colour schemes Automatic, Light, Dark and Custom, and a live preview. On by default. The styles and scripts are `assets/css/paulus-read-more*.css` and `assets/js/paulus-read-more*.js`, the classes `paulus-read-more-*`, the variables `--paulus-read-more-*`, the option `paulus_read_more`, the filters `paulus_read_more_applies` and `paulus_read_more_content_priority`. The plugin's settings are copied once from `menj_rmf_settings`; the plugin is on the retire list. `tests/read-more-test.php` has 12 checks, and the fold was tried in Chromium: 600 px folded, the full entry on click, no script errors.
+- The Read More feature (from the standalone plugin, 1.1.0) is built in: `inc/read-more.php` and `inc/read-more/`. A long Journal entry folds behind a fade and a "Read Full Article" button; the whole text stays in the HTML for every visitor and crawler, and the entry shows in full without JavaScript, without CSS `:has()` and in print. Three tabs under Appearance, Read More (General, Appearance, Advanced), colour schemes Automatic, Light, Dark and Custom, and a live preview. On by default. The styles and scripts are `assets/css/paulus-read-more*.css` and `assets/js/paulus-read-more*.js`, the classes `paulus-read-more-*`, the variables `--paulus-read-more-*`, the option `paulus_read_more`, the filters `paulus_read_more_applies` and `paulus_read_more_content_priority`. The plugin's settings are copied once from `menj_rmf_settings`; the plugin is on the retire list. `tests/read-more-test.php` has 12 checks, and the fold was tried in Chromium: 600 px folded, the full entry on click, no script errors.
 
 ### Changed
 - The fold applies to Journal entries only. The plugin's post-type list and its excluded categories are left out (the Journal has no categories), and are not carried over from the plugin's settings.

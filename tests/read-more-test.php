@@ -97,33 +97,33 @@ chk( 520 === $saved['height'] && ! isset( $saved['post_types'] ) && ! isset( $sa
 $post               = new WP_Post();
 $post->post_content = str_repeat( 'word ', 500 );
 $GLOBALS['t']['post'] = $post;
-$gate               = Paulus_Read_More::instance();
-chk( true === $gate->applies(), 'a long Journal entry is folded' );
+$fold               = Paulus_Read_More::instance();
+chk( true === $fold->applies(), 'a long Journal entry is folded' );
 
-$ref = new ReflectionClass( $gate );
+$ref = new ReflectionClass( $fold );
 $prop = $ref->getProperty( 'applies' );
 $prop->setAccessible( true );
 
 $GLOBALS['t']['type'] = 'post';
-$prop->setValue( $gate, null );
-chk( false === $gate->applies(), 'a post of another type is not folded' );
+$prop->setValue( $fold, null );
+chk( false === $fold->applies(), 'a post of another type is not folded' );
 $GLOBALS['t']['type'] = 'page';
-$prop->setValue( $gate, null );
-chk( false === $gate->applies(), 'a page is not folded' );
+$prop->setValue( $fold, null );
+chk( false === $fold->applies(), 'a page is not folded' );
 
 $GLOBALS['t']['type']  = 'paulus_journal';
 $post->post_content    = str_repeat( 'word ', 100 );
-$prop->setValue( $gate, null );
-chk( false === $gate->applies(), 'a short Journal entry shows in full' );
+$prop->setValue( $fold, null );
+chk( false === $fold->applies(), 'a short Journal entry shows in full' );
 
 $post->post_content = str_repeat( 'word ', 500 );
 $GLOBALS['t']['logged'] = true;
 $sp = $ref->getProperty( 'settings' );
 $sp->setAccessible( true );
-$sp->setValue( $gate, null );
+$sp->setValue( $fold, null );
 $GLOBALS['t']['options']['paulus_read_more'] = array( 'skip_logged_in' => 1 );
-$prop->setValue( $gate, null );
-chk( false === $gate->applies(), 'the logged-in switch shows the full entry' );
+$prop->setValue( $fold, null );
+chk( false === $fold->applies(), 'the logged-in switch shows the full entry' );
 
 $src = file_get_contents( PAULUS_DIR . '/inc/plugin-retire.php' );
 chk( false !== strpos( $src, "'read-more-gate/read-more-gate.php'" ) && false !== strpos( $src, 'paulus_read_more_ready' ), 'the plugin is on the retire list' );

@@ -1,6 +1,6 @@
 # Paulus: single source of truth
 
-Version 2.77.102. This file holds the fixed facts of the theme and the rules every change follows.
+Version 2.77.103. This file holds the fixed facts of the theme and the rules every change follows.
 
 It settles any disagreement between documents on a matter of fact. Where a document and the code or a data file of record disagree, the code or data file is right and the document is fixed, as `README.md`, "Where each fact lives", says. `.claude/FARUQI.md` holds the principle these facts serve; if the two ever pull apart, stop and ask the owner.
 
@@ -53,7 +53,7 @@ Other decisions recorded in `README.md` and `LICENSES.md`:
 - 2026-10-26: serve a WOFF2 conversion of the KFGQPC HAFS Uthmanic Script, accepting that its licence forbids modifying the font.
 - 2026-12-11: the site links Bible references to The Bible Exposed (https://thebible.exposed), the author's reading site for Scripture (`README.md`, Bible links).
 - 2026-12-17: every 301 goes through Rank Math's Redirections module and nowhere else, with the exception of WordPress core's own canonical redirects; with the module off, the theme sends no 301 and the address is not redirected, and `?author=N` for a visitor answers 404 so core does not name a login (`inc/redirects.php`; `README.md`, Redirects). The owner set this on 2026-12-17.
-- 2026-12-18: the Read More Gate plugin is built into the theme as a module, on by default, and it folds Journal entries (`paulus_journal`) only; articles and pages are never folded (`README.md`, Read more). The owner set this on 2026-12-18.
+- 2026-12-18: the Read More feature is built into the theme as a module, on by default, and it folds Journal entries (`paulus_journal`) only; articles and pages are never folded (`README.md`, Read more). The owner set this on 2026-12-18.
 - 2026-12-17: the Abstract Box plugin is built into the theme as a module, on by default (`README.md`, Abstract box). The owner asked for it on 2026-12-17.
 - 2026-11-01: the English Standard Version is the standard English translation of Scripture, declared on the Sources page. Articles written earlier move across in stages (`README.md`, Editorial conventions, Translation). The owner stated on 2026-11-01 that he holds the licence and permission for it.
 - The header menu carries none of the four pages under The Precedent.
@@ -83,7 +83,7 @@ The suffix " | Apostle of Doom" is 18 characters (3 for " | ", 15 for the name),
 
 | Key | Holds | Rule |
 |---|---|---|
-| `content_version` | The version of the shipped content (2.77.101) | The automatic sync runs only when this differs from the site's record; Install or update under Theme Options, Content runs it at any time. Raise it with any change the sync carries: shipped text, titles, search titles, descriptions, images, the structure or the menu. Leave it alone when none of these changes |
+| `content_version` | The version of the shipped content (2.77.103) | The automatic sync runs only when this differs from the site's record; Install or update under Theme Options, Content runs it at any time. Raise it with any change the sync carries: shipped text, titles, search titles, descriptions, images, the structure or the menu. Leave it alone when none of these changes |
 | `nav_version` | The version of the header menu | Raise it, with `content_version`, when the menu's shipped links change |
 | `parts` | The three sections, in order | Each has `slug`, `name`, `description`, `seo_title`, `meta` and an image |
 | `posts` | The 56 articles of the reading path (16 in The Man, 28 in The Charges, 12 in The Witnesses) | Array order is the reading order. `part` names the section, and `label`, `series`, `series_title`, `part_no` and `parts` set the counts. `was` names a text's earlier file, so its recorded hashes carry over; `was_slug` renames a post in place |
@@ -134,7 +134,7 @@ An article shows, in order: the title panel (breadcrumb, title, standfirst, byli
 
 ## Plugins the theme has taken over
 
-- A plugin whose work the theme does itself is built in as a module, and the theme switches the plugin off (`inc/plugin-retire.php`, the filter `paulus_retired_plugins`), silently, only once the module is loaded and whole (`paulus_<name>_ready()` answers true), and deletes nothing. The owner set this on 2026-11-19. The plugins are Auto Justify Content, Abstract Box, Read More Gate, CitePress, Endmark, HrefMaster, Contact Form 7, WP Consent API, Wikipedia Preview, WPS Hide Login, Unlist Posts & Pages and Pretty Search Permalinks.
+- A plugin whose work the theme does itself is built in as a module, and the theme switches the plugin off (`inc/plugin-retire.php`, the filter `paulus_retired_plugins`), silently, only once the module is loaded and whole (`paulus_<name>_ready()` answers true), and deletes nothing. The owner set this on 2026-11-19. The plugins are Auto Justify Content, Abstract Box, Read More, CitePress, Endmark, HrefMaster, Contact Form 7, WP Consent API, Wikipedia Preview, WPS Hide Login, Unlist Posts & Pages and Pretty Search Permalinks.
 - A built-in module carries no trace of the plugin it replaces, by the owner's decision of 2026-11-20: its functions, classes, constants, hooks, CSS classes, handles, text domain, file names, menu labels, comments and documents use the theme's own names and the name of the feature. Four things keep an old name, and no others: the detection (the list in `inc/plugin-retire.php` and the check at the head of a module for what only the plugin defines); stored data and the public contracts that existing content holds (a form's post type and option, shortcodes and blocks, hreflang post meta, the options a module reads once from an earlier copy); the consent API's function names and script handle, which other plugins call; and the licence notices (`LICENSES.md` and a `license.txt` beside the code), which the GPL and MIT licences require for other people's code and which the owner's request to remove them did not override.
 - The end mark is fixed by the owner's decision of 2026-11-19: the cameo of Paul, `assets/images/paulus-mark.webp`, 28 px. The End mark screen controls where and when it appears, not what it shows; pages never carry it (`get_settings()` removes `page` from the types, and the screen does not offer it); `get_settings()` forces the symbol, image, size and SVG settings.
 - A plugin taken over needs its licence checked first: GPL v2 or later, MIT, or the owner's own. A plugin without such a licence is not copied into the theme.

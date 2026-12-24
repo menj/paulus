@@ -49,9 +49,13 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.102 to 2.77.103
+
+- Upload the whole theme folder. `content_version` is 2.77.103, so the sync adds the Journal entry "Four guesses about Paul's wife" (dated 2026-12-25). The page "Was Paul married?" is updated by the same sync. Nothing else changes.
+
 ### 2.77.101 to 2.77.102
 
-- Upload the whole theme folder. `content_version` stays at 2.77.101, so the sync does not run. Long Journal entries fold from the first page view; to switch the fold off or to change it, see Appearance, Read More. If the Read More Gate plugin is active, the theme switches it off and copies its settings once (not its post types: the fold is for the Journal only); its files stay where they are and can be deleted when you are content. Clear any page cache. Check a long entry on a phone and on a dark colour scheme.
+- Upload the whole theme folder. `content_version` stays at 2.77.101, so the sync does not run. Long Journal entries fold from the first page view; to switch the fold off or to change it, see Appearance, Read More. If the standalone Read More plugin is active, the theme switches it off and copies its settings once (not its post types: the fold is for the Journal only); its files stay where they are and can be deleted when you are content. Clear any page cache. Check a long entry on a phone and on a dark colour scheme.
 
 ### 2.77.100 to 2.77.101
 
@@ -690,7 +694,7 @@ Everything below is a plan, open to change. Each item says why it is here. An it
 
 ### Ideas
 
-- More Journal entries from the gap list: Ibn Taymiyya on Paul and Ibn Saba; Rashīd Riḍā, Jouhar and al-Qurṭubī; (done: the Ebionites and the Pseudo-Clementines, in "Is Simon Magus Paul?") and a reply chapter built on the critics' PULL test. Each fills a question that readers raise and the site does not yet answer.
+- More Journal entries from the gap list: Ibn Taymiyya on Paul and Ibn Saba; Rashīd Riḍā, Jouhar and al-Qurṭubī; (done: the Ebionites and the Pseudo-Clementines, in "Is Simon Magus Paul?"; the guesses about Paul's wife, in "Four guesses about Paul's wife") and a reply chapter built on the critics' PULL test. Each fills a question that readers raise and the site does not yet answer.
 - A pinned lead among the featured entries. The newest featured entry leads; a pinned one would need a field and a rule for when it stops leading.
 
 - Refuse `wp-admin/includes/*.php` and `wp-config.php` by address in the core-file block. `wp-config.php` holds the database password, and the error logs show bots asking for core files by address.

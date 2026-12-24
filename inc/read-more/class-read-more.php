@@ -18,7 +18,7 @@ defined( 'ABSPATH' ) || exit;
 
 
 /**
- * Read More gate module.
+ * Read more module.
  */
 final class Paulus_Read_More {
 
@@ -88,14 +88,14 @@ final class Paulus_Read_More {
 	 */
 	public function hook_content() {
 		/**
-		 * Filters the priority at which the gate is appended to the content.
+		 * Filters the priority at which the fold is appended to the content.
 		 * The high default places footnotes and other appended content
 		 * inside the folded area.
 		 *
 		 * @param int $priority Filter priority.
 		 */
 		$priority = (int) apply_filters( 'paulus_read_more_content_priority', 9999 );
-		add_filter( 'the_content', array( $this, 'append_gate' ), $priority );
+		add_filter( 'the_content', array( $this, 'append_fold' ), $priority );
 	}
 
 	/* ------------------------------------------------------------------
@@ -257,7 +257,7 @@ final class Paulus_Read_More {
 	 * ------------------------------------------------------------------ */
 
 	/**
-	 * Whether the gate applies to the current request.
+	 * Whether the fold applies to the current request.
 	 *
 	 * @return bool
 	 */
@@ -299,9 +299,9 @@ final class Paulus_Read_More {
 		}
 
 		/**
-		 * Filters whether the gate applies to a post.
+		 * Filters whether the fold applies to a post.
 		 *
-		 * @param bool    $applies  Whether the gate applies.
+		 * @param bool    $applies  Whether the fold applies.
 		 * @param WP_Post $post     Queried post.
 		 * @param array   $settings Module settings.
 		 */
@@ -309,7 +309,7 @@ final class Paulus_Read_More {
 	}
 
 	/**
-	 * Appends the gate to the main post's content. The gate is a sibling
+	 * Appends the fold to the main post's content. The fold is a sibling
 	 * of the article blocks, so CSS finds the content container with
 	 * :has() in any theme, classic or block, without an extra wrapper
 	 * that would disturb the theme's layout rules.
@@ -317,20 +317,20 @@ final class Paulus_Read_More {
 	 * @param string $content Post content.
 	 * @return string
 	 */
-	public function append_gate( $content ) {
+	public function append_fold( $content ) {
 		if ( ! $this->applies()
 			|| doing_action( 'wp_head' )
 			|| doing_filter( 'get_the_excerpt' )
 			|| doing_filter( 'wp_trim_excerpt' )
 			|| (int) get_the_ID() !== (int) get_queried_object_id()
-			|| false !== strpos( (string) $content, 'class="paulus-read-more-gate"' ) ) {
+			|| false !== strpos( (string) $content, 'class="paulus-read-more-fold"' ) ) {
 			return $content;
 		}
 
 		$s = $this->settings();
 
 		return $content . sprintf(
-			'<div class="paulus-read-more-gate" data-nosnippet><button type="button" class="paulus-read-more-gate__button" aria-expanded="false">%s</button></div>',
+			'<div class="paulus-read-more-fold" data-nosnippet><button type="button" class="paulus-read-more-fold__button" aria-expanded="false">%s</button></div>',
 			esc_html( $s['label'] )
 		);
 	}
@@ -863,7 +863,7 @@ final class Paulus_Read_More {
 								<span class="paulus-read-more-preview__line" style="width:95%"></span>
 								<span class="paulus-read-more-preview__line" style="width:88%"></span>
 								<span class="paulus-read-more-preview__line" style="width:100%"></span>
-								<div class="paulus-read-more-preview__gate"><span class="paulus-read-more-preview__button"><?php echo esc_html( $s['label'] ); ?></span></div>
+								<div class="paulus-read-more-preview__fold"><span class="paulus-read-more-preview__button"><?php echo esc_html( $s['label'] ); ?></span></div>
 							</div>
 						</div>
 						<?php
