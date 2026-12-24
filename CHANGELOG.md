@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.121] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.121, since shipped text changes.
+
+### Added
+- Journal: "The lawless one: a riddle in Paul's name" (`journal-the-lawless-one.json`, dated 2027-01-21 09:00, cover `dark-thunderclouds-storm-1019991`). It sets 2 Thessalonians 2 beside 1 Thessalonians, Augustine, 1 Corinthians 9:21, Matthew, the Qurʾān and al-Bukhārī nos. 50, 3057 and 7131.
+
+### Changed
+- `journal-paul-and-the-return-that-failed.json` links to the new entry.
+
 ## [2.77.120] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.120, since shipped text changes.
