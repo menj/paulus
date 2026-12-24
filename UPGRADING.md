@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.103 to 2.77.104
+
+- Upload the whole theme folder. `content_version` is 2.77.104, so the sync adds the Journal entry "Sam Shamoun on Paul, checked" (dated 2026-12-26). Nothing else changes.
+
 ### 2.77.102 to 2.77.103
 
 - Upload the whole theme folder. `content_version` is 2.77.103, so the sync adds the Journal entry "Four guesses about Paul's wife" (dated 2026-12-25). The page "Was Paul married?" is updated by the same sync. Nothing else changes.
