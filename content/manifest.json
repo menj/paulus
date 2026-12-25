@@ -1,8 +1,9 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.121",
+	"content_version": "2.77.122",
 	"prior_hashes": {
+		"original-sin.json#r77.121": "c9370223afd913dac5fd6fe5eda4d28c",
 		"journal-paul-and-the-return-that-failed.json#r77.120": "4f3308e1aa08df12618f4756a1e7bfbd",
 		"c06-twisting-the-scriptures-2.json#r77.119": "69d594a7446d61d3d6891584c2b1dcbe",
 		"c06-the-gospels-and-the-new-covenant.json#r77.118": "7b1dcd67e1a705a4d5fd1d6d69bce7fa",
@@ -2358,6 +2359,16 @@
 			"file": "journal-the-lawless-one.json",
 			"image": "dark-thunderclouds-storm-1019991",
 			"date": "2027-01-21 09:00:00"
+		},
+		{
+			"slug": "baptism-for-the-dead",
+			"title": "Baptism for the dead: the custom Paul let pass",
+			"seo_title": "Baptism for the dead and Paul",
+			"meta": "Paul mentions people baptised for the dead and does not object. See how the church explained it and what the prophets taught.",
+			"excerpt": "One verse of Paul's mentions living people baptised on behalf of the dead. He used the custom as evidence and did not rebuke it. Can one soul act for another?",
+			"file": "journal-baptism-for-the-dead.json",
+			"image": "rock-cut-tomb-entrance-stone-38072625",
+			"date": "2027-01-26 09:00:00"
 		}
 	],
 	"pages": [

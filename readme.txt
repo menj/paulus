@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.121
+Stable tag: 2.77.122
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.122 =
+* New Journal entry: Baptism for the dead: the custom Paul let pass.
 
 = 2.77.121 =
 * New Journal entry: The lawless one: a riddle in Paul's name.
@@ -521,6 +524,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.122 =
+One new Journal entry, and a small change in one article on the next sync.
 
 = 2.77.121 =
 One new Journal entry, and a small change in another on the next sync.
