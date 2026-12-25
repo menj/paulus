@@ -2,6 +2,17 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.123] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.123, since shipped text changes.
+
+### Added
+- Journal: "Why not rather suffer wrong? Paul and the courts" (`journal-paul-and-the-courts.json`, dated 2027-01-28 09:00, cover `courthouse-stone-columns-16603615`). It sets 1 Corinthians 6:1-8 beside Romans 13, the trials in Acts, Deuteronomy 1, the Qurʾān and al-Bukhārī nos. 2416-2417 and 6967.
+
+### Changed
+- `c14-the-roman-2.json` links to the new entry.
+- `UPGRADING.md`: the second gap list is finished, and a third is opened.
+
 ## [2.77.122] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.122, since shipped text changes.
