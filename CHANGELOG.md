@@ -2,6 +2,20 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.125] - 2026-12-28
+
+Footnotes finished. `content_version` is 2.77.125, since shipped text changes.
+
+### Fixed
+- Footnotes in 17 texts told the reader to check a source before quoting it. Each has been checked and now cites its source, or says plainly what was not seen.
+- "Is Simon Magus Paul?": F. Stanley Jones rejects the name "Ascents of James" for the source of Recognitions 1.27-71; the entry had said that he used it.
+- "What no eye has seen": Jerome does not call the Elijah apocryphon later or dependent; the entry now gives what he says.
+- "Four guesses about Paul's wife": Clement of Alexandria is quoted from the printed translation, "to greet his wife".
+- "Sam Shamoun on Paul": the reading of the "super-apostles" is given as that of some scholars, with a source.
+
+### Added
+- `tests/unfinished-notes-test.php` fails if a shipped text tells the reader to check a source before it is quoted.
+
 ## [2.77.124] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.124, since shipped text changes.
