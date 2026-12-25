@@ -1,8 +1,9 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.122",
+	"content_version": "2.77.123",
 	"prior_hashes": {
+		"c14-the-roman-2.json#r77.122": "12a41bf59d1b3ec81f0f59718055f610",
 		"original-sin.json#r77.121": "c9370223afd913dac5fd6fe5eda4d28c",
 		"journal-paul-and-the-return-that-failed.json#r77.120": "4f3308e1aa08df12618f4756a1e7bfbd",
 		"c06-twisting-the-scriptures-2.json#r77.119": "69d594a7446d61d3d6891584c2b1dcbe",
@@ -2369,6 +2370,16 @@
 			"file": "journal-baptism-for-the-dead.json",
 			"image": "rock-cut-tomb-entrance-stone-38072625",
 			"date": "2027-01-26 09:00:00"
+		},
+		{
+			"slug": "paul-and-the-courts",
+			"title": "Why not rather suffer wrong? Paul and the courts",
+			"seo_title": "Paul on lawsuits and the courts",
+			"meta": "Paul told Corinth to suffer wrong rather than sue before unbelievers. In Acts he appeals to Caesar. See the texts side by side.",
+			"excerpt": "Paul shamed the Corinthians for going before pagan judges, praised the same judges to the Romans, and appealed to Caesar himself. What makes a court just?",
+			"file": "journal-paul-and-the-courts.json",
+			"image": "courthouse-stone-columns-16603615",
+			"date": "2027-01-28 09:00:00"
 		}
 	],
 	"pages": [

@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.122 to 2.77.123
+
+- Upload the whole theme folder. `content_version` is 2.77.123, so the sync adds one Journal entry and updates one article.
+
 ### 2.77.121 to 2.77.122
 
 - Upload the whole theme folder. `content_version` is 2.77.122, so the sync adds one Journal entry and updates one article.
@@ -772,7 +776,8 @@ Everything below is a plan, open to change. Each item says why it is here. An it
 
 ### Ideas
 
-- Gap list of Journal entries, second round. The first list ran out, so every article was searched for topics of Paul's that the site did not treat. Open: believers before unbelieving judges (1 Corinthians 6). Done: Habakkuk 2:4, in "The righteous shall live by his faith"; the veil of Moses, in "The veil of Moses"; the last Adam and the "spiritual body", in "The last Adam"; the "lawless one", in "The lawless one"; baptism on behalf of the dead, in "Baptism for the dead".
+- Gap list of Journal entries, third round, from a second search of every article. Open: the supper Paul says he "received from the Lord" (1 Corinthians 11:23-26); the potter and the clay (Romans 9:14-24, beside Jeremiah 18); speaking in tongues (1 Corinthians 14); the pagan poets Paul quotes (Acts 17:28; 1 Corinthians 15:33; Titus 1:12); the chapter on love beside his curses (1 Corinthians 13); "all Israel will be saved" (Romans 11:26).
+- The second gap list is finished (done: Habakkuk 2:4, in "The righteous shall live by his faith"; the veil of Moses, in "The veil of Moses"; the last Adam and the "spiritual body", in "The last Adam"; the "lawless one", in "The lawless one"; baptism on behalf of the dead, in "Baptism for the dead"; believers before unbelieving judges, in "Why not rather suffer wrong?").
 - The first gap list is finished (done: Jauhar, in "Muhammad Ali Jauhar on Paul"; the critics' PAUL acronym, in "P, A, U, L: four arguments for Paul, answered"; al-Qurṭubī, in "Al-Qurṭubī on Paul"; Rashīd Riḍā, in the chapter "Modern voices"; Ibn Taymiyyah, in "Ibn Taymiyyah on Paul"; the Ebionites and the Pseudo-Clementines, in "Is Simon Magus Paul?"; the guesses about Paul's wife, in "Four guesses about Paul's wife").
 - A pinned lead among the featured entries. The newest featured entry leads; a pinned one would need a field and a rule for when it stops leading.
 
