@@ -1,8 +1,10 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.123",
+	"content_version": "2.77.124",
 	"prior_hashes": {
+		"journal-early-sources-that-skip-the-cross.json#r77.123": "ab2704b32a91a047010b3b7934d9f4b5",
+		"journal-what-paul-never-said-about-jesus.json#r77.123": "00bfd85f2c4dfa5a6c28f0dfa01a7971",
 		"c14-the-roman-2.json#r77.122": "12a41bf59d1b3ec81f0f59718055f610",
 		"original-sin.json#r77.121": "c9370223afd913dac5fd6fe5eda4d28c",
 		"journal-paul-and-the-return-that-failed.json#r77.120": "4f3308e1aa08df12618f4756a1e7bfbd",
@@ -2380,6 +2382,16 @@
 			"file": "journal-paul-and-the-courts.json",
 			"image": "courthouse-stone-columns-16603615",
 			"date": "2027-01-28 09:00:00"
+		},
+		{
+			"slug": "the-supper-paul-received",
+			"title": "The supper Paul says he received from the Lord",
+			"seo_title": "Paul and the Lord's Supper",
+			"meta": "Paul says he received the Lord's Supper from the Lord. He was not there. Compare his words with the Gospels and the Didache.",
+			"excerpt": "The oldest account of the Last Supper comes from a man who was not there. His words are set beside the four Gospels, the Didache, the Torah on blood and the Qurʾān.",
+			"file": "journal-the-supper-paul-received.json",
+			"image": "old-bread-loaf-wooden-table-19987202",
+			"date": "2027-02-02 09:00:00"
 		}
 	],
 	"pages": [

@@ -2,6 +2,17 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.124] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.124, since shipped text changes.
+
+### Added
+- Journal: "The supper Paul says he received from the Lord" (`journal-the-supper-paul-received.json`, dated 2027-02-02 09:00, cover `old-bread-loaf-wooden-table-19987202`). It sets 1 Corinthians 11:23-30 beside the four Gospels, the Didache, Leviticus 17, Justin Martyr and Sūrah al-Māʾidah.
+
+### Changed
+- `journal-what-paul-never-said-about-jesus.json` and `journal-early-sources-that-skip-the-cross.json` link to the new entry.
+- `journal-early-sources-that-skip-the-cross.json`: the Didache is now quoted and cited from the translation of M. B. Riddle, in place of two notes that asked for the wording to be checked.
+
 ## [2.77.123] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.123, since shipped text changes.
