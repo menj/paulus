@@ -7,7 +7,7 @@ All notable changes to this theme are documented here. The format follows [Keep 
 A new Journal entry. `content_version` is 2.77.126, since shipped text changes.
 
 ### Added
-- Journal: "The potter and the clay: what Paul did with Jeremiah's picture" (`journal-the-potter-and-the-clay.json`, dated 2027-02-02 09:00, cover `cracked-clay-pot-8890065`). It sets Romans 9:18-23 beside Jeremiah 18, Exodus 7-9, Ben Sira, Josephus, Origen, Chrysostom, Calvin and the Qurʾān.
+- Journal: "The potter and the clay: what Paul did with Jeremiah's picture" (`journal-the-potter-and-the-clay.json`, dated 2027-02-04 09:00, cover `cracked-clay-pot-8890065`). It sets Romans 9:18-23 beside Jeremiah 18, Exodus 7-9, Ben Sira, Josephus, Origen, Chrysostom, Calvin and the Qurʾān.
 
 ### Changed
 - `c09-the-church-that-followed-paul-2.json` links to the new entry.
