@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.122] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.122, since shipped text changes.
+
+### Added
+- Journal: "Baptism for the dead: the custom Paul let pass" (`journal-baptism-for-the-dead.json`, dated 2027-01-26 09:00, cover `rock-cut-tomb-entrance-stone-38072625`). It sets 1 Corinthians 15:29 beside Tertullian, Chrysostom, the African canons, Ezekiel 18, the Qurʾān and al-Bukhārī nos. 1360, 1388 and 1852.
+
+### Changed
+- `original-sin.json` links to the new entry.
+
 ## [2.77.121] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.121, since shipped text changes.
