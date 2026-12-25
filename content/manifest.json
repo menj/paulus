@@ -1,8 +1,9 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.125",
+	"content_version": "2.77.126",
 	"prior_hashes": {
+		"c09-the-church-that-followed-paul-2.json#r77.125": "3a1044130c6ebd2a71679d3d74718106",
 		"journal-four-arguments-for-paul.json#r77.124": "03a2cd40903c500c0f3f051c72a0b490",
 		"journal-did-luke-leave-out-the-ransom.json#r77.124": "1cc379ce95d5517ea3a14d9b1a6caf35",
 		"journal-idol-meat-paul-against-jerusalem.json#r77.124": "9e878f3a2018b259be5abe9938638b3b",
@@ -2409,6 +2410,16 @@
 			"file": "journal-the-supper-paul-received.json",
 			"image": "old-bread-loaf-wooden-table-19987202",
 			"date": "2027-02-02 09:00:00"
+		},
+		{
+			"slug": "the-potter-and-the-clay",
+			"title": "The potter and the clay: what Paul did with Jeremiah's picture",
+			"seo_title": "Paul, the potter and the clay",
+			"meta": "In Jeremiah the potter calls a people to repent. In Romans 9 Paul uses the same picture to silence a question about justice.",
+			"excerpt": "Paul asks how God can blame a man whom He has hardened, and answers that clay does not talk back. Jeremiah's potter, Pharaoh in Exodus and the Qurʾān give another answer.",
+			"file": "journal-the-potter-and-the-clay.json",
+			"image": "cracked-clay-pot-8890065",
+			"date": "2027-02-04 09:00:00"
 		}
 	],
 	"pages": [
