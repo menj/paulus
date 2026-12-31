@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.127] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.127, since shipped text changes.
+
+### Added
+- Journal: "The pagan poets Paul quotes, and the hymn to Zeus" (`journal-the-pagan-poets-paul-quotes.json`, dated 2027-02-09 09:00, cover `areopagus`). It sets Acts 17:28, 1 Corinthians 15:33, Titus 1:12 and Acts 26:14 beside Aratus, Cleanthes, Callimachus, Euripides, Jerome and the Qurʾān.
+
+### Changed
+- `c05-adapting-the-message.json` and `c13-lies-curses-and-guile.json` link to the new entry.
+
 ## [2.77.126] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.126, since shipped text changes.

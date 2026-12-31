@@ -1,8 +1,10 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.126",
+	"content_version": "2.77.127",
 	"prior_hashes": {
+		"c05-adapting-the-message.json#r77.126": "ddae4ef69ff2f5cedfa03e9bb6327225",
+		"c13-lies-curses-and-guile.json#r77.126": "b5ffbb2fa94c912c826a55d76430f91c",
 		"c09-the-church-that-followed-paul-2.json#r77.125": "3a1044130c6ebd2a71679d3d74718106",
 		"journal-four-arguments-for-paul.json#r77.124": "03a2cd40903c500c0f3f051c72a0b490",
 		"journal-did-luke-leave-out-the-ransom.json#r77.124": "1cc379ce95d5517ea3a14d9b1a6caf35",
@@ -2420,6 +2422,16 @@
 			"file": "journal-the-potter-and-the-clay.json",
 			"image": "cracked-clay-pot-8890065",
 			"date": "2027-02-04 09:00:00"
+		},
+		{
+			"slug": "the-pagan-poets-paul-quotes",
+			"title": "The pagan poets Paul quotes, and the hymn to Zeus",
+			"seo_title": "The pagan poets Paul quotes",
+			"meta": "Paul tells Athens we are God's offspring. The line was written about Zeus. See the Greek poets he quotes beside their sources.",
+			"excerpt": "\"For we are indeed his offspring\" was first said of Zeus. Paul's borrowed lines are set beside Aratus, Callimachus and Euripides, and beside what Jerome says of the altar in Athens.",
+			"file": "journal-the-pagan-poets-paul-quotes.json",
+			"image": "areopagus",
+			"date": "2027-02-09 09:00:00"
 		}
 	],
 	"pages": [
