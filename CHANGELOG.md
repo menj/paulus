@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.130] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.130, since shipped text changes.
+
+### Added
+- Journal: "Paul and speaking in tongues" (`journal-paul-and-speaking-in-tongues.json`, dated 2027-02-18 09:00, cover `foggy-forest-path-3408552`). It sets 1 Corinthians 14 beside Acts 2, Plato on Delphi, the Qurʾān (4:43; 14:4) and two reports in al-Bukhārī read on Shamela.
+
+### Changed
+- `c07-witnesses-and-angels.json` has a new section, "Speech that no one understands", and `c06-owning-the-new-testament-2.json` a new paragraph on 1 Corinthians 14:22-23. Both link to the new entry.
+
 ## [2.77.129] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.129, since shipped text changes.

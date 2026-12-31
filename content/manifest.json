@@ -1,8 +1,10 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.129",
+	"content_version": "2.77.130",
 	"prior_hashes": {
+		"c07-witnesses-and-angels.json#r77.129": "dded9eecf5da95c90e4dadfab533f7d3",
+		"c06-owning-the-new-testament-2.json#r77.129": "13402607f21e8638d9cfa6da4f01b494",
 		"c05-the-letters-of-a-man.json#r77.128": "b426c6af37da8e6b3dbae92570d346e3",
 		"c15-the-quran-as-witness-2.json#r77.128": "06e3b1c210f6784eb51c79c99cb7a8ad",
 		"journal-thirteen-letters-or-fourteen.json#r77.128": "0d7062fa5a2a79caf1dfda5aa8019045",
@@ -2457,6 +2459,16 @@
 			"file": "journal-the-lost-letters-of-paul.json",
 			"image": "bundle-of-old-letters-envelopes-18690578",
 			"date": "2027-02-16 09:00:00"
+		},
+		{
+			"slug": "paul-and-speaking-in-tongues",
+			"title": "Paul and speaking in tongues",
+			"seo_title": "Paul and speaking in tongues",
+			"meta": "Paul says he speaks in tongues more than anyone, and that his mind is then unfruitful. How that compares with Acts and the Qurʾān.",
+			"excerpt": "Paul says that he speaks in tongues more than all the Corinthians, and that his mind is \"unfruitful\" when he does. His chapter is set beside Pentecost in Acts, and beside the Qurʾān, which tells believers not to pray until they understand what they say.",
+			"file": "journal-paul-and-speaking-in-tongues.json",
+			"image": "foggy-forest-path-3408552",
+			"date": "2027-02-18 09:00:00"
 		}
 	],
 	"pages": [
