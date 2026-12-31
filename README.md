@@ -6,7 +6,7 @@ The theme for **Apostle of Doom**, a Twenty Twenty-Five child theme for a site p
 
 | Item | Value |
 | --- | --- |
-| Version | 2.77.134 (`style.css`; `PAULUS_VERSION` reads it) |
+| Version | 2.77.135 (`style.css`; `PAULUS_VERSION` reads it) |
 | Content version | 2.77.134 (`content/manifest.json`) |
 | Parent | Twenty Twenty-Five 1.5 or later, which must stay installed |
 | WordPress | 6.7 or later, tested up to 7.0 |
@@ -22,7 +22,7 @@ WordPress 6.7 or later, PHP 8.4 or later, and the Twenty Twenty-Five parent them
 
 ## Installation
 
-1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.134) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
+1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.135) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
 2. Select **Install site content** from the prompt shown on the dashboard and, to administrators, on the front page (the same button is under Appearance, Theme Options, Content). This creates the sections, articles, pages, menus, featured images and site icon, and sets word-based permalinks if they are still plain.
 3. Review the Book and Publisher tabs. The order link points to the book's page at Langgam Fikir by default; clear it and the button emails the publisher instead.
 4. On later updates, upload the new zip and open any page as an administrator; the structure brings itself up to date. Read UPGRADING.md first: it lists what an update changes on a live site and what it leaves to you.
@@ -71,6 +71,7 @@ Running the installer again is safe. It leaves existing text alone, moves articl
 | Publisher | Name, registration number, email and website (shown on the book page); address and telephone, published in the structured data only |
 | Colors | First-century ornament switch (on by default). Named scheme: Ochre (book cover, default), Vellum, Oxblood, Ink, Paper, Graphite |
 | Pullquotes | Every article and Journal entry, and eleven reader's guides, show one sentence of their own as an inscribed tablet: a limestone face between two Greek-key bands, the quotation mark struck on a bronze prutah over the top edge, the words in the heading face and the key phrase in the accent colour. With the Ornament switch off it is plain: double rules, and the mark in a diamond. The sentences are in `content/pullquotes.json` (`text`, `strong`, optional `at` from 0 to 1 for the depth). A post with no entry, or one edited so that the sentence is gone, gets a sentence picked from its own text. A Pullquote block placed in the editor takes the same look and replaces the automatic one. On by default; the switch is in Theme Options, Reading. The card is hidden from screen readers, search snippets, print and the PDF, since its words are already in the text (`inc/pullquote.php`, `assets/css/pullquote.css`, `assets/css/ornament.css`) |
+| Pen marks | A few words in twelve texts, and the key phrase of each pullquote, are underlined, circled, highlighted or bracketed as if by hand when the reader reaches them, in the scheme's colours. The words are in `content/pen-marks.json`; `inc/pen.php` marks them, `assets/js/pen.js` draws the strokes as SVG and draws them again when the lines break differently, and `assets/css/pen.css` colours them. Without the script the words have a plain underline or tint; with reduced motion the ink is at rest; print and the PDF leave it out. An editor marks other words with `[paulus_pen style="circle"]words[/paulus_pen]`. The switch is `pen_marks`, under Reading, on by default |
 | Reading | Five reading aids, each on by default. The progress bar can be shown on articles, Journal entries and pages (each its own switch), at the top or the bottom of the screen, 1 to 12 pixels high, in a bar colour and a track colour (hex codes; left empty they follow the colour scheme), and is chosen on the server so a page that should not have it never loads it. The other aids: the left and right arrow keys for the previous and next article in the reading order (ignored in form fields and while the image viewer is open); a resume prompt on long articles and pages, which offers to return a reader to the section where they stopped and never moves the page by itself (position kept only in the reader's browser, for sixty days, and cleared on reaching the end); a copy-link button in the share row; and a back-to-top button. All respect reduced motion and are left out of print. Two switches for articles, both on by default: Key takeaways above the contents (`article_takeaways`), and a one-line next step before the third section (`article_mid_next`) |
 | Media | Keep only the original of each upload (no resized copies), and never scale down large uploads |
 | Login | The portrait in the login page's medallion, a logo image address in its place, the tagline, the Greek inscription, application passwords (off by default; option `login_app_passwords`) and the security headers (on by default; `security_headers`). See The login page |
@@ -89,8 +90,8 @@ Defaults live in `paulus_defaults()` in `inc/defaults.php`. The fields themselve
 
 ```
 paulus/
-  assets/css/     theme.css, schemes.css, ornament.css, fonts.css, print.css, admin.css, article.css (the article page's additions), pullquote.css (the pullquote; its tablet form is in ornament.css)
-  assets/js/      admin.js, lightbox-init.js (editor images into the lightbox), reader.js (section marking in the article rail), print.js (Print and Save as PDF), vendor/html2pdf.bundle.min.js (0.14.0, MIT; the unminified bundle and the licence files sit beside it)
+  assets/css/     theme.css, schemes.css, ornament.css, fonts.css, print.css, admin.css, article.css (the article page's additions), pullquote.css (the pullquote; its tablet form is in ornament.css), pen.css (pen marks)
+  assets/js/      admin.js, lightbox-init.js (editor images into the lightbox), reader.js (section marking in the article rail), print.js (Print and Save as PDF), pen.js (pen marks), vendor/html2pdf.bundle.min.js (0.14.0, MIT; the unminified bundle and the licence files sit beside it)
   assets/fonts/   WOFF2 fonts (Cinzel, Dubidam and Dubidam Arabic, Sabon Next LT, EB Garamond, Special Elite, Arslan Wessam, KFGQPC HAFS Uthmanic Script)
   assets/icons/   share marks from the Minimalist Social Icons pack (facebook, x, whatsapp, telegram), the theme's email, print and search marks, a Save as PDF mark (a page with a folded corner and a download arrow, drawn in the text colour like the rest), and social/ with the full pack (45 platforms) for the footer
   assets/images/  cover, publisher logo, author portrait, seven illustrations and their variants, site icon
@@ -132,6 +133,7 @@ The three sections follow their reading order on the site (`paulus_order`: the m
 | `[paulus_parts]` | Sections with their articles; `part="the-charges"` for one, `part="current"` on section pages; `style="cards"`, `"counts"`, `"text"` or `"list"`. Overview pages show one card per series |
 | `[paulus_answers_teaser count="6"]` | FAQ accordion of the first questions from the Answers page |
 | `[paulus_story step="…"]…[/paulus_story]` | A step of the front page's story: a label and one bridging line from `paulus_front_story()`, then the enclosed section. Prints nothing when the section prints nothing, and the section alone for an unknown step. With `section="default"` or `section="charges"` it also prints the front-page section wrapper (`.paulus-front__section`, with the `--charges` modifier), so an empty section leaves no blank band |
+| `[paulus_pen style="underline"]words[/paulus_pen]` | The words with a pen mark: `underline`, `circle`, `highlight` or `bracket` (beside the whole paragraph). The words are plain while the Pen marks switch is off |
 | `[paulus_page_hero]` | Title panel for articles, pages and section pages; on articles the byline sets the author's name alone in Cinzel capitals as a signature, with the reading time in the label face beside it and, on a line below, the date it was published and the date it was updated when that is a later day, then "Last reviewed" when the article has a review date (`paulus_article_dates_html()`). The panel is a region named by its title, so its content sits inside a landmark. It carries the share links (Facebook, X, WhatsApp, Telegram, email, plain links; marks from the Minimalist Social Icons pack, inlined by `paulus_icon()`, which accepts only plain slugs as icon names and never passes them through `sanitize_file_name()`, since that rewrites a name such as "pdf" to "unnamed-file.pdf") |
 | `[paulus_article_rail]` | Side rail, sticky, 1240px and wider: the article's sections with the current one marked, the parts of the chapter, and apparatus links |
 | `[paulus_series_nav]` | "This series" list of a chapter's parts. No template places it since 2.26.5; available for manual use |
@@ -368,6 +370,7 @@ php tests/wiki-card-test.php
 php tests/watch-report-test.php
 php tests/article-test.php
 php tests/pullquote-test.php
+php tests/pen-test.php
 php tests/unfinished-notes-test.php
 php tests/lead-list-test.php
 php tests/script-lang-test.php

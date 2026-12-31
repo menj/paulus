@@ -49,6 +49,11 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.134 to 2.77.135
+
+- Upload the whole theme folder. No text changes, so there is no sync. Clear the page cache so that the pen marks appear.
+- To leave the marks out, switch them off in Theme Options, Reading.
+
 ### 2.77.133 to 2.77.134
 
 - Upload the whole theme folder. `content_version` is 2.77.134, so the sync adds one Journal entry and updates three entries and articles.

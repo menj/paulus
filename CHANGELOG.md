@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.135] - 2026-12-31
+
+Pen marks. `content_version` stays 2.77.134, since no shipped text changes.
+
+### Added
+- A few chosen words in twelve articles and Journal entries, and the key phrase of every pullquote, are underlined, circled, highlighted or bracketed by hand as the reader reaches them, in the colours of the scheme (`inc/pen.php`, `assets/js/pen.js`, `assets/css/pen.css`, `content/pen-marks.json`). They stand still for readers who ask for less motion, and print and the PDF leave them out.
+- The shortcode `[paulus_pen style="circle"]words[/paulus_pen]` marks other words in the editor.
+- Theme Options, Reading: a switch for the marks (`pen_marks`, on by default).
+- `tests/pen-test.php`.
+
 ## [2.77.134] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.134, since shipped text changes.
