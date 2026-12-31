@@ -2,6 +2,17 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.132] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.132, since shipped text changes.
+
+### Added
+- Journal: "All Israel will be saved" (`journal-all-israel-will-be-saved.json`, dated 2027-02-23 09:00, cover `jerusalem-olive-trees`). It sets Romans 11:26 beside 1 Thessalonians 2:16 and Isaiah 59:20, and beside the Qurʾān (2:122-124; 3:113-114; 4:123; 5:13) and two hadiths read on Shamela.
+
+### Changed
+- `c05-seven-doctrines-2.json` has a new paragraph on who Israel is, and `c13-lies-curses-and-guile.json` a new sentence on the two verdicts. Both link to the new entry, as do the entries on Sam Shamoun and the potter.
+- A footnote's link back to the text works again in `c05-seven-doctrines-2.json`.
+
 ## [2.77.131] - 2026-12-28
 
 Annotated book pages for the lost letters. `content_version` is 2.77.131, since shipped text changes.
