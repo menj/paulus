@@ -1,8 +1,12 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.128",
+	"content_version": "2.77.129",
 	"prior_hashes": {
+		"c05-the-letters-of-a-man.json#r77.128": "b426c6af37da8e6b3dbae92570d346e3",
+		"c15-the-quran-as-witness-2.json#r77.128": "06e3b1c210f6784eb51c79c99cb7a8ad",
+		"journal-thirteen-letters-or-fourteen.json#r77.128": "0d7062fa5a2a79caf1dfda5aa8019045",
+		"c13-lies-curses-and-guile.json#r77.128": "dc9027d1b19bdcd4a8311102e9263123",
 		"c13-lies-curses-and-guile.json#r77.127": "6e6eebdc23e9fb1a47beba45194f0a65",
 		"c05-adapting-the-message.json#r77.126": "ddae4ef69ff2f5cedfa03e9bb6327225",
 		"c13-lies-curses-and-guile.json#r77.126": "b5ffbb2fa94c912c826a55d76430f91c",
@@ -2443,6 +2447,16 @@
 			"file": "journal-the-love-chapter-and-the-curses.json",
 			"image": "row-of-candles-31098134",
 			"date": "2027-02-11 09:00:00"
+		},
+		{
+			"slug": "the-lost-letters-of-paul",
+			"title": "The lost letters of Paul",
+			"seo_title": "The lost letters of Paul",
+			"meta": "Paul mentions letters nobody has today. What Calvin and Wesley said of them, the forgery that filled a gap, and what it means.",
+			"excerpt": "\"I wrote to you in my letter,\" says Paul in 1 Corinthians, and that letter is gone. Christian commentators say that others are lost too. What were they, and what does the loss mean for those who call his letters the word of God?",
+			"file": "journal-the-lost-letters-of-paul.json",
+			"image": "bundle-of-old-letters-envelopes-18690578",
+			"date": "2027-02-16 09:00:00"
 		}
 	],
 	"pages": [

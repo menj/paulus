@@ -2,6 +2,17 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.129] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.129, since shipped text changes.
+
+### Added
+- Journal: "The lost letters of Paul" (`journal-the-lost-letters-of-paul.json`, dated 2027-02-16 09:00, cover `bundle-of-old-letters-envelopes-18690578`). It covers the letters in 1 Corinthians 5:9, 2 Corinthians 2:4 and Colossians 4:16, with Calvin, Wesley, Lightfoot, and Robertson and Plummer read in their own texts.
+
+### Changed
+- "The letters of a man" has a new section, "The letters that are missing", and "The Injīl and the letters" a new paragraph on how the two records were kept. Both link to the new entry, as does "Thirteen letters or fourteen?".
+- "The loving Paul", in `c13-lies-curses-and-guile.json`, now quotes the chapter on love itself.
+
 ## [2.77.128] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.128, since shipped text changes.
