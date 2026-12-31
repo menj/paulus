@@ -1763,6 +1763,41 @@
 			"license": "Pexels License",
 			"license_url": "https://www.pexels.com/license/",
 			"source": "https://www.pexels.com/photo/row-of-concrete-column-2102632/"
+		},
+		"calvin-1848-lost-epistle": {
+			"alt": "A printed page of Calvin's commentary with two sentences highlighted and numbered: the epistle is not extant and many others are lost, and those preserved suffice",
+			"author": "John Calvin, page 190 of the 1848 edition",
+			"license": "Public domain",
+			"license_url": "",
+			"source": "https://archive.org/details/commentaryonepis01calv"
+		},
+		"wesley-1850-not-extant": {
+			"alt": "Part of a printed page of Wesley's notes, with the words that the apostles wrote many things which are not extant now highlighted",
+			"author": "John Wesley, page 417 of the 1850 edition",
+			"license": "Public domain",
+			"license_url": "",
+			"source": "https://archive.org/details/explanatorynote00weslgoog"
+		},
+		"robertson-plummer-1911-now-lost": {
+			"alt": "Part of a printed page with two passages highlighted and numbered: a letter earlier than our 1 Corinthians and now lost, and this letter has no such direction",
+			"author": "Archibald Robertson and Alfred Plummer, page 104 of the 1911 edition",
+			"license": "Public domain",
+			"license_url": "",
+			"source": "https://archive.org/details/criticalexegetic00roberich"
+		},
+		"post-1901-letter-not-preserved": {
+			"alt": "A printed page of an Arabic Bible dictionary in two columns, with a sentence on Paul's earlier letter to Corinth highlighted in two numbered parts",
+			"author": "George E. Post, page 278 of volume 2, 1901",
+			"license": "Public domain",
+			"license_url": "",
+			"source": "https://archive.org/details/qmsalkitbalmuqad02post"
+		},
+		"lightfoot-1879-laodiceans": {
+			"alt": "Part of a printed page with two passages highlighted and numbered: falsity and stupidity combined, and the Codex Fuldensis",
+			"author": "J. B. Lightfoot, page 280 of the 1879 edition",
+			"license": "Public domain",
+			"license_url": "",
+			"source": "https://archive.org/details/a590776900lighuoft"
 		}
 	}
 }
