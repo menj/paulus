@@ -1,8 +1,12 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.131",
+	"content_version": "2.77.132",
 	"prior_hashes": {
+		"c05-seven-doctrines-2.json#r77.131": "3fd7f7f99394b4c7357767d1143e6e61",
+		"c13-lies-curses-and-guile.json#r77.131": "2de15ebefabd61b439b0588795ddba14",
+		"journal-sam-shamoun-on-paul.json#r77.131": "4cd847ff988066295d334b0115580517",
+		"journal-the-potter-and-the-clay.json#r77.131": "83bce2037be56e8904609b16e1a42627",
 		"journal-the-lost-letters-of-paul.json#r77.130": "4507d54b4c5eea3bbf030cc517756e86",
 		"c05-the-letters-of-a-man.json#r77.130": "6715ebec52a4a5e6fd04ed0ac003c65a",
 		"c07-witnesses-and-angels.json#r77.129": "dded9eecf5da95c90e4dadfab533f7d3",
@@ -2471,6 +2475,16 @@
 			"file": "journal-paul-and-speaking-in-tongues.json",
 			"image": "foggy-forest-path-3408552",
 			"date": "2027-02-18 09:00:00"
+		},
+		{
+			"slug": "all-israel-will-be-saved",
+			"title": "All Israel will be saved",
+			"seo_title": "All Israel will be saved",
+			"meta": "Paul writes that all Israel will be saved, and elsewhere that wrath has come upon the Jews. The two verdicts and the Qurʾān.",
+			"excerpt": "To the Romans Paul writes that \"all Israel will be saved\"; to the Thessalonians, that \"wrath has come upon them at last\". The two verdicts are set side by side, with the verse of Isaiah he changed and what the Qurʾān says of a people who count on their descent.",
+			"file": "journal-all-israel-will-be-saved.json",
+			"image": "jerusalem-olive-trees",
+			"date": "2027-02-23 09:00:00"
 		}
 	],
 	"pages": [
