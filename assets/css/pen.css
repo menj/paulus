@@ -1,0 +1,60 @@
+/*
+ * Pen marks (inc/pen.php), drawn by assets/js/pen.js. Every colour is a
+ * scheme token, so the ink follows the colour scheme.
+ */
+.paulus-pen,
+.paulus-pullquote strong {
+	--pen-ink: var(--t-accent, currentColor);
+	--pen-wash: color-mix(in srgb, var(--t-accent, #c98a2b) 26%, transparent);
+	position: relative;
+}
+.paulus-pen--highlight { isolation: isolate; }
+.paulus-pen--circle { margin-inline-end: 0.3em; }
+
+/* Until the script takes over, and without it */
+.paulus-pen:not(.is-armed) {
+	text-decoration: underline;
+	text-decoration-color: var(--pen-ink);
+	text-decoration-thickness: 2px;
+	text-underline-offset: 0.18em;
+}
+.paulus-pen--highlight:not(.is-armed) { background: var(--pen-wash); text-decoration: none; }
+
+.paulus-pen__ink {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 1px;
+	height: 1px;
+	margin: 0;
+	overflow: visible;
+	pointer-events: none;
+}
+.paulus-pen__ink path {
+	fill: none;
+	stroke: var(--pen-ink);
+	stroke-width: 2.2px;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+.paulus-pen__ink path + path { stroke-width: 1.3px; opacity: 0.75; }
+.paulus-pen--highlight > .paulus-pen__ink { z-index: -1; }
+.paulus-pen--highlight > .paulus-pen__ink path { stroke: var(--pen-wash); stroke-linecap: butt; opacity: 1; }
+
+/* Drawn in turn: the script gives each stroke its delay and length of time */
+.paulus-pen__ink.is-drawing path {
+	stroke-dasharray: 1;
+	stroke-dashoffset: 1;
+	animation: paulus-pen-draw var(--pen-time, 500ms) ease-out var(--pen-wait, 0ms) forwards;
+}
+@keyframes paulus-pen-draw { to { stroke-dashoffset: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+	.paulus-pen__ink.is-drawing path { animation: none; stroke-dasharray: none; stroke-dashoffset: 0; }
+}
+.paulus-printsheet .paulus-pen__ink { display: none; }
+.paulus-printsheet .paulus-pen { background: none; text-decoration: none; }
+@media print {
+	.paulus-pen__ink { display: none !important; }
+	.paulus-pen { background: none !important; text-decoration: none !important; }
+}

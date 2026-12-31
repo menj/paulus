@@ -96,6 +96,7 @@ function paulus_fields() {
 				'article_takeaways' => array( __( 'Key takeaways above an article\'s contents, where the article has some (written in the Key takeaways and review box on the post screen)', 'paulus' ), 'checkbox' ),
 				'article_mid_next'  => array( __( 'One line before an article\'s third section, pointing to its study questions, or else to the next article', 'paulus' ), 'checkbox' ),
 				'article_pullquote' => array( __( 'A pullquote in every article and Journal entry: a sentence from the text, set as a tablet. Place a Pullquote block in the editor to choose your own', 'paulus' ), 'checkbox' ),
+				'pen_marks'         => array( __( 'Pen marks: a few chosen words in the text, and the key phrase of a pullquote, are underlined, circled or highlighted by hand as the reader reaches them, in the colours of the scheme. To mark others, write [paulus_pen style="circle"]words[/paulus_pen]; the styles are underline, circle, highlight and bracket', 'paulus' ), 'checkbox' ),
 			),
 		),
 		'justify'    => array(

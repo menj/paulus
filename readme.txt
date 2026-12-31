@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.134
+Stable tag: 2.77.135
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -45,7 +45,7 @@ Open Appearance, Theme Options. Each tab is a card with a short note at the top.
 * Catalogue record: the national library record, as the footer colophon prints it.
 * Publisher: name, registration, address, telephone, email and website. The address and telephone go into the structured data only.
 * Colors: pick a scheme from the cards. The screen takes the scheme at once, so you can judge it before you save. The ornament switch adds the textures and borders.
-* Reading: the progress bar (where it shows, top or bottom, its height and its two colours), arrow-key paging, resume reading, the copy-link button and back to top. Leave a colour empty to follow the scheme. Two switches for articles: Key takeaways, and the line before the third section.
+* Reading: the progress bar (where it shows, top or bottom, its height and its two colours), arrow-key paging, resume reading, the copy-link button and back to top. Leave a colour empty to follow the scheme. Two switches for articles: Key takeaways, and the line before the third section. The Pen marks switch turns off the underlines, circles and highlights drawn by hand on a few chosen words.
 * Justify: sets paragraphs and list items flush on both sides, with the last line on the left. Choose articles and Journal entries only or the whole site, keep the text on the left on narrow phones, switch hyphenation on, and list any parts of the page to leave alone.
 * Media: stop WordPress making resized copies of uploads, or scaled copies of large ones.
 * Login: the medallion or logo, the tagline and Greek inscription, application passwords and the security headers.
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.135 =
+* New: a few chosen words in the articles, and the key phrase of each pullquote, are underlined, circled or highlighted by hand as the reader reaches them. The switch is in Theme Options, Reading.
 
 = 2.77.134 =
 * New Journal entry: Buried with him in baptism.
@@ -560,6 +563,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.135 =
+Chosen words in the text now carry hand-drawn marks. Clear the page cache after the update.
 
 = 2.77.134 =
 One new Journal entry, and changes to three entries and articles on the next sync.
