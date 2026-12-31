@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.134] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.134, since shipped text changes.
+
+### Added
+- Journal: "Buried with him in baptism" (`journal-buried-with-him-in-baptism.json`, dated 2027-03-02 09:00, cover `reflection-in-still-lake-water-40431281`). It sets Romans 6:3-7 beside Mark 1:4-5, Luke 3:8-14, Acts 2:38 and 19:3-7, Josephus, Apuleius, the Qurʾān (2:138; 5:6; 25:70) and three hadiths read on Shamela.
+
+### Changed
+- `c05-seven-doctrines.json` has a new paragraph on baptism into a death, and `c06-twisting-the-scriptures-2.json` and `journal-baptism-for-the-dead.json` link to the entry.
+
 ## [2.77.133] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.133, since shipped text changes.

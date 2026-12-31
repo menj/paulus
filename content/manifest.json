@@ -1,8 +1,11 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.133",
+	"content_version": "2.77.134",
 	"prior_hashes": {
+		"c05-seven-doctrines.json#r77.133": "3ab27dba2c2051d3d73dc97119282815",
+		"c06-twisting-the-scriptures-2.json#r77.133": "9f349fdf65ca68ce379cae10ab0dbec6",
+		"journal-baptism-for-the-dead.json#r77.133": "174dad797ac39668fa6d722e481f20ae",
 		"c05-seven-doctrines-2.json#r77.132": "28ab4f60f482198c6344d34b84d26099",
 		"c06-twisting-the-scriptures-2.json#r77.132": "646f01e4056c1c348361f4a0bb08cf7c",
 		"journal-the-veil-of-moses.json#r77.132": "07864fa1176a313ca798119a964e9c3e",
@@ -2498,6 +2501,16 @@
 			"file": "journal-the-law-given-by-angels.json",
 			"image": "mountain-peak-above-clouds-15295796",
 			"date": "2027-02-25 09:00:00"
+		},
+		{
+			"slug": "buried-with-him-in-baptism",
+			"title": "Buried with him in baptism",
+			"seo_title": "Buried with him in baptism",
+			"meta": "John called people to a baptism of repentance. Paul says that baptism buries the believer with Christ. The two set side by side.",
+			"excerpt": "John baptised people who had repented. Paul tells the Romans that they were \"baptized into his death\" and buried with him. The two are set side by side, with what Josephus and Peter say, and the water that a Muslim uses before prayer.",
+			"file": "journal-buried-with-him-in-baptism.json",
+			"image": "reflection-in-still-lake-water-40431281",
+			"date": "2027-03-02 09:00:00"
 		}
 	],
 	"pages": [
