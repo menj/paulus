@@ -1,8 +1,11 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.132",
+	"content_version": "2.77.133",
 	"prior_hashes": {
+		"c05-seven-doctrines-2.json#r77.132": "28ab4f60f482198c6344d34b84d26099",
+		"c06-twisting-the-scriptures-2.json#r77.132": "646f01e4056c1c348361f4a0bb08cf7c",
+		"journal-the-veil-of-moses.json#r77.132": "07864fa1176a313ca798119a964e9c3e",
 		"c05-seven-doctrines-2.json#r77.131": "3fd7f7f99394b4c7357767d1143e6e61",
 		"c13-lies-curses-and-guile.json#r77.131": "2de15ebefabd61b439b0588795ddba14",
 		"journal-sam-shamoun-on-paul.json#r77.131": "4cd847ff988066295d334b0115580517",
@@ -2485,6 +2488,16 @@
 			"file": "journal-all-israel-will-be-saved.json",
 			"image": "jerusalem-olive-trees",
 			"date": "2027-02-23 09:00:00"
+		},
+		{
+			"slug": "the-law-given-by-angels",
+			"title": "The law given by angels",
+			"seo_title": "The law given by angels",
+			"meta": "Exodus says God spoke the law. Paul says it came through angels, and ranks it second. The Torah, Genesis 22 and the Qurʾān reply.",
+			"excerpt": "\"And God spoke all these words,\" says Exodus. Paul says that the law came \"through angels by an intermediary\", and ranks it below the promise to Abraham. In Genesis an angel calls out the promise too, and the Qurʾān says that Allah spoke to Mūsā directly.",
+			"file": "journal-the-law-given-by-angels.json",
+			"image": "mountain-peak-above-clouds-15295796",
+			"date": "2027-02-25 09:00:00"
 		}
 	],
 	"pages": [

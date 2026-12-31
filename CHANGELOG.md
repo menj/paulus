@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.133] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.133, since shipped text changes.
+
+### Added
+- Journal: "The law given by angels" (`journal-the-law-given-by-angels.json`, dated 2027-02-25 09:00, cover `mountain-peak-above-clouds-15295796`). It sets Galatians 3:19-20 beside the Torah, Genesis 22:15-18, Josephus, Acts 7:53, the Qurʾān (2:97; 4:164; 5:44; 7:144-145; 20:14; 42:51) and two hadiths read on Shamela.
+
+### Changed
+- `c05-seven-doctrines-2.json` and `c06-twisting-the-scriptures-2.json` each have a new paragraph on the argument, with a link to the entry. `journal-the-veil-of-moses.json` links to it too.
+
 ## [2.77.132] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.132, since shipped text changes.
