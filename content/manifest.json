@@ -1,8 +1,9 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.127",
+	"content_version": "2.77.128",
 	"prior_hashes": {
+		"c13-lies-curses-and-guile.json#r77.127": "6e6eebdc23e9fb1a47beba45194f0a65",
 		"c05-adapting-the-message.json#r77.126": "ddae4ef69ff2f5cedfa03e9bb6327225",
 		"c13-lies-curses-and-guile.json#r77.126": "b5ffbb2fa94c912c826a55d76430f91c",
 		"c09-the-church-that-followed-paul-2.json#r77.125": "3a1044130c6ebd2a71679d3d74718106",
@@ -2432,6 +2433,16 @@
 			"file": "journal-the-pagan-poets-paul-quotes.json",
 			"image": "areopagus",
 			"date": "2027-02-09 09:00:00"
+		},
+		{
+			"slug": "the-love-chapter-and-the-curses",
+			"title": "Love is patient: Paul's love chapter beside his curses",
+			"seo_title": "Paul on love, and his curses",
+			"meta": "Love is patient and kind, Paul writes. In the same letter he curses. See 1 Corinthians 13 beside what he said of his opponents.",
+			"excerpt": "Paul's chapter on love is read at weddings. The same letter ends with a curse. His own words on love are set beside what he wrote of his opponents, and beside the Prophet ﷺ, who said that he was not sent to curse.",
+			"file": "journal-the-love-chapter-and-the-curses.json",
+			"image": "row-of-candles-31098134",
+			"date": "2027-02-11 09:00:00"
 		}
 	],
 	"pages": [

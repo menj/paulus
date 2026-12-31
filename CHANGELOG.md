@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.128] - 2026-12-28
+
+A new Journal entry. `content_version` is 2.77.128, since shipped text changes.
+
+### Added
+- Journal: "Love is patient: Paul's love chapter beside his curses" (`journal-the-love-chapter-and-the-curses.json`, dated 2027-02-11 09:00, cover `row-of-candles-31098134`). It sets 1 Corinthians 13:4-5 beside Galatians, Philippians and Acts, and beside reports in al-Bukhārī and Muslim read on Shamela.
+
+### Changed
+- `c13-lies-curses-and-guile.json` links to the new entry.
+
 ## [2.77.127] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.127, since shipped text changes.
