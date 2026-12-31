@@ -2,6 +2,17 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.131] - 2026-12-28
+
+Annotated book pages for the lost letters. `content_version` is 2.77.131, since shipped text changes.
+
+### Added
+- Five figures in `assets/images/church/`, each a scan of a printed page from the Internet Archive with the passage highlighted and numbered: `calvin-1848-lost-epistle`, `wesley-1850-not-extant`, `robertson-plummer-1911-now-lost`, `post-1901-letter-not-preserved`, `lightfoot-1879-laodiceans`. All are out of copyright and recorded in `content/images.json`.
+- "The lost letters of Paul" shows all five, and quotes Post's Arabic Bible dictionary and Bart Ehrman. "The letters of a man" shows Calvin's page.
+
+### Changed
+- The footnotes of the entry give the editions and pages shown. The torn-paper figure is out.
+
 ## [2.77.130] - 2026-12-28
 
 A new Journal entry. `content_version` is 2.77.130, since shipped text changes.

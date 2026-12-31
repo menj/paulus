@@ -1,8 +1,10 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.130",
+	"content_version": "2.77.131",
 	"prior_hashes": {
+		"journal-the-lost-letters-of-paul.json#r77.130": "4507d54b4c5eea3bbf030cc517756e86",
+		"c05-the-letters-of-a-man.json#r77.130": "6715ebec52a4a5e6fd04ed0ac003c65a",
 		"c07-witnesses-and-angels.json#r77.129": "dded9eecf5da95c90e4dadfab533f7d3",
 		"c06-owning-the-new-testament-2.json#r77.129": "13402607f21e8638d9cfa6da4f01b494",
 		"c05-the-letters-of-a-man.json#r77.128": "b426c6af37da8e6b3dbae92570d346e3",
