@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.152] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.152, since shipped text changes.
+
+### Added
+- Journal: "Hagar, the mother Paul cast out" (`journal-hagar-the-mother-paul-cast-out.json`, dated 2027-04-20 09:00, cover `desert-footprints`). Galatians 4:21-31 beside Genesis 16, 17 and 21 in a table, Philo's earlier allegory of Hagar, Barnes, Luther, Meyer and Baur on the argument, and the Hājar of al-Bukhārī no. 3364 with a second table.
+
+### Changed
+- `c06-twisting-the-scriptures-2.json`, `c07-borrowings-from-the-rabbis.json`, `journal-all-israel-will-be-saved.json` and `journal-paul-onesimus-and-slavery.json` have new text that links to the entry.
+
 ## [2.77.151] - 2027-01-01
 
 Two images at 4K, in two articles. `content_version` is 2.77.151, since shipped text changes.

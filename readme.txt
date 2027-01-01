@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.151
+Stable tag: 2.77.152
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.152 =
+* New Journal entry: Hagar, the mother Paul cast out.
 
 = 2.77.151 =
 * Two pictures of Paul at 4K: the Monastery Icons icon in "Paul on Paul", and a painting by Bernardo Daddi (1333) in the article on lies, curses and guile.
@@ -611,6 +614,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.152 =
+One new Journal entry, and changes to four entries and articles on the next sync.
 
 = 2.77.151 =
 Changes to two articles on the next sync, and two new images.

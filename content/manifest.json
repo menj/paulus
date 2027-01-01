@@ -1,8 +1,12 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.151",
+	"content_version": "2.77.152",
 	"prior_hashes": {
+		"c06-twisting-the-scriptures-2.json#r77.151": "81d32c3ae939c7fc666c8d6a55c1a1ed",
+		"c07-borrowings-from-the-rabbis.json#r77.151": "53f413dfdca88f70b6db8a76ababc837",
+		"journal-all-israel-will-be-saved.json#r77.151": "68105a3902c69b6cab72a3d0f143db94",
+		"journal-paul-onesimus-and-slavery.json#r77.151": "8e86c8f3994b151d156eaa008628016c",
 		"c04-by-their-fruits-2.json#r77.150": "21ce6c33440152e97c6c087f0ff5dcf4",
 		"c13-lies-curses-and-guile.json#r77.150": "f0f18817cacd0d5324d2ed157426920a",
 		"c04-by-their-fruits-2.json#r77.149": "bcda5521a6e45ce2b7bdc3eef088182f",
@@ -2713,6 +2717,16 @@
 			"file": "journal-the-decree-paul-never-mentions.json",
 			"image": "parchment-scroll-wax-seal-5425649",
 			"date": "2027-04-15 09:00:00"
+		},
+		{
+			"slug": "hagar-the-mother-paul-cast-out",
+			"title": "Hagar, the mother Paul cast out",
+			"seo_title": "Hagar and Paul in Galatians 4",
+			"meta": "Paul turned Hagar, the mother of Ishmael, into slavery itself. Genesis says otherwise, and Muslims still walk in her footsteps.",
+			"excerpt": "In Galatians 4 Paul makes Hagar a slave, a mountain and a religion to be thrown out. Genesis gives her an angel, a well and a promise, and Islam gives her a place in every pilgrimage.",
+			"file": "journal-hagar-the-mother-paul-cast-out.json",
+			"image": "desert-footprints",
+			"date": "2027-04-20 09:00:00"
 		}
 	],
 	"pages": [
