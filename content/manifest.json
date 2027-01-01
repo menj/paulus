@@ -1,8 +1,12 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.143",
+	"content_version": "2.77.144",
 	"prior_hashes": {
+		"c15-the-quran-as-witness.json#r77.143": "d70e7a81203d306905db5cf40d17356a",
+		"c10-no-prophet-between.json#r77.143": "597949863add6c6b9fbe661a6d6d9b20",
+		"journal-paul-and-apollos.json#r77.143": "e7017ce7e166b4e8926389e056960795",
+		"journal-who-was-lying-at-antioch.json#r77.143": "77c6aa96e13fcd832eed23803d6c733d",
 		"c05-seven-doctrines.json#r77.142": "c4fced11e49dd76b6cb5260c1262c393",
 		"c06-the-gospels-and-the-new-covenant-2.json#r77.142": "878da4aafb3492ad3d6c7cc2987b3b46",
 		"journal-the-supper-paul-received.json#r77.142": "5e3cb0947bc95b1cdb70ad7426cdea86",
@@ -2629,6 +2633,16 @@
 			"file": "journal-the-body-of-christ.json",
 			"image": "roman-mosaic-floor-ancient-37650503",
 			"date": "2027-03-30 09:00:00"
+		},
+		{
+			"slug": "enemies-of-the-cross",
+			"title": "Enemies of the cross",
+			"seo_title": "Who denied the crucifixion?",
+			"meta": "Paul wrote of enemies of the cross and rivals who preached another Jesus. Did some of the first Christians deny the crucifixion?",
+			"excerpt": "Paul warned of \"enemies of the cross\" and of men who preached \"another Jesus\". Did some of the first Christians deny that ʿĪsā was crucified? His own letters, Mark's Peter and the Qurʾān are set side by side.",
+			"file": "journal-enemies-of-the-cross.json",
+			"image": "papyrus-46",
+			"date": "2027-04-06 09:00:00"
 		}
 	],
 	"pages": [
