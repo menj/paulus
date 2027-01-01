@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.137] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.137, since shipped text changes.
+
+### Added
+- Journal: "The circumcision of Timothy" (`journal-the-circumcision-of-timothy.json`, dated 2027-03-09 09:00, cover `dirt-road-fork-desert-two-ways-5075777`). It sets Acts 16:1-4 beside Galatians 2, 5 and 6, 1 Corinthians 7 and Philippians 3:2, the letters of Jerome and Augustine on the scene, the Qurʾān (16:123) and four hadiths read on Shamela.
+
+### Changed
+- `c05-seven-doctrines-2.json` has a new paragraph on Timothy under circumcision, `c05-adapting-the-message.json` gives the scene as an example, and `c05-the-letters-of-a-man-2.json` and `journal-peter-against-paul-at-antioch.json` link to the entry.
+
 ## [2.77.136] - 2027-01-01
 
 A new Journal entry. `content_version` is 2.77.136, since shipped text changes.

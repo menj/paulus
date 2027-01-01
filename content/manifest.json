@@ -1,8 +1,12 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.136",
+	"content_version": "2.77.137",
 	"prior_hashes": {
+		"c05-seven-doctrines-2.json#r77.136": "5f5215fbfb2cf60b6278b81f0c2d8ebe",
+		"c05-adapting-the-message.json#r77.136": "3813828128b1902c085b44f91f21c895",
+		"journal-peter-against-paul-at-antioch.json#r77.136": "a866f3f0823a3d49f291ecd5584a28d6",
+		"c05-the-letters-of-a-man-2.json#r77.136": "4251b3c408b1f9f1bcb8e623edf1dfdf",
 		"c04-by-their-fruits.json#r77.135": "76ea76a16054a326d34ee7f0d94db99d",
 		"c03-a-self-appointed-apostle.json#r77.135": "5ab35b0ae479012d30a09d0d20cd885c",
 		"journal-satan-paul-and-damascus.json#r77.135": "6e39652a34f020db5e83d199be4acaa3",
@@ -2529,6 +2533,16 @@
 			"file": "journal-the-signs-of-a-true-apostle.json",
 			"image": "corinth-apollo",
 			"date": "2027-03-04 09:00:00"
+		},
+		{
+			"slug": "the-circumcision-of-timothy",
+			"title": "The circumcision of Timothy",
+			"seo_title": "The circumcision of Timothy",
+			"meta": "Paul says circumcision makes Christ of no advantage, yet he circumcises Timothy. Jerome and Augustine fell out over the scene.",
+			"excerpt": "Paul warns the Galatians that whoever accepts circumcision loses the benefit of Christ. In Acts he circumcises Timothy \"because of the Jews\". Jerome said that he was pretending, and Augustine could not accept it.",
+			"file": "journal-the-circumcision-of-timothy.json",
+			"image": "dirt-road-fork-desert-two-ways-5075777",
+			"date": "2027-03-09 09:00:00"
 		}
 	],
 	"pages": [

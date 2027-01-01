@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.136
+Stable tag: 2.77.137
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.137 =
+* New Journal entry: The circumcision of Timothy.
 
 = 2.77.136 =
 * New Journal entry: The signs of a true apostle.
@@ -566,6 +569,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.137 =
+One new Journal entry, and changes to four entries and articles on the next sync.
 
 = 2.77.136 =
 One new Journal entry, and changes to eight entries and articles on the next sync.
