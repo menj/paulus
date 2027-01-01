@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.150] - 2027-01-01
+
+A new image in one article. `content_version` is 2.77.150, since shipped text changes.
+
+### Added
+- The image `paul-icon-gold-ground`, an icon supplied by the owner, credited to an unknown iconographer and marked public domain.
+
+### Changed
+- `c04-by-their-fruits-2.json`: the section "Paul on Paul" shows the icon in place of the statue.
+
 ## [2.77.149] - 2027-01-01
 
 New text in three articles. `content_version` is 2.77.149, since shipped text changes.

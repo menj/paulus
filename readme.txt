@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.149
+Stable tag: 2.77.150
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.150 =
+* An icon of Paul in the section "Paul on Paul".
 
 = 2.77.149 =
 * "Paul on Paul": a table of what Paul admits about himself, set beside the image the church made of him.
@@ -605,6 +608,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.150 =
+A change to one article on the next sync, and one new image.
 
 = 2.77.149 =
 Changes to three articles on the next sync.

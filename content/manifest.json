@@ -1,8 +1,9 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.149",
+	"content_version": "2.77.150",
 	"prior_hashes": {
+		"c04-by-their-fruits-2.json#r77.149": "bcda5521a6e45ce2b7bdc3eef088182f",
 		"c04-by-their-fruits-2.json#r77.148": "8d8aa1a4ac1cbce0db7269a6a0072169",
 		"c13-lies-curses-and-guile.json#r77.148": "5d0ae44a75472561eec42947f143dde3",
 		"c02-who-was-paul-2.json#r77.148": "dac244f8b23b0a12a511375ccc0817ee",

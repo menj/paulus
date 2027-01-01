@@ -1,5 +1,5 @@
 {
- "version": "2.77.149",
+ "version": "2.77.150",
  "files": [
   "assets/images/alayhi-al-salam.avif",
   "assets/images/alayhi-al-salam.webp",
@@ -317,6 +317,7 @@
   "assets/images/church/paul-before-felix.avif",
   "assets/images/church/paul-halo-2023-720.avif",
   "assets/images/church/paul-halo-2023.avif",
+  "assets/images/church/paul-icon-gold-ground.avif",
   "assets/images/church/paul-theoclia-ephesus-720.avif",
   "assets/images/church/paul-theoclia-ephesus.avif",
   "assets/images/church/pella-ruins-720.avif",
