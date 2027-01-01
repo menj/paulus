@@ -1,8 +1,17 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.140",
+	"content_version": "2.77.142",
 	"prior_hashes": {
+		"c06-owning-the-new-testament.json#r77.141": "e95d51c270729f467a403e2a05bff4bf",
+		"was-paul-married.json#r77.141": "efe7508e68011e52e2b8f1b246711a9a",
+		"c05-the-letters-of-a-man-2.json#r77.141": "afa199ec2d323b70da9891dd032daf41",
+		"journal-women-paul-greeted.json#r77.141": "b4d299ae108eb501adec502fcfd12a79",
+		"journal-the-beasts-at-ephesus.json#r77.141": "4d7f73838c674e6f3c60bb7cde586187",
+		"c13-lies-curses-and-guile.json#r77.140": "5deaf508a6e12663e206643fc26e4bc9",
+		"c13-the-flesh-2.json#r77.140": "480b80c18141155eba51a616e1b44f81",
+		"journal-the-love-chapter-and-the-curses.json#r77.140": "adbd44a966618ebe24d9fe829a35972c",
+		"journal-does-paul-call-satan-a-god.json#r77.140": "76961c6c76c0ef2137b16ad45fd91611",
 		"c06-owning-the-new-testament-2.json#r77.139": "774a425b007079c15bc4a744c579a821",
 		"c07-borrowings-from-the-rabbis.json#r77.139": "2ca9bc8307ceb7beb66b2c37c2bd61a6",
 		"c13-women-slaves-and-caesar.json#r77.139": "d70e2633eb4181498ba5323d8790d2e0",
@@ -2585,6 +2594,26 @@
 			"file": "journal-hair-nature-and-the-veil.json",
 			"image": "augustus-veiled-head",
 			"date": "2027-03-18 09:00:00"
+		},
+		{
+			"slug": "deliver-this-man-to-satan",
+			"title": "Deliver this man to Satan",
+			"seo_title": "Paul: deliver this man to Satan",
+			"meta": "Paul told Corinth to hand a sinner to Satan, with no hearing and no word of repentance. The Prophet ﷺ forbade helping Satan.",
+			"excerpt": "Paul judged a man he had not heard and told the church to \"deliver this man to Satan\". His own commentators cannot agree on what was to happen to him. The Prophet ﷺ said: \"Do not be helpers of Satan against your brother.\"",
+			"file": "journal-deliver-this-man-to-satan.json",
+			"image": "closed-old-wooden-door-34422178",
+			"date": "2027-03-23 09:00:00"
+		},
+		{
+			"slug": "paul-and-thecla",
+			"title": "Paul and Thecla",
+			"seo_title": "Paul and Thecla: the legend",
+			"meta": "Was Thecla in love with Paul? The second-century legend keeps her honour. It is Paul who disowns her when a powerful man asks.",
+			"excerpt": "Thecla left her betrothed to follow Paul, in a legend written \"from love of Paul\". The story keeps her honour from first to last. Paul, when a powerful man asks for her, says: \"I know not the woman.\"",
+			"file": "journal-paul-and-thecla.json",
+			"image": "etchmiadzin-thecla",
+			"date": "2027-03-25 09:00:00"
 		}
 	],
 	"pages": [

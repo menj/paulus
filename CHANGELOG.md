@@ -2,6 +2,26 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.142] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.142, since shipped text changes.
+
+### Added
+- Journal: "Paul and Thecla" (`journal-paul-and-thecla.json`, dated 2027-03-25 09:00, cover `etchmiadzin-thecla`). It tells the legend scene by scene in a table, from M. R. James's translation, answers whether there was anything between the two, sets the story beside 1 Corinthians 7 and 1 Timothy, and has a section on her shrine at Maaloula in Syria, and answers from the Qurʾān and a hadith read on Shamela. Three new figures: `thecla-in-flames-tarragona` (Turol Jones, CC BY 2.0), `paul-theoclia-ephesus` (public domain) and `maaloula-saint-thecla` (Heretiq, CC BY-SA 3.0).
+
+### Changed
+- `c06-owning-the-new-testament.json`, `was-paul-married.json`, `c05-the-letters-of-a-man-2.json`, `journal-women-paul-greeted.json` and `journal-the-beasts-at-ephesus.json` have new text that links to the entry.
+
+## [2.77.141] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.141, since shipped text changes.
+
+### Added
+- Journal: "Deliver this man to Satan" (`journal-deliver-this-man-to-satan.json`, dated 2027-03-23 09:00, cover `closed-old-wooden-door-34422178`). It sets 1 Corinthians 5:1-13 beside Deuteronomy 17 and Matthew 18, compares four readings of "the destruction of the flesh" in a table, weighs 2 Corinthians 2 and 7, and answers from five passages of the Qurʾān and two hadiths read on Shamela.
+
+### Changed
+- `c13-lies-curses-and-guile.json`, `c13-the-flesh-2.json`, `journal-the-love-chapter-and-the-curses.json` and `journal-does-paul-call-satan-a-god.json` have new text that links to the entry.
+
 ## [2.77.140] - 2027-01-01
 
 A new Journal entry. `content_version` is 2.77.140, since shipped text changes.
