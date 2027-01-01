@@ -1,8 +1,13 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.142",
+	"content_version": "2.77.143",
 	"prior_hashes": {
+		"c05-seven-doctrines.json#r77.142": "c4fced11e49dd76b6cb5260c1262c393",
+		"c06-the-gospels-and-the-new-covenant-2.json#r77.142": "878da4aafb3492ad3d6c7cc2987b3b46",
+		"journal-the-supper-paul-received.json#r77.142": "5e3cb0947bc95b1cdb70ad7426cdea86",
+		"journal-paul-and-speaking-in-tongues.json#r77.142": "41b2ce5f7eb203572ea7e731505da16f",
+		"journal-the-pagan-poets-paul-quotes.json#r77.142": "9893da81ea6e88d4157b2bf2897d6533",
 		"c06-owning-the-new-testament.json#r77.141": "e95d51c270729f467a403e2a05bff4bf",
 		"was-paul-married.json#r77.141": "efe7508e68011e52e2b8f1b246711a9a",
 		"c05-the-letters-of-a-man-2.json#r77.141": "afa199ec2d323b70da9891dd032daf41",
@@ -2614,6 +2619,16 @@
 			"file": "journal-paul-and-thecla.json",
 			"image": "etchmiadzin-thecla",
 			"date": "2027-03-25 09:00:00"
+		},
+		{
+			"slug": "the-body-of-christ",
+			"title": "The body of Christ",
+			"seo_title": "You are the body of Christ",
+			"meta": "Paul told his church: you are the body of Christ. The Prophet ﷺ said the believers are like one body. One word divides the two.",
+			"excerpt": "Paul called his church \"the body of Christ\", and Augustine concluded that \"we are made Christ\". The Prophet ﷺ used the same picture and kept one small word in it: the believers are like one body.",
+			"file": "journal-the-body-of-christ.json",
+			"image": "roman-mosaic-floor-ancient-37650503",
+			"date": "2027-03-30 09:00:00"
 		}
 	],
 	"pages": [

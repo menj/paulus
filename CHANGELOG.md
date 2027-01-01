@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.143] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.143, since shipped text changes.
+
+### Added
+- Journal: "The body of Christ" (`journal-the-body-of-christ.json`, dated 2027-03-30 09:00, cover `roman-mosaic-floor-ancient-37650503`). It reads 1 Corinthians 12:12-27 with Chrysostom and Augustine, sets it beside Livy's fable and a line of Seneca, lists five passages in a table, and answers from five passages of the Qurʾān and three hadiths read on Shamela.
+
+### Changed
+- `c05-seven-doctrines.json`, `c06-the-gospels-and-the-new-covenant-2.json`, `journal-the-supper-paul-received.json`, `journal-paul-and-speaking-in-tongues.json` and `journal-the-pagan-poets-paul-quotes.json` have new text that links to the entry.
+
 ## [2.77.142] - 2027-01-01
 
 A new Journal entry. `content_version` is 2.77.142, since shipped text changes.
