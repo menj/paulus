@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.145] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.145, since shipped text changes.
+
+### Added
+- Journal: "Paul in Athens: Acts 17 taken apart" (`journal-paul-in-athens.json`, dated 2027-04-08 09:00, cover `acropolis-and-areopagus`). It goes through the whole chapter: a table of Acts 17 against Paul's letters, the Berean test, the altar (Pausanias and Jerome), the hymn to Zeus, the missing gospel, Acts 17:30 against Romans 1, the origin of the speech (Thucydides and Xenophon), and Ibrāhīm in Qurʾān 21:66-67. One new image, a photograph from Wikimedia Commons.
+
+### Changed
+- `pauls-missionary-journeys.json`, `c05-adapting-the-message.json`, `c04-the-jerusalem-council-2.json`, `journal-the-pagan-poets-paul-quotes.json` and `journal-sam-shamoun-on-paul.json` have new text that links to the entry. The pagan poets entry also drops its praise of the speech.
+
 ## [2.77.144] - 2027-01-01
 
 A new Journal entry. `content_version` is 2.77.144, since shipped text changes.
