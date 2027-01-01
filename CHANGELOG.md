@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.153] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.153, since shipped text changes.
+
+### Added
+- Journal: "Paul and the villages of Kedar" (`journal-paul-and-the-villages-of-kedar.json`, dated 2027-04-27 09:00, cover `mountain-peak-above-clouds-15295796`). Acts 13:47 beside Isaiah 49 and 42, Kedar in Genesis and Ezekiel, Barnes and Gill on Isaiah 42:11, the description of the Prophet ﷺ in al-Bukhārī no. 2125, a table, and an answer from Matthew 12 and Luke 2.
+
+### Changed
+- `apostle-to-the-gentiles.json`, `c10-no-prophet-between-2.json`, `pauls-missionary-journeys.json`, `journal-damascus-road-three-versions.json` and `journal-hagar-the-mother-paul-cast-out.json` have new text that links to the entry.
+
 ## [2.77.152] - 2027-01-01
 
 A new Journal entry. `content_version` is 2.77.152, since shipped text changes.

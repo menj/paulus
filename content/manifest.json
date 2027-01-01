@@ -1,8 +1,13 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.152",
+	"content_version": "2.77.153",
 	"prior_hashes": {
+		"apostle-to-the-gentiles.json#r77.152": "4e730b4199bd2998f8db16f22fbb6dc4",
+		"c10-no-prophet-between-2.json#r77.152": "9ae206bf88a4bbedc8194290b511c966",
+		"pauls-missionary-journeys.json#r77.152": "cd0e62c4ab6503d5a07f24a6a4bb9799",
+		"journal-damascus-road-three-versions.json#r77.152": "bce7b342242d4444b1ef33540f26d3e0",
+		"journal-hagar-the-mother-paul-cast-out.json#r77.152": "8404f612679a8b4c97c29c795a8e324c",
 		"c06-twisting-the-scriptures-2.json#r77.151": "81d32c3ae939c7fc666c8d6a55c1a1ed",
 		"c07-borrowings-from-the-rabbis.json#r77.151": "53f413dfdca88f70b6db8a76ababc837",
 		"journal-all-israel-will-be-saved.json#r77.151": "68105a3902c69b6cab72a3d0f143db94",
@@ -2727,6 +2732,16 @@
 			"file": "journal-hagar-the-mother-paul-cast-out.json",
 			"image": "desert-footprints",
 			"date": "2027-04-20 09:00:00"
+		},
+		{
+			"slug": "paul-and-the-villages-of-kedar",
+			"title": "Paul and the villages of Kedar",
+			"seo_title": "Paul, Kedar and Isaiah 42",
+			"meta": "Paul said that God made him the light for the Gentiles. In Isaiah the villages of Kedar, in Arabia, sing for that servant.",
+			"excerpt": "Paul took a prophecy of Isaiah for himself: a light for the Gentiles. Read to the end, the prophecy names the people who will sing at the servant's coming, the villages of Kedar, a son of Ismāʿīl.",
+			"file": "journal-paul-and-the-villages-of-kedar.json",
+			"image": "mountain-peak-above-clouds-15295796",
+			"date": "2027-04-27 09:00:00"
 		}
 	],
 	"pages": [
