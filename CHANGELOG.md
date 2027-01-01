@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.148] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.148, since shipped text changes.
+
+### Added
+- Journal: "The decree Paul never mentions" (`journal-the-decree-paul-never-mentions.json`, dated 2027-04-15 09:00, cover `parchment-scroll-wax-seal-5425649`). A table of the places in Paul's letters where the decree of Acts 15 should appear, the silence in Galatia and Corinth, Ellicott and Meyer on it, Gangra and Augustine on its later history, and a table of the four rules beside Qurʾān 5:3-5.
+
+### Changed
+- `c04-the-jerusalem-council.json`, `c15-james-the-brother.json`, `journal-idol-meat-paul-against-jerusalem.json` and `journal-peter-against-paul-at-antioch.json` have new text that links to the entry.
+
 ## [2.77.147] - 2027-01-01
 
 The name of the city follows the period. `content_version` is 2.77.147, since shipped text changes.
