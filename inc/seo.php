@@ -1426,7 +1426,7 @@ function paulus_figure_images_schema() {
 			'url'                => $url,
 			'caption'            => trim( wp_strip_all_tags( $row[2] ) ),
 			'description'        => $f['alt'],
-			'creditText'         => $f['author'] . ', ' . $f['license'] . ( $f['source'] ? ', via Wikimedia Commons' : '' ),
+			'creditText'         => $f['author'] . ', ' . $f['license'] . ( false !== strpos( (string) $f['source'], 'wikimedia.org' ) ? ', via Wikimedia Commons' : '' ),
 		);
 		if ( $f['source'] ) {
 			$img['acquireLicensePage'] = $f['source'];
@@ -1439,7 +1439,7 @@ function paulus_figure_images_schema() {
 				$kind = 'Museum';
 			} elseif ( preg_match( '/Library/i', $f['author'] ) ) {
 				$kind = 'Library';
-			} elseif ( preg_match( '/Company/i', $f['author'] ) ) {
+			} elseif ( preg_match( '/Company|Monastery Icons/i', $f['author'] ) ) {
 				$kind = 'Organization';
 			}
 			$img['creator'] = array( '@type' => $kind, 'name' => preg_replace( '/^Photograph:\s*/', '', $f['author'] ) );

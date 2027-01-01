@@ -49,6 +49,11 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.150 to 2.77.151
+
+- Upload the whole theme folder. `content_version` is 2.77.151, so the sync updates two articles.
+- If 2.77.150 was uploaded, delete `assets/images/church/paul-icon-gold-ground.avif` from the server.
+
 ### 2.77.149 to 2.77.150
 
 - Upload the whole theme folder. `content_version` is 2.77.150, so the sync updates one article.
