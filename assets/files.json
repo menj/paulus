@@ -1,5 +1,5 @@
 {
- "version": "2.77.141",
+ "version": "2.77.142",
  "files": [
   "assets/images/alayhi-al-salam.avif",
   "assets/images/alayhi-al-salam.webp",
@@ -233,6 +233,8 @@
   "assets/images/church/long-shadow-cast-sunlight-ground-37672187-720.avif",
   "assets/images/church/long-shadow-cast-sunlight-ground-37672187.avif",
   "assets/images/church/lucas-van-leyden-saint-paul.avif",
+  "assets/images/church/maaloula-saint-thecla-720.avif",
+  "assets/images/church/maaloula-saint-thecla.avif",
   "assets/images/church/malacca-st-pauls-720.avif",
   "assets/images/church/malacca-st-pauls.avif",
   "assets/images/church/map-journeys-720.avif",
@@ -419,6 +421,7 @@
   "assets/images/church/tell-el-ful-gibeah.avif",
   "assets/images/church/temple-model-720.avif",
   "assets/images/church/temple-model.avif",
+  "assets/images/church/thecla-in-flames-tarragona.avif",
   "assets/images/church/thorn-branch-thorns-37176612-720.avif",
   "assets/images/church/thorn-branch-thorns-37176612.avif",
   "assets/images/church/three-paths-forest-diverging-39380978-720.avif",
