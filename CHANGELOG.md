@@ -2,6 +2,20 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.151] - 2027-01-01
+
+Two images at 4K, in two articles. `content_version` is 2.77.151, since shipped text changes.
+
+### Added
+- The image `saint-paul-daddi-1333` (2880 × 3840), a detail of Bernardo Daddi's panel in the National Gallery of Art, Washington (CC0), in `c13-lies-curses-and-guile.json`.
+- The image `paul-monastery-icon` (2928 × 3840), enlarged from a clean copy, in `c04-by-their-fruits-2.json`. Credited to Monastery Icons and used with permission.
+
+### Fixed
+- The structured data for a figure says "via Wikimedia Commons" only when its source is there.
+
+### Removed
+- The image `paul-icon-gold-ground`, a small crop of the same icon, wrongly marked public domain in 2.77.150.
+
 ## [2.77.150] - 2027-01-01
 
 A new image in one article. `content_version` is 2.77.150, since shipped text changes.

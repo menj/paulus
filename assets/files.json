@@ -1,5 +1,5 @@
 {
- "version": "2.77.150",
+ "version": "2.77.151",
  "files": [
   "assets/images/alayhi-al-salam.avif",
   "assets/images/alayhi-al-salam.webp",
@@ -317,7 +317,8 @@
   "assets/images/church/paul-before-felix.avif",
   "assets/images/church/paul-halo-2023-720.avif",
   "assets/images/church/paul-halo-2023.avif",
-  "assets/images/church/paul-icon-gold-ground.avif",
+  "assets/images/church/paul-monastery-icon-720.avif",
+  "assets/images/church/paul-monastery-icon.avif",
   "assets/images/church/paul-theoclia-ephesus-720.avif",
   "assets/images/church/paul-theoclia-ephesus.avif",
   "assets/images/church/pella-ruins-720.avif",
@@ -388,6 +389,8 @@
   "assets/images/church/rusty-iron-chains-36688932.avif",
   "assets/images/church/rusty-nail-old-wood-9756167-720.avif",
   "assets/images/church/rusty-nail-old-wood-9756167.avif",
+  "assets/images/church/saint-paul-daddi-1333-720.avif",
+  "assets/images/church/saint-paul-daddi-1333.avif",
   "assets/images/church/saint-paul-scroll-and-sword-720.avif",
   "assets/images/church/saint-paul-scroll-and-sword.avif",
   "assets/images/church/sea-of-galilee-shore-wooden-boat-emp-5192542-720.avif",

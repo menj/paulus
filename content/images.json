@@ -399,12 +399,19 @@
 			"license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
 			"source": "https://commons.wikimedia.org/wiki/File:The_Acropolis_of_Athens_and_the_Areopagus,_26_December_2018.jpg"
 		},
-		"paul-icon-gold-ground": {
-			"alt": "Icon of Paul on a gold ground, bald and dark-bearded with a red-rimmed halo, in a crimson robe over green, holding a closed book",
-			"author": "Unknown iconographer",
-			"license": "Public domain",
+		"saint-paul-daddi-1333": {
+			"alt": "Gold-ground painting of Paul, balding and frowning, in a green tunic and crimson robe, holding a black book with red and blue clasps",
+			"author": "Bernardo Daddi, Saint Paul and a Group of Worshippers, 1333 (detail). Andrew W. Mellon Collection, 1937.1.3. Courtesy National Gallery of Art, Washington",
+			"license": "Public domain (CC0)",
+			"license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+			"source": "https://www.nga.gov/artworks/1-saint-paul-and-group-worshippers"
+		},
+		"paul-monastery-icon": {
+			"alt": "Icon of Paul on a gold ground, bald and dark-bearded with a red-rimmed halo, in a crimson robe, holding a jewelled book in both hands",
+			"author": "Monastery Icons, Saint Paul (MI751)",
+			"license": "© Monastery Icons, used with permission",
 			"license_url": "",
-			"source": ""
+			"source": "https://www.monasteryicons.com/st-paul-icon-751-MI751"
 		},
 		"nero-bust": {
 			"alt": "Marble portrait bust of the emperor Nero",
