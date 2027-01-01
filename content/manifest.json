@@ -1,8 +1,12 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.139",
+	"content_version": "2.77.140",
 	"prior_hashes": {
+		"c06-owning-the-new-testament-2.json#r77.139": "774a425b007079c15bc4a744c579a821",
+		"c07-borrowings-from-the-rabbis.json#r77.139": "2ca9bc8307ceb7beb66b2c37c2bd61a6",
+		"c13-women-slaves-and-caesar.json#r77.139": "d70e2633eb4181498ba5323d8790d2e0",
+		"journal-women-paul-greeted.json#r77.139": "e4087b3098a7a90569c5953bd3d39618",
 		"c05-the-letters-of-a-man.json#r77.138": "82715b804d6b55cda81f499cd7e24516",
 		"pauls-missionary-journeys.json#r77.138": "01b50a611a6ac96e7f7653f0ebbae4fe",
 		"journal-was-paul-a-roman-citizen.json#r77.138": "cf650b9121a2bb45ea57e0d5a9c68e7d",
@@ -2571,6 +2575,16 @@
 			"file": "journal-the-beasts-at-ephesus.json",
 			"image": "ancient-stone-seats-amphitheatre-emp-33678797",
 			"date": "2027-03-16 09:00:00"
+		},
+		{
+			"slug": "hair-nature-and-the-veil",
+			"title": "Hair, nature and the veil",
+			"seo_title": "Paul, head coverings and hair",
+			"meta": "Paul says nature teaches that long hair shames a man and that women must cover. The Torah and the Qurʾān give different answers.",
+			"excerpt": "Paul says that nature itself makes long hair a disgrace for a man, and that a woman must cover her head because she is \"the glory of man\". The Torah honours men with long hair, and the Qurʾān gives other reasons for covering.",
+			"file": "journal-hair-nature-and-the-veil.json",
+			"image": "augustus-veiled-head",
+			"date": "2027-03-18 09:00:00"
 		}
 	],
 	"pages": [

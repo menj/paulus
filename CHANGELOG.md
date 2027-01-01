@@ -2,6 +2,17 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.140] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.140, since shipped text changes.
+
+### Added
+- Journal: "Hair, nature and the veil" (`journal-hair-nature-and-the-veil.json`, dated 2027-03-18 09:00, cover `augustus-veiled-head`). It goes through the six reasons of 1 Corinthians 11:3-16 in a table, sets "nature" beside the Nazirite vow, Calvin and Paul's own vow in Acts, and the bare head beside Roman worship and Aaron's turban, and compares the covering with six passages of the Qurʾān and three hadiths read on Shamela.
+- Figure `augustus-veiled-head` (Via Labicana Augustus, Fabrizio Garrisi, CC0, Wikimedia Commons), at 1,280 and 720 pixels.
+
+### Changed
+- `c06-owning-the-new-testament-2.json`, `c07-borrowings-from-the-rabbis.json`, `c13-women-slaves-and-caesar.json` and `journal-women-paul-greeted.json` have new text that links to the entry.
+
 ## [2.77.139] - 2027-01-01
 
 A new Journal entry. `content_version` is 2.77.139, since shipped text changes.
