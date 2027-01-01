@@ -1,8 +1,12 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.137",
+	"content_version": "2.77.138",
 	"prior_hashes": {
+		"c05-adapting-the-message.json#r77.137": "8a71c40b0755910a87c4bd64cf3f3053",
+		"c04-by-their-fruits-2.json#r77.137": "e92912a19176d6936287135004bc514f",
+		"c13-lies-curses-and-guile.json#r77.137": "039ff2b8ceae41876e579dbc26646aa8",
+		"journal-the-circumcision-of-timothy.json#r77.137": "5c163320002ef5689fbc90b7e24401c8",
 		"c05-seven-doctrines-2.json#r77.136": "5f5215fbfb2cf60b6278b81f0c2d8ebe",
 		"c05-adapting-the-message.json#r77.136": "3813828128b1902c085b44f91f21c895",
 		"journal-peter-against-paul-at-antioch.json#r77.136": "a866f3f0823a3d49f291ecd5584a28d6",
@@ -2543,6 +2547,16 @@
 			"file": "journal-the-circumcision-of-timothy.json",
 			"image": "dirt-road-fork-desert-two-ways-5075777",
 			"date": "2027-03-09 09:00:00"
+		},
+		{
+			"slug": "cunning-in-corinth-deception-in-rome",
+			"title": "Cunning in Corinth, deception in Rome",
+			"seo_title": "Paul's cunning: a scholar's case",
+			"meta": "A New Testament scholar wrote a book on Paul's ambiguity, cunning and deception. The church fathers had already praised it.",
+			"excerpt": "Paul says that he lived as one under the law among those who kept it, though he was not under it. Mark Given calls that cunning. Clement, Chrysostom and Jerome had seen it long before, and admired it.",
+			"file": "journal-cunning-in-corinth-deception-in-rome.json",
+			"image": "chameleon-on-branch-21774684",
+			"date": "2027-03-11 09:00:00"
 		}
 	],
 	"pages": [
