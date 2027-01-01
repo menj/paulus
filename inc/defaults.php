@@ -152,7 +152,7 @@ function paulus_defaults() {
 		'hero_kicker'      => 'The case against Paul of Tarsus',
 		'hero_heading'     => 'Apostle of Doom',
 		'hero_subheading'  => 'Paul of Tarsus and the corruption of the message of ʿĪsā ibn Maryam',
-		'hero_lede'        => 'Saul of Tarsus hunted the followers of the Messiah, then claimed to speak for him. This website sets out the evidence, from his own letters and from fourteen centuries of Muslim scholarship.',
+		'hero_lede'        => 'The men who stoned Stephen left their coats with a young man named Saul. He later signed his letters "Paul, an apostle". This website asks who sent him, and takes the answer from his own letters and from fourteen centuries of Muslim scholarship.',
 		'hero_image'       => 'paul-portrait',
 	);
 }

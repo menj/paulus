@@ -2,6 +2,33 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.158] - 2027-01-01
+
+Every year before the modern era carries BCE or CE. `content_version` is 2.77.158, since shipped text changes. No address changes.
+
+### Changed
+- CE is written after 171 dates before 1500 in 55 texts, among them every entry of the timeline, and in three picture credits and the titles and descriptions of two Journal entries. Quotations and book titles keep their own wording.
+- The owner's rule on BCE and CE in `.claude/CLAUDE.md` and `SSOT.md` is replaced.
+
+### Added
+- `tests/era-test.php`, which fails on a bare year from 100 to 1499 after a word that dates it.
+
+## [2.77.157] - 2027-01-01
+
+The site tells one story: Paul is a false apostle. `content_version` is 2.77.157, since shipped text changes. No address changes.
+
+### Changed
+- **Three questions.** An apostle is one who is sent. The Man asks who sent him, The Charges whether the message arrived, The Witnesses who vouches for him. The section descriptions, the front page's bridging lines and its default introduction now put those questions. A section description edited on the site is kept.
+- **Order.** In The Man, the two articles on the Roman follow "The purse", so Paul appeals to Caesar after his arrest and no longer before he has persecuted anyone. In Count VI, the failed prophecy and the death of Paul come before the Romans and his heirs. The study guide follows the same order, with James first among the witnesses.
+- **Openings.** 49 articles open on a scene or a pair of texts, with the verse named, before any judgment.
+- **Endings.** 38 articles close on a line that leads to the next.
+- **The Verdict** returns to the coats of Acts 7:58 and answers the three questions first.
+- "Paul at a glance" states the three questions.
+
+### Added
+- SSOT: "The story", the rule for the order and for each chapter.
+- `tests/story-test.php`.
+
 ## [2.77.156] - 2027-01-01
 
 The shipped texts are no longer public. No content change: `content_version` stays 2.77.155.

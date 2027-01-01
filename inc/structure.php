@@ -518,19 +518,19 @@ function paulus_front_story() {
 	return array(
 		'the-man'         => array(
 			'label'  => __( 'First, the man', 'paulus' ),
-			'bridge' => __( 'Before the charges, the accused: a Pharisee from Tarsus who hunted the first believers and then named himself their apostle.', 'paulus' ),
+			'bridge' => __( 'A young man minds the coats at a stoning. Some years later he signs his letters "Paul, an apostle". An apostle is one who is sent. Who sent him?', 'paulus' ),
 		),
 		'the-charges'     => array(
 			'label'  => __( 'Then, the charges', 'paulus' ),
-			'bridge' => __( 'With the man in view, the case against him, one count at a time.', 'paulus' ),
+			'bridge' => __( 'ʿĪsā ibn Maryam gave his people a message: the Lord is One. Here it is beside the one Paul delivered, count by count. Did it arrive?', 'paulus' ),
 		),
 		'the-witnesses'   => array(
 			'label'  => __( 'Next, the witnesses', 'paulus' ),
-			'bridge' => __( 'Each count rests on testimony. Here are the people and the texts that give it, some of them from Paul\'s own side.', 'paulus' ),
+			'bridge' => __( 'The people who knew the sender are called first, and the last come from Paul\'s own side. Who vouches for him?', 'paulus' ),
 		),
 		'answers'         => array(
 			'label'  => __( 'Then, the replies', 'paulus' ),
-			'bridge' => __( 'Missionaries answer the case with claims of their own. Here are the ones heard most often, each with a short answer.', 'paulus' ),
+			'bridge' => __( 'The defence has its turn. These are the claims missionaries make most often, each with a short answer.', 'paulus' ),
 		),
 		'islamic-dilemma' => array(
 			'label'  => __( 'The hardest objection', 'paulus' ),

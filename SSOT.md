@@ -1,6 +1,6 @@
 # Paulus: single source of truth
 
-Version 2.77.156. This file holds the fixed facts of the theme and the rules every change follows.
+Version 2.77.158. This file holds the fixed facts of the theme and the rules every change follows.
 
 It settles any disagreement between documents on a matter of fact. Where a document and the code or a data file of record disagree, the code or data file is right and the document is fixed, as `README.md`, "Where each fact lives", says. `.claude/FARUQI.md` holds the principle these facts serve; if the two ever pull apart, stop and ask the owner.
 
@@ -36,7 +36,7 @@ Copied word for word from `.claude/CLAUDE.md`.
 - The Journal entry "The three wishes" (`the-three-wishes`, a joke the owner supplied about a judge, Jesus, Paul and a Muslim) stays, with the two links to it on the words "some explaining to do" in "Paul and the return that never came" and "The failed prophet". The owner decided on 2026-11-19 to publish it, when `FARUQI.md` still ruled out mockery; the owner had that rule removed on 2026-12-24. Do not remove, replace or soften it, and do not raise the question again unless the owner does.
 - Every page title reads `<page title, keyword or description> | <site name>` and stays under 60 characters. The theme builds it in `paulus_seo_title()` (`inc/seo.php`) and holds it to `PAULUS_TITLE_MAX`, 50, the stricter limit in force; with " | Apostle of Doom" that leaves 32 characters for a page's `seo_title` in `content/manifest.json`. Any new page, article or section gets a `seo_title` within that, and a changed one is checked before it is committed. The owner set this rule on 2026-10-31.
 - Never concede any point to the Islamophobes or critics of Islam. This is a hard rule that must never be violated. The owner set it on 2026-11-30.
-- BCE and CE are used only where the context requires them: a BCE date, a span that crosses from BCE to CE, or a bare year that could be mistaken for something else. They are not written after years whose era is plain from the text, and never after a modern year. The owner set this rule on 2026-11-30.
+- Every year before the modern era carries BCE or CE: "62 CE", "c. 56–120 CE", "the 90s CE", "4 BCE". The modern era is taken to begin in 1500; years from then on carry neither. A range takes it once, at the end, unless it crosses from BCE to CE. A life that runs past 1500 (Luther, 1483–1546) carries neither. Quotations, book titles and named centuries keep their own wording. The owner set this rule on 2027-01-01, in place of the one of 2026-11-30 that left the era out where the text made it plain.
 - The city is "Jerusalem" in every period before the Islamic conquest, which covers all of Paul's life, and "Islamicjerusalem" from the conquest onwards, the present day included. Quotations, book titles and the names of institutions keep their own wording.
 - Islamic sources, those on the Sīrah above all, are taken from al-Maktabah al-Shāmilah (https://shamela.ws): read there in Arabic, and cited with the edition, volume, page and the address of the page. The owner set this rule on 2026-12-24.
 
@@ -79,13 +79,33 @@ python3 -c "import json, sys; m=json.load(open('content/manifest.json')); bad=[(
 
 The suffix " | Apostle of Doom" is 18 characters (3 for " | ", 15 for the name), so 50 leaves 32. On 2.77.14 the longest `seo_title` is 32 characters ("Was Paul an apostle or disciple?"), which makes a 50-character title, and none is missing.
 
+## The story
+
+The owner set it on 2027-01-01: **Paul is a false apostle.** Every page serves that, and shows it before saying it.
+
+An apostle is one who is sent, so the three sections ask three questions, and The Verdict answers them together.
+
+| Section | Question | From | To |
+|---|---|---|---|
+| The Man | Who sent him? | Saul minding the coats at the stoning of Stephen (Acts 7:58) | Rome, his mind and his conduct |
+| The Charges | Did the message arrive? | "The Lord our God, the Lord is one" (Mark 12:29) | Malacca, where the worship of ʿĪsā came ashore |
+| The Witnesses | Who vouches for him? | James and the elders in Jerusalem (Acts 21:18–24) | The letter of a man who used to follow Paul |
+| The Verdict | | Back to the coats | "He was a false apostle" |
+
+Rules for a chapter:
+
+- It opens on a scene, a quotation or a pair of texts side by side, from a source that is named. The judgment comes after the evidence. Four articles that answer a search ("Who was Paul", "Was Paul an apostle", "founder of Christianity", "How did Paul die") keep the short answer first and put the scene second.
+- It closes on a line that leads to the next chapter. A change to the order of `posts` means rereading the lines on both sides of the move.
+- The Man runs in the order of his life: Tarsus, the persecution, Damascus, the title, the money, the appeal to Caesar, then his mind and character. Count VI runs founder, failed prophecy, death, heirs, today, Southeast Asia.
+- `tests/story-test.php` checks the order of the chapters and that none begins with a heading.
+
 ## The content manifest
 
 `content/manifest.json` is the record of what the theme ships.
 
 | Key | Holds | Rule |
 |---|---|---|
-| `content_version` | The version of the shipped content (2.77.155) | The automatic sync runs only when this differs from the site's record; Install or update under Theme Options, Content runs it at any time. Raise it with any change the sync carries: shipped text, titles, search titles, descriptions, images, the structure or the menu. Leave it alone when none of these changes |
+| `content_version` | The version of the shipped content (2.77.158) | The automatic sync runs only when this differs from the site's record; Install or update under Theme Options, Content runs it at any time. Raise it with any change the sync carries: shipped text, titles, search titles, descriptions, images, the structure or the menu. Leave it alone when none of these changes |
 | `nav_version` | The version of the header menu | Raise it, with `content_version`, when the menu's shipped links change |
 | `parts` | The three sections, in order | Each has `slug`, `name`, `description`, `seo_title`, `meta` and an image |
 | `posts` | The 56 articles of the reading path (16 in The Man, 28 in The Charges, 12 in The Witnesses) | Array order is the reading order. `part` names the section, and `label`, `series`, `series_title`, `part_no` and `parts` set the counts. `was` names a text's earlier file, so its recorded hashes carry over; `was_slug` renames a post in place |

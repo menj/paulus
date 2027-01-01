@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.156
+Stable tag: 2.77.158
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,13 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.158 =
+* Every year before 1500 now carries CE or BCE.
+
+= 2.77.157 =
+* The site now tells one story from the first article to the verdict: who sent Paul, did the message arrive, and who vouches for him.
+* The chapters on the Roman citizen and on Paul's failed prophecy and death move to their place in the order of events.
 
 = 2.77.156 =
 * The web server no longer serves the theme's content files, which hold Journal entries before their dates.
@@ -626,6 +633,12 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.158 =
+Years before 1500 are marked CE or BCE on the next sync. No address changes.
+
+= 2.77.157 =
+A new order for some chapters, and new openings and endings for nearly all of them, on the next sync. No address changes.
 
 = 2.77.156 =
 Closes public access to the texts of scheduled Journal entries. Recommended for every site.
