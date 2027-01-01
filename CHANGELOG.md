@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.146] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.146, since shipped text changes.
+
+### Added
+- Journal: ""Before God, I do not lie"" (`journal-before-god-i-do-not-lie.json`, dated 2027-04-13 09:00, cover `quill-pen-ink-manuscript-12944758`). A table of the oaths and what each answers, Matthew 5:34-37 and James 5:12, Augustine's defence in On Lying 28, two oaths against Acts 9, Qurʾān 68:10, 63:2 and 16:94, and al-Bukhārī 6108 and 4770 read at al-Maktabah al-Shāmilah.
+
+### Changed
+- `c13-lies-curses-and-guile.json`, `journal-who-was-lying-at-antioch.json`, `c03-a-self-appointed-apostle.json` and `journal-damascus-road-three-versions.json` have new text that links to the entry.
+
 ## [2.77.145] - 2027-01-01
 
 A new Journal entry. `content_version` is 2.77.145, since shipped text changes.

@@ -1,8 +1,12 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.145",
+	"content_version": "2.77.146",
 	"prior_hashes": {
+		"c13-lies-curses-and-guile.json#r77.145": "a003725ace52e2c904da5fc72ba68f28",
+		"journal-who-was-lying-at-antioch.json#r77.145": "0c0e3e85154c5c24ed45cdb3b1eb364f",
+		"c03-a-self-appointed-apostle.json#r77.145": "21f044eec950c7bbb5359accfbdc4758",
+		"journal-damascus-road-three-versions.json#r77.145": "cc73e98de51eeca3557c839d58a1b879",
 		"pauls-missionary-journeys.json#r77.144": "44b9232e6bca89c9d0d6225bf9bdd30d",
 		"c05-adapting-the-message.json#r77.144": "3b084faf82062b7c501dc1a0c0c25866",
 		"c04-the-jerusalem-council-2.json#r77.144": "48fe93d53b3cd847454720330d7f40c9",
@@ -2660,6 +2664,16 @@
 			"file": "journal-paul-in-athens.json",
 			"image": "acropolis-and-areopagus",
 			"date": "2027-04-08 09:00:00"
+		},
+		{
+			"slug": "before-god-i-do-not-lie",
+			"title": "\"Before God, I do not lie\"",
+			"seo_title": "Why did Paul swear so often?",
+			"meta": "Paul calls God to witness at least ten times, though the Gospel forbids oaths. What was he answering, and do the oaths hold?",
+			"excerpt": "Paul calls on God to back up his word at least ten times, although the Gospel has ʿĪsā forbid oaths. What were people saying about him, and do the oaths hold up against Acts?",
+			"file": "journal-before-god-i-do-not-lie.json",
+			"image": "quill-pen-ink-manuscript-12944758",
+			"date": "2027-04-13 09:00:00"
 		}
 	],
 	"pages": [
