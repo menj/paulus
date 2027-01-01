@@ -2,6 +2,19 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.154] - 2027-01-01
+
+Broken links repaired. `content_version` is 2.77.154, since shipped text changes.
+
+### Added
+- `tests/article-links-test.php`: every `[paulus_link]` in the shipped text must name an address in the manifest.
+
+### Changed
+- README: the licence of `paul-monastery-icon` and the size of the two 4K pictures are stated.
+
+### Fixed
+- Six Journal entries linked to an article by its file name instead of its address, so the page printed the bare name: `the-potter-and-the-clay`, `the-pagan-poets-paul-quotes`, `the-circumcision-of-timothy`, `cunning-in-corinth-deception-in-rome`, `before-god-i-do-not-lie` and `paul-in-athens`.
+
 ## [2.77.153] - 2027-01-01
 
 A new Journal entry. `content_version` is 2.77.153, since shipped text changes.

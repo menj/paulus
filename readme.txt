@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.153
+Stable tag: 2.77.154
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.154 =
+* Six links between Journal entries and articles that showed a bare address now work.
 
 = 2.77.153 =
 * New Journal entry: Paul and the villages of Kedar.
@@ -617,6 +620,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.154 =
+Changes to six Journal entries on the next sync.
 
 = 2.77.153 =
 One new Journal entry, and changes to five entries and articles on the next sync.

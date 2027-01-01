@@ -1,8 +1,14 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.153",
+	"content_version": "2.77.154",
 	"prior_hashes": {
+		"journal-the-potter-and-the-clay.json#r77.153": "daa052517a9760ae02edd675d7a0c0c1",
+		"journal-the-pagan-poets-paul-quotes.json#r77.153": "37296d745a2b0e0ffaca8a25309544fc",
+		"journal-the-circumcision-of-timothy.json#r77.153": "58c54f710ab4a9e9572afb6f114a832d",
+		"journal-cunning-in-corinth-deception-in-rome.json#r77.153": "5b6aaf154241a0e7a493078e475006c3",
+		"journal-before-god-i-do-not-lie.json#r77.153": "84b5f02032e9f5a9d202196327335492",
+		"journal-paul-in-athens.json#r77.153": "e0fa9c02491aa05d1f1acbc186c42777",
 		"apostle-to-the-gentiles.json#r77.152": "4e730b4199bd2998f8db16f22fbb6dc4",
 		"c10-no-prophet-between-2.json#r77.152": "9ae206bf88a4bbedc8194290b511c966",
 		"pauls-missionary-journeys.json#r77.152": "cd0e62c4ab6503d5a07f24a6a4bb9799",
