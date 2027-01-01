@@ -49,6 +49,11 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.156 to 2.77.157
+
+- Upload the whole theme folder. `content_version` is 2.77.157, so the sync reorders some chapters and updates 58 texts. A text you have edited by hand is kept, so it keeps its old opening; restore the shipped text in the dashboard to take the new one.
+- The front page introduction changes only if the one in Theme Options, Front page was never saved.
+
 ### 2.77.155 to 2.77.156
 
 - Upload the whole theme folder, `.htaccess` files included (some FTP programs hide them). Afterwards `/wp-content/themes/paulus/content/manifest.json` must answer 403. On Nginx, add `content` to the folder line given in README.

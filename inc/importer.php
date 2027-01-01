@@ -399,7 +399,10 @@ function paulus_install_parts() {
 			$stale   = array(
 				'',
 				'What Muslim scholars have said about Paul since the ninth century, and a letter from one who once followed him.',
-				// Earlier descriptions of The Witnesses, as shipped.
+				// Earlier descriptions of the three sections, as shipped.
+				'Saul of Tarsus, from persecutor of the first believers to self-appointed apostle, and the mind behind the change, and the character his own letters record.',
+				'Six counts against Paul, each argued from his own letters and from the record of the community that knew ʿĪsā ibn Maryam.',
+				'The brother who led the disciples, the Jewish followers who refused Paul, the revelation they read, the Muslim scholars who named him, critics from his own side who reached the same verdict, and a letter from one who once defended him.',
 				'The Jewish followers of ʿĪsā who refused Paul, the Muslim scholars who named him, and a letter from one who once defended him.',
 				'The brother who led the disciples, the Jewish followers who refused Paul, the Muslim scholars who named him, the revelation they read, a letter from one who once defended him, and the case in Southeast Asia today.',
 			);
