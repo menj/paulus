@@ -2,6 +2,36 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.150] - 2027-01-01
+
+A new image in one article. `content_version` is 2.77.150, since shipped text changes.
+
+### Added
+- The image `paul-icon-gold-ground`, an icon supplied by the owner, credited to an unknown iconographer and marked public domain.
+
+### Changed
+- `c04-by-their-fruits-2.json`: the section "Paul on Paul" shows the icon in place of the statue.
+
+## [2.77.149] - 2027-01-01
+
+New text in three articles. `content_version` is 2.77.149, since shipped text changes.
+
+### Added
+- `c04-by-their-fruits-2.json`: a section, "Paul on Paul", with a table of Paul's admissions in his own words (Romans 3:7; 7:14, 19, 21; 1 Corinthians 9:20; 2 Corinthians 12:7, 16).
+
+### Changed
+- `c13-lies-curses-and-guile.json` and `c02-who-was-paul-2.json` link to the new section.
+
+## [2.77.148] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.148, since shipped text changes.
+
+### Added
+- Journal: "The decree Paul never mentions" (`journal-the-decree-paul-never-mentions.json`, dated 2027-04-15 09:00, cover `parchment-scroll-wax-seal-5425649`). A table of the places in Paul's letters where the decree of Acts 15 should appear, the silence in Galatia and Corinth, Ellicott and Meyer on it, Gangra and Augustine on its later history, and a table of the four rules beside Qurʾān 5:3-5.
+
+### Changed
+- `c04-the-jerusalem-council.json`, `c15-james-the-brother.json`, `journal-idol-meat-paul-against-jerusalem.json` and `journal-peter-against-paul-at-antioch.json` have new text that links to the entry.
+
 ## [2.77.147] - 2027-01-01
 
 The name of the city follows the period. `content_version` is 2.77.147, since shipped text changes.
