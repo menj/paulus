@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.159] - 2027-01-01
+
+One new Journal entry. `content_version` is 2.77.159, since shipped text changes.
+
+### Added
+- Journal entry "Did Paul give ʿĪsā the name of God? Philippians 2 and the name above every name" (`did-paul-give-isa-name-of-god`), dated 2027-05-04, with its search title, tags and pullquote. It reads Philippians 2:5–11 beside Exodus 23:21, Isaiah 45:23, the Apocalypse of Abraham and 1 Corinthians 15:28.
+
+### Changed
+- "Did Paul call ʿĪsā God?" and "Was Paul a henotheist?" point to the new entry.
+
 ## [2.77.158] - 2027-01-01
 
 Every year before the modern era carries BCE or CE. `content_version` is 2.77.158, since shipped text changes. No address changes.
