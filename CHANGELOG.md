@@ -7,7 +7,7 @@ All notable changes to this theme are documented here. The format follows [Keep 
 A new Journal entry. `content_version` is 2.77.142, since shipped text changes.
 
 ### Added
-- Journal: "Paul and Thecla" (`journal-paul-and-thecla.json`, dated 2027-03-25 09:00, cover `etchmiadzin-thecla`). It tells the legend scene by scene in a table, from M. R. James's translation, answers whether there was anything between the two, sets the story beside 1 Corinthians 7 and 1 Timothy, and has a section on her shrine at Maaloula in Syria, and answers from the Qurʾān and a hadith read on Shamela. Two new figures: `thecla-in-flames-tarragona` (Turol Jones, CC BY 2.0) and `maaloula-saint-thecla` (Heretiq, CC BY-SA 3.0).
+- Journal: "Paul and Thecla" (`journal-paul-and-thecla.json`, dated 2027-03-25 09:00, cover `etchmiadzin-thecla`). It tells the legend scene by scene in a table, from M. R. James's translation, answers whether there was anything between the two, sets the story beside 1 Corinthians 7 and 1 Timothy, and has a section on her shrine at Maaloula in Syria, and answers from the Qurʾān and a hadith read on Shamela. Three new figures: `thecla-in-flames-tarragona` (Turol Jones, CC BY 2.0), `paul-theoclia-ephesus` (public domain) and `maaloula-saint-thecla` (Heretiq, CC BY-SA 3.0).
 
 ### Changed
 - `c06-owning-the-new-testament.json`, `was-paul-married.json`, `c05-the-letters-of-a-man-2.json`, `journal-women-paul-greeted.json` and `journal-the-beasts-at-ephesus.json` have new text that links to the entry.
