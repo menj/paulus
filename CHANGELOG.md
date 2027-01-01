@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.139] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.139, since shipped text changes.
+
+### Added
+- Journal: "The beasts at Ephesus" (`journal-the-beasts-at-ephesus.json`, dated 2027-03-16 09:00, cover `ancient-stone-seats-amphitheatre-emp-33678797`). It sets 1 Corinthians 15:32 beside Acts 19-20 and Paul's own lists of dangers, the law on Roman citizens, five readings of the verse, the lion of the *Acts of Paul* with Tertullian and Jerome on its author, three passages of the Qurʾān and a hadith read on Shamela.
+
+### Changed
+- `c05-the-letters-of-a-man.json`, `pauls-missionary-journeys.json`, `c09-the-failed-prophet-2.json` and `journal-was-paul-a-roman-citizen.json` have a new paragraph each that links to the entry.
+
 ## [2.77.138] - 2027-01-01
 
 A new Journal entry. `content_version` is 2.77.138, since shipped text changes.

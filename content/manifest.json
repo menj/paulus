@@ -1,8 +1,12 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.138",
+	"content_version": "2.77.139",
 	"prior_hashes": {
+		"c05-the-letters-of-a-man.json#r77.138": "82715b804d6b55cda81f499cd7e24516",
+		"pauls-missionary-journeys.json#r77.138": "01b50a611a6ac96e7f7653f0ebbae4fe",
+		"journal-was-paul-a-roman-citizen.json#r77.138": "cf650b9121a2bb45ea57e0d5a9c68e7d",
+		"c09-the-failed-prophet-2.json#r77.138": "c6bfa083b7569cc20b4cb284432286a3",
 		"c05-adapting-the-message.json#r77.137": "8a71c40b0755910a87c4bd64cf3f3053",
 		"c04-by-their-fruits-2.json#r77.137": "e92912a19176d6936287135004bc514f",
 		"c13-lies-curses-and-guile.json#r77.137": "039ff2b8ceae41876e579dbc26646aa8",
@@ -2557,6 +2561,16 @@
 			"file": "journal-cunning-in-corinth-deception-in-rome.json",
 			"image": "chameleon-on-branch-21774684",
 			"date": "2027-03-11 09:00:00"
+		},
+		{
+			"slug": "the-beasts-at-ephesus",
+			"title": "The beasts at Ephesus",
+			"seo_title": "Paul and the beasts at Ephesus",
+			"meta": "Paul says he fought with beasts at Ephesus. Acts never mentions it, his own list of dangers omits it, and a legend filled the gap.",
+			"excerpt": "Paul asks what he gains if he \"fought with beasts at Ephesus\". Acts has no such fight, and a Roman citizen could not be thrown to the beasts. Scholars still cannot say what he meant, and a second-century author supplied a lion.",
+			"file": "journal-the-beasts-at-ephesus.json",
+			"image": "ancient-stone-seats-amphitheatre-emp-33678797",
+			"date": "2027-03-16 09:00:00"
 		}
 	],
 	"pages": [
