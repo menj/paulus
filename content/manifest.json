@@ -1,8 +1,13 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.144",
+	"content_version": "2.77.145",
 	"prior_hashes": {
+		"pauls-missionary-journeys.json#r77.144": "44b9232e6bca89c9d0d6225bf9bdd30d",
+		"c05-adapting-the-message.json#r77.144": "3b084faf82062b7c501dc1a0c0c25866",
+		"c04-the-jerusalem-council-2.json#r77.144": "48fe93d53b3cd847454720330d7f40c9",
+		"journal-the-pagan-poets-paul-quotes.json#r77.144": "067d0ad6540b094d31dd395cd7fb1374",
+		"journal-sam-shamoun-on-paul.json#r77.144": "4dcc1bb6e832a1e0cb64aa4e34522692",
 		"c15-the-quran-as-witness.json#r77.143": "d70e7a81203d306905db5cf40d17356a",
 		"c10-no-prophet-between.json#r77.143": "597949863add6c6b9fbe661a6d6d9b20",
 		"journal-paul-and-apollos.json#r77.143": "e7017ce7e166b4e8926389e056960795",
@@ -2645,6 +2650,16 @@
 			"file": "journal-enemies-of-the-cross.json",
 			"image": "papyrus-46",
 			"date": "2027-04-06 09:00:00"
+		},
+		{
+			"slug": "paul-in-athens",
+			"title": "Paul in Athens: Acts 17 taken apart",
+			"seo_title": "Acts 17 refuted: Paul in Athens",
+			"meta": "Acts 17 has Paul misquote an altar, quote a hymn to Zeus and leave out the cross. His own letters contradict the chapter.",
+			"excerpt": "The speech on the Areopagus is held up as the model of Christian preaching. Paul's own letters contradict it, Jerome says that he misquoted the altar, and the gospel is missing from it.",
+			"file": "journal-paul-in-athens.json",
+			"image": "acropolis-and-areopagus",
+			"date": "2027-04-08 09:00:00"
 		}
 	],
 	"pages": [
