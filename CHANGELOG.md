@@ -2,6 +2,17 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.158] - 2027-01-01
+
+Every year before the modern era carries BCE or CE. `content_version` is 2.77.158, since shipped text changes. No address changes.
+
+### Changed
+- CE is written after 171 dates before 1500 in 55 texts, among them every entry of the timeline, and in three picture credits and the titles and descriptions of two Journal entries. Quotations and book titles keep their own wording.
+- The owner's rule on BCE and CE in `.claude/CLAUDE.md` and `SSOT.md` is replaced.
+
+### Added
+- `tests/era-test.php`, which fails on a bare year from 100 to 1499 after a word that dates it.
+
 ## [2.77.157] - 2027-01-01
 
 The site tells one story: Paul is a false apostle. `content_version` is 2.77.157, since shipped text changes. No address changes.

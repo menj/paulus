@@ -743,8 +743,8 @@ function paulus_schema_component_nodes() {
 				$event['location'] = array( '@id' => paulus_sid( $first[0] ) );
 			}
 			// The years: every number in a date, so a range such as "c. 5–10"
-			// gives its start and its end. The timeline's dates are Common
-			// Era, as its introduction says; a row marked BCE is left out.
+			// gives its start and its end. The timeline's dates are marked
+			// CE; a row marked BCE is left out.
 			$years = false === strpos( $when, 'BCE' ) && preg_match_all( '/\b(\d{1,4})\b/', $when, $y ) ? array_map( 'intval', $y[1] ) : array();
 			if ( $years ) {
 				$event['startDate'] = sprintf( '%04d', min( $years ) );
