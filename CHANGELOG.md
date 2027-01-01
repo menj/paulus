@@ -2,6 +2,29 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.154] - 2027-01-01
+
+Broken links repaired. `content_version` is 2.77.154, since shipped text changes.
+
+### Added
+- `tests/article-links-test.php`: every `[paulus_link]` in the shipped text must name an address in the manifest.
+
+### Changed
+- README: the licence of `paul-monastery-icon` and the size of the two 4K pictures are stated.
+
+### Fixed
+- Six Journal entries linked to an article by its file name instead of its address, so the page printed the bare name: `the-potter-and-the-clay`, `the-pagan-poets-paul-quotes`, `the-circumcision-of-timothy`, `cunning-in-corinth-deception-in-rome`, `before-god-i-do-not-lie` and `paul-in-athens`.
+
+## [2.77.153] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.153, since shipped text changes.
+
+### Added
+- Journal: "Paul and the villages of Kedar" (`journal-paul-and-the-villages-of-kedar.json`, dated 2027-04-27 09:00, cover `mountain-peak-above-clouds-15295796`). Acts 13:47 beside Isaiah 49 and 42, Kedar in Genesis and Ezekiel, Barnes and Gill on Isaiah 42:11, the description of the Prophet ﷺ in al-Bukhārī no. 2125, a table, and an answer from Matthew 12 and Luke 2.
+
+### Changed
+- `apostle-to-the-gentiles.json`, `c10-no-prophet-between-2.json`, `pauls-missionary-journeys.json`, `journal-damascus-road-three-versions.json` and `journal-hagar-the-mother-paul-cast-out.json` have new text that links to the entry.
+
 ## [2.77.152] - 2027-01-01
 
 A new Journal entry. `content_version` is 2.77.152, since shipped text changes.
