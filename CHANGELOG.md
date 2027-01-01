@@ -2,12 +2,20 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.147] - 2027-01-01
+
+The name of the city follows the period. `content_version` is 2.77.147, since shipped text changes.
+
+### Changed
+- "Islamicjerusalem" becomes "Jerusalem" wherever the text speaks of a time before the Islamic conquest, including the title, description and pull quote of "The purse". The name "Islamicjerusalem" stays in `c09-the-religion-of-paul-today.json`, which speaks of the present day, and now also describes four modern photographs. Files: `12-first-witnesses.json`, `answers.json`, `c02-who-was-paul.json`, `c04-the-jerusalem-council-2.json`, `c04-the-jerusalem-council.json`, `c05-the-letters-of-a-man-2.json`, `c06-the-gospels-and-the-new-covenant.json`, `c07-borrowings-from-the-rabbis.json`, `c09-the-church-that-followed-paul.json`, `c13-lies-curses-and-guile.json`, `c14-the-purse.json`, `c14-the-roman-2.json`, `c14-the-roman.json`, `c15-james-the-brother.json`, `journal-before-god-i-do-not-lie.json`, `journal-cunning-in-corinth-deception-in-rome.json`, `study-questions.json`, `was-paul-married.json`.
+- `.claude/CLAUDE.md` and `SSOT.md` record the rule.
+
 ## [2.77.146] - 2027-01-01
 
 A new Journal entry. `content_version` is 2.77.146, since shipped text changes.
 
 ### Added
-- Journal: ""Before God, I do not lie"" (`journal-before-god-i-do-not-lie.json`, dated 2027-04-13 09:00, cover `quill-pen-ink-manuscript-12944758`). A table of the oaths and what each answers, Matthew 5:34-37 and James 5:12, Augustine's defence in On Lying 28, two oaths against Acts 9, Qurʾān 68:10, 63:2 and 16:94, and al-Bukhārī 6108 and 4770 read at al-Maktabah al-Shāmilah.
+- Journal: "Before God, I do not lie" (`journal-before-god-i-do-not-lie.json`, dated 2027-04-13 09:00, cover `quill-pen-ink-manuscript-12944758`). A table of the oaths and what each answers, Matthew 5:34-37 and James 5:12, Augustine's defence in On Lying 28, two oaths against Acts 9, Qurʾān 68:10, 63:2 and 16:94, and al-Bukhārī 6108 and 4770 read at al-Maktabah al-Shāmilah.
 
 ### Changed
 - `c13-lies-curses-and-guile.json`, `journal-who-was-lying-at-antioch.json`, `c03-a-self-appointed-apostle.json` and `journal-damascus-road-three-versions.json` have new text that links to the entry.
