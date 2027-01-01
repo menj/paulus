@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.135 to 2.77.136
+
+- Upload the whole theme folder. `content_version` is 2.77.136, so the sync adds one Journal entry and updates eight entries and articles.
+
 ### 2.77.134 to 2.77.135
 
 - Upload the whole theme folder. No text changes, so there is no sync. Clear the page cache so that the pen marks appear.
@@ -825,7 +829,7 @@ Everything below is a plan, open to change. Each item says why it is here. An it
 
 ### Ideas
 
-- Gap list of Journal entries, fourth round, from a third search of every article. Open: the "signs of a true apostle" (2 Corinthians 12:12); Timothy circumcised (Acts 16:3); "deliver this man to Satan" (1 Corinthians 5:5); the body of Christ (1 Corinthians 12:27); nature, hair and the veil (1 Corinthians 11:3-16); beasts at Ephesus (1 Corinthians 15:32). Done: the law given by angels (Galatians 3:19), in "The law given by angels"; buried with him in baptism (Romans 6:3-5), in "Buried with him in baptism".
+- Gap list of Journal entries, fourth round, from a third search of every article. Open: Timothy circumcised (Acts 16:3); "deliver this man to Satan" (1 Corinthians 5:5); the body of Christ (1 Corinthians 12:27); nature, hair and the veil (1 Corinthians 11:3-16); beasts at Ephesus (1 Corinthians 15:32). Done: the law given by angels (Galatians 3:19), in "The law given by angels"; buried with him in baptism (Romans 6:3-5), in "Buried with him in baptism"; the signs of a true apostle (2 Corinthians 12:12), in "The signs of a true apostle".
 - The third gap list, from a second search of every article, is finished (done: the supper, in "The supper Paul says he received from the Lord"; the potter and the clay, in "The potter and the clay"; the pagan poets, in "The pagan poets Paul quotes"; the chapter on love, in "Love is patient"; the lost letters, in "The lost letters of Paul"; speaking in tongues, in "Paul and speaking in tongues"; Romans 11:26, in "All Israel will be saved").
 - The second gap list is finished (done: Habakkuk 2:4, in "The righteous shall live by his faith"; the veil of Moses, in "The veil of Moses"; the last Adam and the "spiritual body", in "The last Adam"; the "lawless one", in "The lawless one"; baptism on behalf of the dead, in "Baptism for the dead"; believers before unbelieving judges, in "Why not rather suffer wrong?").
 - The first gap list is finished (done: Jauhar, in "Muhammad Ali Jauhar on Paul"; the critics' PAUL acronym, in "P, A, U, L: four arguments for Paul, answered"; al-Qurṭubī, in "Al-Qurṭubī on Paul"; Rashīd Riḍā, in the chapter "Modern voices"; Ibn Taymiyyah, in "Ibn Taymiyyah on Paul"; the Ebionites and the Pseudo-Clementines, in "Is Simon Magus Paul?"; the guesses about Paul's wife, in "Four guesses about Paul's wife").

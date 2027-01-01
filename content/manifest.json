@@ -1,8 +1,16 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.134",
+	"content_version": "2.77.136",
 	"prior_hashes": {
+		"c04-by-their-fruits.json#r77.135": "76ea76a16054a326d34ee7f0d94db99d",
+		"c03-a-self-appointed-apostle.json#r77.135": "5ab35b0ae479012d30a09d0d20cd885c",
+		"journal-satan-paul-and-damascus.json#r77.135": "6e39652a34f020db5e83d199be4acaa3",
+		"c09-the-church-that-followed-paul.json#r77.135": "de59fd9ba87bc934f47a184441367288",
+		"c06-owning-the-new-testament.json#r77.135": "03b98da4f40358d1721e084042493e78",
+		"c13-women-slaves-and-caesar.json#r77.135": "3ebfe1a7c0e561bca449d775dbbce3dc",
+		"was-paul-married.json#r77.135": "892ceffda6482de60cf0095a2aee7b99",
+		"jesus-in-his-own-words.json#r77.135": "f7e5e0b0e65deffd1b76ab3237ad7d2b",
 		"c05-seven-doctrines.json#r77.133": "3ab27dba2c2051d3d73dc97119282815",
 		"c06-twisting-the-scriptures-2.json#r77.133": "9f349fdf65ca68ce379cae10ab0dbec6",
 		"journal-baptism-for-the-dead.json#r77.133": "174dad797ac39668fa6d722e481f20ae",
@@ -2511,6 +2519,16 @@
 			"file": "journal-buried-with-him-in-baptism.json",
 			"image": "reflection-in-still-lake-water-40431281",
 			"date": "2027-03-02 09:00:00"
+		},
+		{
+			"slug": "the-signs-of-a-true-apostle",
+			"title": "The signs of a true apostle",
+			"seo_title": "The signs of a true apostle",
+			"meta": "Paul told the Corinthians that signs and wonders proved him an apostle. The Torah had already ruled that a sign proves no one.",
+			"excerpt": "Asked for proof in Corinth, Paul pointed to \"signs and wonders and mighty works\". He describes none of them, Acts reports none there, and the Torah had already ruled that a sign which comes true does not prove the man who gives it.",
+			"file": "journal-the-signs-of-a-true-apostle.json",
+			"image": "corinth-apollo",
+			"date": "2027-03-04 09:00:00"
 		}
 	],
 	"pages": [

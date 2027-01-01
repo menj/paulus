@@ -2,6 +2,19 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.136] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.136, since shipped text changes.
+
+### Added
+- Journal: "The signs of a true apostle" (`journal-the-signs-of-a-true-apostle.json`, dated 2027-03-04 09:00, cover `corinth-apollo`). It sets 2 Corinthians 12:12 beside Acts 18, Deuteronomy 13:1-5, Exodus 7, Matthew 7 and 24, John 10:41, the Qurʾān (3:49-50; 13:38; 29:51; 54:1) and four hadiths read on Shamela.
+
+### Changed
+- `c04-by-their-fruits.json` has a new paragraph on the signs claimed at Corinth, and `c03-a-self-appointed-apostle.json` and `journal-satan-paul-and-damascus.json` link to the entry.
+
+### Fixed
+- Six footnotes whose arrow led nowhere, in `c04-by-their-fruits.json` and five other texts, lead back to their place again.
+
 ## [2.77.135] - 2026-12-31
 
 Pen marks. `content_version` stays 2.77.134, since no shipped text changes.
