@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.138] - 2027-01-01
+
+A new Journal entry. `content_version` is 2.77.138, since shipped text changes.
+
+### Added
+- Journal: "Cunning in Corinth, deception in Rome" (`journal-cunning-in-corinth-deception-in-rome.json`, dated 2027-03-11 09:00, cover `chameleon-on-branch-21774684`). It sets out Mark D. Given's case that Paul used ambiguity, cunning and deception, from three of Given's papers, a list message and Samuel Byrskog's review, with Clement, John Chrysostom, Jerome and the objector in Macarius Magnes, four passages of the Qurʾān and two hadiths read on Shamela.
+
+### Changed
+- `c05-adapting-the-message.json` and `c04-by-their-fruits-2.json` have a new paragraph each, and `c13-lies-curses-and-guile.json` and `journal-the-circumcision-of-timothy.json` link to the entry.
+
 ## [2.77.137] - 2027-01-01
 
 A new Journal entry. `content_version` is 2.77.137, since shipped text changes.
