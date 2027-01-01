@@ -1,6 +1,6 @@
 # Paulus: single source of truth
 
-Version 2.77.154. This file holds the fixed facts of the theme and the rules every change follows.
+Version 2.77.156. This file holds the fixed facts of the theme and the rules every change follows.
 
 It settles any disagreement between documents on a matter of fact. Where a document and the code or a data file of record disagree, the code or data file is right and the document is fixed, as `README.md`, "Where each fact lives", says. `.claude/FARUQI.md` holds the principle these facts serve; if the two ever pull apart, stop and ask the owner.
 
@@ -85,7 +85,7 @@ The suffix " | Apostle of Doom" is 18 characters (3 for " | ", 15 for the name),
 
 | Key | Holds | Rule |
 |---|---|---|
-| `content_version` | The version of the shipped content (2.77.154) | The automatic sync runs only when this differs from the site's record; Install or update under Theme Options, Content runs it at any time. Raise it with any change the sync carries: shipped text, titles, search titles, descriptions, images, the structure or the menu. Leave it alone when none of these changes |
+| `content_version` | The version of the shipped content (2.77.155) | The automatic sync runs only when this differs from the site's record; Install or update under Theme Options, Content runs it at any time. Raise it with any change the sync carries: shipped text, titles, search titles, descriptions, images, the structure or the menu. Leave it alone when none of these changes |
 | `nav_version` | The version of the header menu | Raise it, with `content_version`, when the menu's shipped links change |
 | `parts` | The three sections, in order | Each has `slug`, `name`, `description`, `seo_title`, `meta` and an image |
 | `posts` | The 56 articles of the reading path (16 in The Man, 28 in The Charges, 12 in The Witnesses) | Array order is the reading order. `part` names the section, and `label`, `series`, `series_title`, `part_no` and `parts` set the counts. `was` names a text's earlier file, so its recorded hashes carry over; `was_slug` renames a post in place |
@@ -103,7 +103,7 @@ The archive of Dale B. Martin's notes (`dale-b-martin-luke-versus-paul.json`) is
 
 | Path | Fact |
 |---|---|
-| `content/articles/` | The only content files the installer reads, JSON only |
+| `content/articles/` | The only content files the installer reads, JSON only. `content/` is refused to the web server (403), since it holds scheduled entries; never delete it from a live site, the sync and the Contact page read it |
 | `content/images.json` | Figure licences, image titles and alt text |
 | `assets/images/` | Illustrations as AVIF; `sizes.json` gives their dimensions |
 | `assets/images/church/` | The figures, with `commons-meta.json` |

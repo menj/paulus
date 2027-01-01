@@ -6,8 +6,8 @@ The theme for **Apostle of Doom**, a Twenty Twenty-Five child theme for a site p
 
 | Item | Value |
 | --- | --- |
-| Version | 2.77.154 (`style.css`; `PAULUS_VERSION` reads it) |
-| Content version | 2.77.154 (`content/manifest.json`) |
+| Version | 2.77.156 (`style.css`; `PAULUS_VERSION` reads it) |
+| Content version | 2.77.155 (`content/manifest.json`) |
 | Parent | Twenty Twenty-Five 1.5 or later, which must stay installed |
 | WordPress | 6.7 or later, tested up to 7.0 |
 | PHP | 8.4 or later |
@@ -22,7 +22,7 @@ WordPress 6.7 or later, PHP 8.4 or later, and the Twenty Twenty-Five parent them
 
 ## Installation
 
-1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.154) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
+1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.155) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
 2. Select **Install site content** from the prompt shown on the dashboard and, to administrators, on the front page (the same button is under Appearance, Theme Options, Content). This creates the sections, articles, pages, menus, featured images and site icon, and sets word-based permalinks if they are still plain.
 3. Review the Book and Publisher tabs. The order link points to the book's page at Langgam Fikir by default; clear it and the button emails the publisher instead.
 4. On later updates, upload the new zip and open any page as an administrator; the structure brings itself up to date. Read UPGRADING.md first: it lists what an update changes on a live site and what it leaves to you.
@@ -42,7 +42,7 @@ The site is arranged as a case file against Paul. Three sections (WordPress cate
 /islamic-dilemma/                  The "Islamic dilemma" answered from Paul's role, with links to other pieces on it
 /meaning-of-the-name-paul/         What the names Paul (Latin Paulus, "small") and Saul (Shaʾul, "asked for") mean, and the Arabic Būlus
 /saul-in-the-bible/                King Saul and Saul of Tarsus told apart, with Ṭālūt in the Qurʾān
-/pauls-missionary-journeys/        The three journeys of Acts and the voyage to Rome, and where Paul's letters differ
+/missionary-journeys-of-paul/        The three journeys of Acts and the voyage to Rome, and where Paul's letters differ
 /was-paul-married/                 What Paul says of his own state, the arguments, and his teaching on marriage
 /apostle-to-the-gentiles/          Who gave Paul the title, Peter and the Gentiles in Acts, and the mission of ʿĪsā ibn Maryam to Israel
 /original-sin/                     Original sin from Romans 5:12, against Ezekiel 18, the teaching of ʿĪsā and the Qurʾān
@@ -355,6 +355,7 @@ php tests/error-pages-test.php
 php tests/live-logs-test.php
 php tests/renamed-test.php
 php tests/article-links-test.php
+php tests/content-private-test.php
 php tests/schema-graph-test.php
 php tests/search-rewrite-test.php
 php tests/security-detector-test.php
@@ -472,14 +473,14 @@ Where the host keeps such blocks in an include, merge the denials into them inst
 ```nginx
 location ~ /\.(git|claude) { return 403; }
 location ~ ^/wp-content/themes/paulus[^/]*/(.+/)?\.(?!well-known(/|$)) { return 403; }
-location ~ ^/wp-content/themes/paulus[^/]*/(tests|tools|bin|docs)(/|$) { return 403; }
+location ~ ^/wp-content/themes/paulus[^/]*/(tests|tools|bin|docs|content)(/|$) { return 403; }
 location ~ ^/wp-content/themes/paulus[^/]*/(?!(README|UPGRADING|LICENSES)\.md$).+\.md$ { return 403; }
 location ~ ^/wp-includes/(?!js/tinymce/|ms-files\.php$).+\.php(/|$) { return 403; }
 location ~ ^/(wp-settings\.php|wp-config-sample\.php|readme\.html|wp-admin/install\.php)(/|$) { return 403; }
 location = /xmlrpc.php { return 403; }
 ```
 
-The first line goes further than the Apache rules, which refuse dot entries only inside the theme folder: it refuses `.git` and `.claude` anywhere on the site. The second matches the theme folder's own `.htaccess`, `.well-known` left open.
+The first line goes further than the Apache rules, which refuse dot entries only inside the theme folder: it refuses `.git` and `.claude` anywhere on the site. The second matches the theme folder's own `.htaccess`, `.well-known` left open. The third covers `content/`, whose JSON holds Journal entries before their dates; PHP reads those files from disk, so the site works as before.
 
 The `paulus[^/]*` in the theme rules also covers the `paulus-new` and `paulus-old` folders of an FTP update, which Nginx would otherwise serve while both sit on the server.
 

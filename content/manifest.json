@@ -1,8 +1,15 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.154",
+	"content_version": "2.77.155",
 	"prior_hashes": {
+		"apostle-to-the-gentiles.json#r77.154": "fd968304f1365de791e2b0b86b65b617",
+		"journal-did-paul-reach-spain.json#r77.154": "256b996166c43346bf9cf1ad2e02d1aa",
+		"journal-paul-and-barnabas-at-lystra.json#r77.154": "62cabd01215bb6cc0d6d7398302e22a2",
+		"journal-paul-in-prison.json#r77.154": "f358c7031d707259f1b4432a6a881216",
+		"journal-the-beasts-at-ephesus.json#r77.154": "a1a71b726ecb13f44ba575fba693b443",
+		"paul-at-a-glance.json#r77.154": "1ba77f334ea5051316da88e85d916479",
+		"questions.json#r77.154": "dbe9bb185d9cdac6967dc9775ed1c752",
 		"journal-the-potter-and-the-clay.json#r77.153": "daa052517a9760ae02edd675d7a0c0c1",
 		"journal-the-pagan-poets-paul-quotes.json#r77.153": "37296d745a2b0e0ffaca8a25309544fc",
 		"journal-the-circumcision-of-timothy.json#r77.153": "58c54f710ab4a9e9572afb6f114a832d",
@@ -2812,7 +2819,8 @@
 			"order": 10
 		},
 		{
-			"slug": "pauls-missionary-journeys",
+			"slug": "missionary-journeys-of-paul",
+			"was_slug": "pauls-missionary-journeys",
 			"meta": "Paul's missionary journeys as Acts records them, from Cyprus to Ephesus and Rome, and where his own letters differ. Follow them.",
 			"title": "Paul's missionary journeys: the routes Acts records",
 			"seo_title": "Paul's missionary journeys",
