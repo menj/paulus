@@ -1,6 +1,6 @@
 # Paulus: single source of truth
 
-Version 2.77.155. This file holds the fixed facts of the theme and the rules every change follows.
+Version 2.77.156. This file holds the fixed facts of the theme and the rules every change follows.
 
 It settles any disagreement between documents on a matter of fact. Where a document and the code or a data file of record disagree, the code or data file is right and the document is fixed, as `README.md`, "Where each fact lives", says. `.claude/FARUQI.md` holds the principle these facts serve; if the two ever pull apart, stop and ask the owner.
 
@@ -103,7 +103,7 @@ The archive of Dale B. Martin's notes (`dale-b-martin-luke-versus-paul.json`) is
 
 | Path | Fact |
 |---|---|
-| `content/articles/` | The only content files the installer reads, JSON only |
+| `content/articles/` | The only content files the installer reads, JSON only. `content/` is refused to the web server (403), since it holds scheduled entries; never delete it from a live site, the sync and the Contact page read it |
 | `content/images.json` | Figure licences, image titles and alt text |
 | `assets/images/` | Illustrations as AVIF; `sizes.json` gives their dimensions |
 | `assets/images/church/` | The figures, with `commons-meta.json` |

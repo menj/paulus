@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.155
+Stable tag: 2.77.156
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.77.156 =
+* The web server no longer serves the theme's content files, which hold Journal entries before their dates.
 
 = 2.77.155 =
 * The page on the missionary journeys moves to `/missionary-journeys-of-paul/`, and the old address redirects to it.
@@ -623,6 +626,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.77.156 =
+Closes public access to the texts of scheduled Journal entries. Recommended for every site.
 
 = 2.77.155 =
 One page changes its address on the next sync; the old address redirects.

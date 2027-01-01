@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.156] - 2027-01-01
+
+The shipped texts are no longer public. No content change: `content_version` stays 2.77.155.
+
+### Security
+- The web server refuses the theme's `content/` folder (403). Its JSON files hold every scheduled Journal entry in full, and anyone with the address could read one before its date. The theme's `.htaccess` names the folder, `content/.htaccess` refuses it wherever the theme sits, and README has the matching Nginx line. WordPress reads the files from disk and is not affected.
+
+### Added
+- `tests/content-private-test.php`.
+
 ## [2.77.155] - 2027-01-01
 
 One page has a new address. `content_version` is 2.77.155, since shipped text changes.

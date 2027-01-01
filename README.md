@@ -6,7 +6,7 @@ The theme for **Apostle of Doom**, a Twenty Twenty-Five child theme for a site p
 
 | Item | Value |
 | --- | --- |
-| Version | 2.77.155 (`style.css`; `PAULUS_VERSION` reads it) |
+| Version | 2.77.156 (`style.css`; `PAULUS_VERSION` reads it) |
 | Content version | 2.77.155 (`content/manifest.json`) |
 | Parent | Twenty Twenty-Five 1.5 or later, which must stay installed |
 | WordPress | 6.7 or later, tested up to 7.0 |
@@ -355,6 +355,7 @@ php tests/error-pages-test.php
 php tests/live-logs-test.php
 php tests/renamed-test.php
 php tests/article-links-test.php
+php tests/content-private-test.php
 php tests/schema-graph-test.php
 php tests/search-rewrite-test.php
 php tests/security-detector-test.php
@@ -472,14 +473,14 @@ Where the host keeps such blocks in an include, merge the denials into them inst
 ```nginx
 location ~ /\.(git|claude) { return 403; }
 location ~ ^/wp-content/themes/paulus[^/]*/(.+/)?\.(?!well-known(/|$)) { return 403; }
-location ~ ^/wp-content/themes/paulus[^/]*/(tests|tools|bin|docs)(/|$) { return 403; }
+location ~ ^/wp-content/themes/paulus[^/]*/(tests|tools|bin|docs|content)(/|$) { return 403; }
 location ~ ^/wp-content/themes/paulus[^/]*/(?!(README|UPGRADING|LICENSES)\.md$).+\.md$ { return 403; }
 location ~ ^/wp-includes/(?!js/tinymce/|ms-files\.php$).+\.php(/|$) { return 403; }
 location ~ ^/(wp-settings\.php|wp-config-sample\.php|readme\.html|wp-admin/install\.php)(/|$) { return 403; }
 location = /xmlrpc.php { return 403; }
 ```
 
-The first line goes further than the Apache rules, which refuse dot entries only inside the theme folder: it refuses `.git` and `.claude` anywhere on the site. The second matches the theme folder's own `.htaccess`, `.well-known` left open.
+The first line goes further than the Apache rules, which refuse dot entries only inside the theme folder: it refuses `.git` and `.claude` anywhere on the site. The second matches the theme folder's own `.htaccess`, `.well-known` left open. The third covers `content/`, whose JSON holds Journal entries before their dates; PHP reads those files from disk, so the site works as before.
 
 The `paulus[^/]*` in the theme rules also covers the `paulus-new` and `paulus-old` folders of an FTP update, which Nginx would otherwise serve while both sit on the server.
 

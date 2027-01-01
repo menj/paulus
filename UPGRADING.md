@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.155 to 2.77.156
+
+- Upload the whole theme folder, `.htaccess` files included (some FTP programs hide them). Afterwards `/wp-content/themes/paulus/content/manifest.json` must answer 403. On Nginx, add `content` to the folder line given in README.
+
 ### 2.77.154 to 2.77.155
 
 - Upload the whole theme folder. `content_version` is 2.77.155, so the sync renames one page in place, from `/pauls-missionary-journeys/` to `/missionary-journeys-of-paul/`, and updates the texts that link to it. With Rank Math active the old address answers with a 301. Change any menu item or custom link that names the old address by hand, and submit the sitemap again in Search Console.
