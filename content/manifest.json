@@ -1,8 +1,12 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.140",
+	"content_version": "2.77.141",
 	"prior_hashes": {
+		"c13-lies-curses-and-guile.json#r77.140": "5deaf508a6e12663e206643fc26e4bc9",
+		"c13-the-flesh-2.json#r77.140": "480b80c18141155eba51a616e1b44f81",
+		"journal-the-love-chapter-and-the-curses.json#r77.140": "adbd44a966618ebe24d9fe829a35972c",
+		"journal-does-paul-call-satan-a-god.json#r77.140": "76961c6c76c0ef2137b16ad45fd91611",
 		"c06-owning-the-new-testament-2.json#r77.139": "774a425b007079c15bc4a744c579a821",
 		"c07-borrowings-from-the-rabbis.json#r77.139": "2ca9bc8307ceb7beb66b2c37c2bd61a6",
 		"c13-women-slaves-and-caesar.json#r77.139": "d70e2633eb4181498ba5323d8790d2e0",
@@ -2585,6 +2589,16 @@
 			"file": "journal-hair-nature-and-the-veil.json",
 			"image": "augustus-veiled-head",
 			"date": "2027-03-18 09:00:00"
+		},
+		{
+			"slug": "deliver-this-man-to-satan",
+			"title": "Deliver this man to Satan",
+			"seo_title": "Paul: deliver this man to Satan",
+			"meta": "Paul told Corinth to hand a sinner to Satan, with no hearing and no word of repentance. The Prophet ﷺ forbade helping Satan.",
+			"excerpt": "Paul judged a man he had not heard and told the church to \"deliver this man to Satan\". His own commentators cannot agree on what was to happen to him. The Prophet ﷺ said: \"Do not be helpers of Satan against your brother.\"",
+			"file": "journal-deliver-this-man-to-satan.json",
+			"image": "closed-old-wooden-door-34422178",
+			"date": "2027-03-23 09:00:00"
 		}
 	],
 	"pages": [
