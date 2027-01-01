@@ -391,6 +391,15 @@ function paulus_sc_link( $atts, $content = '' ) {
 		);
 		$post  = $found ? $found[0] : null;
 	}
+	// An address the theme has since renamed (was_slug), still in a text the
+	// owner edited by hand, which the sync leaves alone: link the post it names now.
+	if ( ! $post && '' !== $atts['slug'] ) {
+		$renamed = paulus_renamed_map( (array) paulus_manifest() )[ $atts['slug'] ] ?? null;
+		if ( $renamed ) {
+			$atts['slug'] = $renamed['slug'];
+			return paulus_sc_link( $atts, $content );
+		}
+	}
 	// No page or article by that name: a section of the case (a category).
 	$term = $post ? null : get_term_by( 'slug', $atts['slug'], 'category' );
 	$text = $content ? $content : ( $post ? get_the_title( $post ) : ( $term ? $term->name : $atts['slug'] ) );

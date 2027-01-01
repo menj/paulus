@@ -2,6 +2,15 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.155] - 2027-01-01
+
+One page has a new address. `content_version` is 2.77.155, since shipped text changes.
+
+### Changed
+- `/pauls-missionary-journeys/` is now `/missionary-journeys-of-paul/`, at the owner's request. The manifest entry carries `was_slug`, so the sync renames the page in place and keeps its ID, text and history, and the old address redirects to the new one. Its title is unchanged, and so is the name of its file.
+- Every text that links to the page uses the new address.
+- `[paulus_link]` follows a renamed address, so a text edited by hand on the site that still names the old one keeps its link.
+
 ## [2.77.154] - 2027-01-01
 
 Broken links repaired. `content_version` is 2.77.154, since shipped text changes.
