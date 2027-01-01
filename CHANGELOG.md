@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.149] - 2027-01-01
+
+New text in three articles. `content_version` is 2.77.149, since shipped text changes.
+
+### Added
+- `c04-by-their-fruits-2.json`: a section, "Paul on Paul", with a table of Paul's admissions in his own words (Romans 3:7; 7:14, 19, 21; 1 Corinthians 9:20; 2 Corinthians 12:7, 16).
+
+### Changed
+- `c13-lies-curses-and-guile.json` and `c02-who-was-paul-2.json` link to the new section.
+
 ## [2.77.148] - 2027-01-01
 
 A new Journal entry. `content_version` is 2.77.148, since shipped text changes.
