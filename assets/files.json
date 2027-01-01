@@ -1,5 +1,5 @@
 {
- "version": "2.77.139",
+ "version": "2.77.140",
  "files": [
   "assets/images/alayhi-al-salam.avif",
   "assets/images/alayhi-al-salam.webp",
@@ -57,6 +57,8 @@
   "assets/images/church/arch-of-titus-spoils.avif",
   "assets/images/church/areopagus-720.avif",
   "assets/images/church/areopagus.avif",
+  "assets/images/church/augustus-veiled-head-720.avif",
+  "assets/images/church/augustus-veiled-head.avif",
   "assets/images/church/bab-kisan-720.avif",
   "assets/images/church/bab-kisan.avif",
   "assets/images/church/balance-scale-weights-19869123-720.avif",

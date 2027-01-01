@@ -364,6 +364,13 @@
 			"license_url": "",
 			"source": "https://commons.wikimedia.org/wiki/File:V%26A_-_Raphael,_The_Conversion_of_the_Proconsul_(1515).jpg"
 		},
+		"augustus-veiled-head": {
+			"alt": "Marble statue of the emperor Augustus with his toga drawn over his head, against a dark red wall",
+			"author": "Fabrizio Garrisi",
+			"license": "CC0",
+			"license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+			"source": "https://commons.wikimedia.org/wiki/File:Augusto_di_Via_Labicana,_in_veste_di_Pontifex_Maximus,_fine_del_I_sec._a.C._Palazzo_Massimo_alle_Terme_-FG2.jpg"
+		},
 		"nero-bust": {
 			"alt": "Marble portrait bust of the emperor Nero",
 			"author": "cjh1452000",
