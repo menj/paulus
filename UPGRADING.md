@@ -49,6 +49,10 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.158 to 2.77.159
+
+- Upload the whole theme folder. `content_version` is 2.77.159, so the sync adds one Journal entry and updates two entries.
+
 ### 2.77.157 to 2.77.158
 
 - Upload the whole theme folder. `content_version` is 2.77.158, so the sync updates 55 texts. A text you have edited by hand is kept and needs its years marked by hand.

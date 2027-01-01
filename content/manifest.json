@@ -1,8 +1,10 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.158",
+	"content_version": "2.77.159",
 	"prior_hashes": {
+		"journal-did-paul-call-jesus-god.json#r77.158": "1ae6bd9680f5586bef2f2e354e3d05ac",
+		"journal-was-paul-a-henotheist.json#r77.158": "2e9ce70a9c0c44de3f4e24beef5fdc95",
 		"11-epistle.json#r77.157": "b4c68fbf91082a73d806ea621d2a735a",
 		"12-first-witnesses.json#r77.157": "20c0e53ea74d493b13b8e2b3e3265cca",
 		"c02-who-was-paul.json#r77.157": "311fc52677d7fba51857a84851cfa6c0",
@@ -2871,6 +2873,16 @@
 			"file": "journal-paul-and-the-villages-of-kedar.json",
 			"image": "mountain-peak-above-clouds-15295796",
 			"date": "2027-04-27 09:00:00"
+		},
+		{
+			"slug": "did-paul-give-isa-name-of-god",
+			"title": "Did Paul give ʿĪsā the name of God? Philippians 2 and the name above every name",
+			"seo_title": "Did Paul give ʿĪsā God's name?",
+			"meta": "Philippians 2 says God gave Jesus the name above every name. What the passage says about who gives, who receives, and why.",
+			"excerpt": "Philippians 2 is the passage most often quoted to show that Paul called Jesus God. I read it from the first line to the last.",
+			"file": "journal-did-paul-give-isa-name-of-god.json",
+			"image": "via-egnatia-philippi",
+			"date": "2027-05-04 09:00:00"
 		}
 	],
 	"pages": [
