@@ -592,7 +592,7 @@ Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 == Upgrade Notice ==
 
 = 2.77.144 =
-One new Journal entry, and changes to four entries and articles on the next sync.
+One new Journal entry, and changes to six entries and articles on the next sync.
 
 = 2.77.143 =
 One new Journal entry, and changes to five entries and articles on the next sync.

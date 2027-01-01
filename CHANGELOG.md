@@ -7,10 +7,10 @@ All notable changes to this theme are documented here. The format follows [Keep 
 A new Journal entry. `content_version` is 2.77.144, since shipped text changes.
 
 ### Added
-- Journal: "Enemies of the cross" (`journal-enemies-of-the-cross.json`, dated 2027-04-06 09:00, cover `papyrus-46`). It develops an argument by Dr. Ali Ataie, credited in the first note: five passages of Paul in a table, Mark 8:31-33 beside Philippians 3:19, Daniel 9:26, the objections, Ignatius and Irenaeus, and Qurʾān 4:157-158.
+- Journal: "Enemies of the cross" (`journal-enemies-of-the-cross.json`, dated 2027-04-06 09:00, cover `papyrus-46`). It develops an argument by Dr. Ali Ataie, credited in the first note: five passages of Paul in a table, Mark 8:31-33 beside Philippians 3:19, Daniel 9:26, 1 Corinthians 15:11 and Galatians 5:11 answered, Ignatius and Irenaeus, and Qurʾān 4:157-158.
 
 ### Changed
-- `c15-the-quran-as-witness.json`, `c10-no-prophet-between.json`, `journal-paul-and-apollos.json` and `journal-who-was-lying-at-antioch.json` have new text that links to the entry. The Antioch entry also gains a passage on Marcion's copy of Galatians, from Tertullian and Harnack.
+- `c15-the-quran-as-witness.json`, `c10-no-prophet-between.json`, `journal-paul-and-apollos.json`, `journal-who-was-lying-at-antioch.json`, `journal-deliver-this-man-to-satan.json` and `journal-paul-and-thecla.json` have new text. The first four link to the entry. The Antioch entry also gains a passage on Marcion's copy of Galatians, from Tertullian and Harnack, and the Satan and Thecla entries each lose a sentence that gave Paul undue credit.
 
 ## [2.77.143] - 2027-01-01
 
