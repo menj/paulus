@@ -12,9 +12,9 @@ The front page is rebuilt from what a reader of first-century Roman Judaea would
 - `assets/css/front.css`, the front page's own stylesheet, and `tests/front-page-test.php`.
 
 ### Changed
-- `[paulus_hero]`: the title is cut in red across a wall of Herodian ashlar, with points between the words, and the portrait hangs from its last line, the sword crossing the last letter. The author's name follows the kicker. On a phone the title, the claim and the button come first and the portrait after them.
+- `[paulus_hero]`: the title is one line of inscription across the page, with points between the words. Above it stand the kicker and, at the right, the Greek of the site's name, as every section opens; below it the claim, the author's name in capitals, the lede and the button, with the portrait beside them and the meander at the foot. On a phone the title takes two lines and the portrait comes last.
 - The answers and the Islamic dilemma stand in the same columns as the sections above; the book closes the page on a field of the accent colour.
-- On the front page the header drops its texture and meander, its book button is an outline so that the page has one filled button, and its targets are at least 44 pixels high.
+- On the front page the header fills the width of the page's grid and its targets are at least 44 pixels high.
 - Under every colour scheme but Ochre the front page keeps the scheme's own ground, which the ornament layer painted ochre.
 
 ### Removed

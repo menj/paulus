@@ -1,7 +1,7 @@
 <?php
 /**
  * The front page, as a reader of first-century Jerusalem would know it: red
- * letters cut in a limestone wall, like the warning stones of the Temple; a
+ * letters cut in limestone, like the warning stones of the Temple; a
  * charge read from wax tablets; and a list of witnesses with their seals, as
  * a Roman deed closed. The Charges are six tablets. Paul's words stand in the
  * wax, and the words of ʿĪsā ibn Maryam are cut in the wood beneath, as a

@@ -713,7 +713,7 @@ add_action( 'wp_head', 'paulus_preload_fonts', 1 );
  * @return string
  */
 function paulus_hero_sizes() {
-	return '(max-width: 760px) 92vw, 50vw';
+	return '(max-width: 960px) 92vw, 45vw';
 }
 
 /**

@@ -110,13 +110,13 @@ Color schemes are pure CSS: the active scheme is written as a body class, and `s
 
 ## The front page as a story
 
-The front page reads as one case, top to bottom, the order a hearing runs in, and is made of what a reader of first-century Jerusalem would know: red letters cut in a limestone wall of Herodian ashlar, with points between the words, like the warning stones of the Temple; a charge read from wax tablets; and a list of witnesses sealed in the groove of a deed. Its headings are in Cinzel alone, the alphabet of the stonecutters. The Man and The Witnesses open with the question they answer and the scene that raises it (`question` and `scene` in `paulus_front_story()`, `inc/structure.php`), under a line with the section's Greek inscription. Its shortcodes are in `inc/front-page.php`, its styles in `assets/css/front.css`, loaded there alone.
+The front page reads as one case, top to bottom, the order a hearing runs in, and is made of what a reader of first-century Jerusalem would know: red letters cut in limestone, with points between the words, like the warning stones of the Temple; a charge read from wax tablets; and a list of witnesses sealed in the groove of a deed. Its headings are in Cinzel alone, the alphabet of the stonecutters. The Man and The Witnesses open with the question they answer and the scene that raises it (`question` and `scene` in `paulus_front_story()`, `inc/structure.php`), under a line with the section's Greek inscription. Its shortcodes are in `inc/front-page.php`, its styles in `assets/css/front.css`, loaded there alone.
 
 The Charges are six wax tablets, one to a count. On each the words of Paul stand in the wax and the words of ʿĪsā ibn Maryam are cut in the wood beneath, where a message could be hidden (Herodotus, *Histories* 7.239). The reader scrapes the wax off with a mouse, a pen, a finger or the button (`assets/js/tablets.js`, no dependencies). The pairs are in `paulus_tablet_pairs()`. Both texts are always in the page: screen readers read them, and without script or in forced colours they are printed one under the other.
 
 | Step | Section | Its job in the story |
 | --- | --- | --- |
-| Hero | `[paulus_hero]` | The claim: Paul of Tarsus and the corruption of the message of ʿĪsā ibn Maryam, with the way in (Read the charges, About the book) |
+| Hero | `[paulus_hero]` | Front-page hero: kicker and the site's Greek on one line, the heading across the page, subheading, the author's name in capitals (from the Book tab), lede, one button and the link to the book, portrait cutout, and the meander at the foot |
 | First, the man | The Man | Who sent him? The coats at the stoning, the road, the title |
 | Then, the charges | The Charges | Did the message arrive? Six wax tablets to scrape, one to a count, with the measure beside them |
 | Next, the witnesses | The Witnesses | Who vouches for him? The testimony, from James to Paul's own side |
@@ -186,7 +186,7 @@ Checked at 1440, 1240, 1024, 861, 768 and 390 pixels on seventeen page types: no
 | --- | --- |
 | 1240px and above | Side rail beside article text |
 | 961px and above | Front-page hero sized to the screen's height as well as its width, so its button is on the first screen (checked from 961×700 to 1920×1080); the tablet stands beside the list of counts |
-| 960px and below | Front page in one column: title, claim and button before the portrait; the counts are a row of six numerals over a tablet that runs to both edges |
+| 960px and below | Front page in one column: title in two lines, claim and button before the portrait; the counts are a row of six numerals over a tablet that runs to both edges |
 | 861px and above | Title panel in two columns, image under the arch, minimum 560px tall; colonnade hairlines between listing and footer columns; footnotes in two columns; sources in two columns |
 | 681 to 860px | Full header menu; title panel stacks, image in a 16:9 frame; book panel in two columns down to 701px |
 | 600 to 680px | Menu button replaces the header menu |

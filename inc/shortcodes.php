@@ -38,18 +38,14 @@ function paulus_sc_hero() {
 	ob_start();
 	?>
 	<section class="pf-hero">
+		<p class="pf-head__run pf-hero__run"><span><?php echo esc_html( paulus_option( 'hero_kicker' ) ); ?></span><span class="pf-head__greek" aria-hidden="true"><?php echo paulus_greek_mark( 'site' ); // phpcs:ignore WordPress.Security.EscapeOutput ?></span></p>
 		<h1 class="pf-hero__heading"><?php echo paulus_front_interpuncts( paulus_option( 'hero_heading' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></h1>
 		<div class="pf-hero__text">
-			<?php if ( paulus_option( 'hero_kicker' ) ) : ?>
-				<p class="pf-hero__kicker">
-					<?php echo esc_html( paulus_option( 'hero_kicker' ) ); ?>
-					<?php if ( paulus_option( 'book_author' ) ) : ?>
-						<span class="pf-hero__author"><?php /* translators: %s: author's name. */ echo esc_html( sprintf( __( 'by %s', 'paulus' ), paulus_option( 'book_author' ) ) ); ?></span>
-					<?php endif; ?>
-				</p>
-			<?php endif; ?>
 			<?php if ( paulus_option( 'hero_subheading' ) ) : ?>
 				<p class="pf-hero__subheading"><?php echo esc_html( paulus_option( 'hero_subheading' ) ); ?></p>
+			<?php endif; ?>
+			<?php if ( paulus_option( 'book_author' ) ) : ?>
+				<p class="pf-hero__author"><?php echo esc_html( paulus_option( 'book_author' ) ); ?></p>
 			<?php endif; ?>
 			<p class="pf-hero__lede"><?php echo paulus_front_text( paulus_option( 'hero_lede' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></p>
 			<p class="pf-hero__actions">
