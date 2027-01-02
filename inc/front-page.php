@@ -158,7 +158,7 @@ function paulus_sc_front_part( $atts ) {
 	$id  = 'pf-' . $term->slug;
 	$out = '<section class="pf-part pf-part--' . esc_attr( $term->slug ) . '" id="' . esc_attr( $term->slug ) . '" aria-labelledby="' . esc_attr( $id ) . '">'
 		. paulus_front_heading( $term->slug, $term->name, get_term_link( $term ), $story['question'], $id )
-		. '<p class="pf-part__scene">' . paulus_front_text( $story['scene'] ) . '</p><ol class="pf-index">';
+		. '<p class="pf-part__scene">' . paulus_front_text( $story['bridge'] ) . '</p><ol class="pf-index">';
 	foreach ( $items as $item ) {
 		$note = paulus_front_parts_note( $item['parts'] );
 		$out .= '<li class="pf-index__row"><p class="pf-index__label">' . esc_html( $item['label'] ) . '</p>'
@@ -222,7 +222,7 @@ function paulus_sc_tablets() {
 	$verdict = $verdict && 'publish' === $verdict->post_status ? '<a href="' . esc_url( get_permalink( $verdict ) ) . '">' . esc_html__( 'Read the verdict', 'paulus' ) . '</a>' : '';
 	return '<section class="pf-charges" id="the-charges" aria-labelledby="pf-the-charges" data-tablets>'
 		. '<div class="pf-charges__in">' . paulus_front_heading( 'the-charges', $term->name, get_term_link( $term ), $story['question'], 'pf-the-charges' )
-		. '<div class="pf-charges__intro"><p>' . paulus_front_text( $story['scene'] ) . '</p><p class="pf-charges__how">' . paulus_front_text( __( 'Paul wrote in the wax. Scrape it off, and read what ʿĪsā said, cut in the wood beneath.', 'paulus' ) ) . '</p></div>'
+		. '<div class="pf-charges__intro"><p>' . paulus_front_text( $story['bridge'] ) . '</p><p class="pf-charges__how">' . paulus_front_text( __( 'Paul wrote in the wax. Scrape it off, and read what ʿĪsā said, cut in the wood beneath.', 'paulus' ) ) . '</p></div>'
 		. '<ul class="pf-tabs" aria-label="' . esc_attr__( 'The six counts', 'paulus' ) . '">' . $tabs . '</ul>' . $first
 		. '<div class="pf-leaves">' . $leaves . '</div>'
 		/* translators: 1: tablets scraped, 2: all tablets. */

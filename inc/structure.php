@@ -512,10 +512,9 @@ add_shortcode( 'paulus_dilemma_teaser', 'paulus_sc_dilemma_teaser' );
  * Each step is a short label and one bridging line; the section's own
  * heading follows it.
  *
- * `question` is the question a section answers, its heading on the
- * front page, and `scene` the bridge without that question at its end.
+ * `question` is the question a section answers, its heading on the front page.
  *
- * @return array<string,array{label:string,bridge:string,question?:string,scene?:string}> Step key => copy.
+ * @return array<string,array{label:string,bridge:string,question?:string}> Step key => copy.
  */
 function paulus_front_story() {
 	return array(
@@ -523,19 +522,16 @@ function paulus_front_story() {
 			'label'  => __( 'First, the man', 'paulus' ),
 			'bridge' => __( 'A young man minds the coats at a stoning. Some years later he signs his letters "Paul, an apostle". An apostle is one who is sent. Who sent him?', 'paulus' ),
 			'question' => __( 'Who sent him?', 'paulus' ),
-			'scene'    => __( 'A young man minds the coats at a stoning. Some years later he signs his letters "Paul, an apostle". An apostle is one who is sent.', 'paulus' ),
 		),
 		'the-charges'     => array(
 			'label'  => __( 'Then, the charges', 'paulus' ),
 			'bridge' => __( 'ʿĪsā ibn Maryam gave his people a message: the Lord is One. Here it is beside the one Paul delivered, count by count. Did it arrive?', 'paulus' ),
 			'question' => __( 'Did the message arrive?', 'paulus' ),
-			'scene'    => __( 'ʿĪsā ibn Maryam gave his people a message: the Lord is One. Here it is beside the one Paul delivered, count by count.', 'paulus' ),
 		),
 		'the-witnesses'   => array(
 			'label'  => __( 'Next, the witnesses', 'paulus' ),
 			'bridge' => __( 'The people who knew the sender are called first, and the last come from Paul\'s own side. Who vouches for him?', 'paulus' ),
 			'question' => __( 'Who vouches for him?', 'paulus' ),
-			'scene'    => __( 'The people who knew the sender are called first, and the last come from Paul\'s own side.', 'paulus' ),
 		),
 		'answers'         => array(
 			'label'  => __( 'Then, the replies', 'paulus' ),

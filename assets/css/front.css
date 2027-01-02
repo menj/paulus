@@ -9,7 +9,8 @@
 	--wax: #451a10;
 	--wax-ink: #f0dfb8;
 	--edge: var(--front-edge, 1.25rem);
-	--air: clamp(5rem, 11vw, 10rem);
+	--w: calc(100vw - 2 * var(--edge) - 1rem);
+	--air: clamp(2.25rem, 4.2vw, 3.75rem);
 	margin: 0 !important;
 	overflow-x: clip;
 }
@@ -24,7 +25,7 @@ body.home .paulus-header.paulus-header::after { max-width: none !important; marg
 
 /* The hero: an inscription on one line, as on the face of a building, over the
    claim and the portrait. It opens as every section does: name left, Greek right. */
-.pf-hero { box-sizing: border-box; position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto auto 1fr; column-gap: clamp(1rem, 2vw, 2rem); margin-inline: var(--edge) !important; min-height: min(calc(100svh - 6.75rem), 860px); padding-bottom: 12px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Cpath d='M0 11V1h18v8h-6V5h-4v2h2' fill='none' stroke='%237a2e1a' stroke-width='1.8'/%3E%3Cpath d='M18 9h6' fill='none' stroke='%237a2e1a' stroke-width='1.8'/%3E%3C/svg%3E") repeat-x bottom / 24px 12px; }
+.pf-hero { box-sizing: border-box; position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto auto 1fr; column-gap: clamp(1rem, 2vw, 2rem); margin-inline: var(--edge) !important; min-height: min(calc(100svh - 6.75rem), 780px); padding-bottom: 12px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Cpath d='M0 11V1h18v8h-6V5h-4v2h2' fill='none' stroke='%237a2e1a' stroke-width='1.8'/%3E%3Cpath d='M18 9h6' fill='none' stroke='%237a2e1a' stroke-width='1.8'/%3E%3C/svg%3E") repeat-x bottom / 24px 12px; }
 .pf-hero .pf-hero__run { grid-column: 1 / -1; border-top: 0; padding-top: clamp(1rem, 2.6svh, 1.75rem); color: var(--t-accent-deep); }
 .pf-hero__heading { grid-column: 1 / -1; font-family: var(--t-roman); font-weight: 800; font-size: min((100vw - 2 * var(--edge)) / 10.5, 24svh); line-height: 1; letter-spacing: -.01em; text-transform: uppercase; white-space: nowrap; color: var(--t-accent); margin: .1em 0 0 -.03em !important; }
 .pf-hero__text { grid-column: 1 / 7; grid-row: 3; align-self: center; padding-block: 1.25rem 1.75rem; }
@@ -75,8 +76,7 @@ body.home .paulus-header.paulus-header::after { max-width: none !important; marg
 .pf-part--the-witnesses .pf-index__text { margin: 0 !important; }
 
 /* The Charges: the wax is the darkest thing on the page, on the same stone */
-.pf-charges { border-top: 2px solid var(--t-ink); border-bottom: 2px solid var(--t-ink); }
-.pf-charges__in { padding: var(--air) var(--edge); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(1rem, 2vw, 2rem); }
+.pf-charges__in { padding: 0 var(--edge); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(1rem, 2vw, 2rem); }
 .pf-charges .pf-head { grid-column: 1 / -1; color: var(--t-ink); }
 .pf-charges .pf-head__q { font-size: clamp(2.3rem, 5.4vw, 5.2rem); margin-top: 1.5rem; }
 .pf-charges a { color: inherit; }
@@ -175,6 +175,62 @@ body.home .paulus-header.paulus-header::after { max-width: none !important; marg
 .paulus-front .paulus-teaser .paulus-button--outline { background: none; box-shadow: none; color: var(--t-on-accent); padding-inline: .25rem; text-decoration: underline; text-underline-offset: .3em; text-decoration-thickness: 1px; }
 .paulus-front .paulus-teaser :focus-visible { outline: 3px solid var(--t-on-accent); outline-offset: 3px; }
 
+/* No idle ground: every column is filled, and nothing stands beside a void */
+@media (min-width: 961px) {
+	/* Text and portrait each have a column of their own: they cannot meet. */
+	.pf-hero { --portrait: min(.94 * (min(100svh - 6.75rem, 780px) - var(--w) / 10.5 - 3.5rem), .42 * var(--w)); --rest: calc(var(--w) - var(--portrait) - 2rem); grid-template-columns: minmax(0, 1fr) var(--portrait); }
+	.pf-hero__text { grid-column: 1; padding-block: .75rem 1.25rem; }
+	.pf-hero__figure { grid-column: 2; }
+	.pf-hero__subheading { font-size: clamp(1.45rem, min(var(--rest) / 19.6, 5.4svh), 2.75rem); line-height: 1.1; max-width: none; }
+	.pf-hero__author { font-size: clamp(1.2rem, 1.9vw, 1.7rem); }
+	.pf-hero__lede { font-size: clamp(1.15rem, min(1.6vw, 2.9svh), 1.45rem); max-width: 60ch; }
+	.pf-hero__figure { margin-top: .25rem; }
+
+	.pf-part--the-man .pf-head__q { margin-top: .75rem; white-space: nowrap; font-size: calc(var(--w) / 8.9); }
+	.pf-part--the-man .pf-part__scene { grid-column: 1 / -1; position: static; max-width: none; margin-top: 1rem; font-size: clamp(1.05rem, 1.52vw, 1.3rem); text-wrap: pretty; }
+	.pf-part--the-man .pf-index { grid-column: 1 / -1; margin-top: 1.5rem; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, auto); grid-auto-flow: column; column-gap: clamp(1.5rem, 3vw, 3rem); }
+	.pf-part--the-man .pf-index__row { grid-template-columns: 6.5rem minmax(0, 1fr); column-gap: 1rem; align-content: start; padding-block: 1rem; }
+
+	.pf-charges .pf-head__q { margin-top: .75rem; font-size: calc(var(--w) / 14.8); white-space: nowrap; }
+	.pf-charges__intro { margin-block: 1rem 1.25rem; align-items: center; }
+	.pf-charges__intro > p { max-width: none; font-size: 1.1rem; }
+	.pf-charges__intro > .pf-charges__how { max-width: none; }
+	.pf-tabs { align-self: stretch; display: grid; grid-auto-rows: 1fr; border-bottom: 1px solid color-mix(in srgb, var(--t-ink) 45%, transparent); }
+	.pf-tabs li { display: grid; }
+	.pf-tab { align-content: center; padding-block: .5rem; }
+	.pf-tab__n { font-size: 1.7rem; }
+	.pf-tab__t { font-size: clamp(1.15rem, 1.6vw, 1.45rem); }
+	.pf-leaf__page { min-height: min(34vw, 28rem); padding-block: 1.5rem; }
+	.pf-leaf__page blockquote { font-size: clamp(1.3rem, 2.65vw, 2.45rem); line-height: 1.24; }
+	.pf-leaf__foot { margin-top: 1.25rem; align-items: center; }
+	.pf-charges__first { grid-row: 4; align-self: center; margin-top: 1rem !important; }
+	.pf-charges__tally { margin-top: 1rem !important; }
+
+	.pf-part--the-witnesses .pf-head__q { margin-top: .75rem; max-width: none; white-space: nowrap; font-size: calc(var(--w) / 13.9); }
+	.pf-part--the-witnesses .pf-part__scene { margin: 1rem 0 1.5rem !important; max-width: none; }
+	.pf-part--the-witnesses .pf-index__row { padding-block: .9rem; align-items: center; }
+	.pf-part--the-witnesses .pf-index__title { font-size: clamp(1.5rem, 2.55vw, 2.3rem); }
+
+	.paulus-front .paulus-answers { row-gap: 1.25rem; }
+	.paulus-front .paulus-answers .paulus-part__head { grid-column: 1 / -1; grid-row: auto; padding-top: 1rem; }
+	.paulus-front .paulus-answers .paulus-part__title { white-space: nowrap; font-size: calc(var(--w) / 19.4); }
+	.paulus-front .paulus-answers .paulus-part__description { margin: .75rem 0 0; max-width: none; hyphens: manual; }
+	.paulus-front .paulus-faq { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(1.5rem, 3vw, 3rem); align-items: start; border-bottom: 0; }
+	.paulus-front .paulus-faq__item:nth-child(2) { border-top: 2px solid var(--t-ink); }
+	.paulus-front .paulus-faq__question { padding-block: 1rem; font-size: clamp(1.1rem, 1.5vw, 1.3rem); }
+	.paulus-front .paulus-answers__more { grid-column: 1 / -1; margin: 0; }
+	.paulus-front .paulus-dilemma { margin-top: 1.5rem !important; align-items: center; }
+	.paulus-front .paulus-dilemma__title { grid-row: 1 / 3; }
+	.paulus-front .paulus-dilemma__text { max-width: none; }
+	.paulus-front .paulus-dilemma__more { margin-top: .25rem; }
+
+	.paulus-front .paulus-teaser { padding-block: clamp(2rem, 3.5vw, 3rem); }
+	.paulus-front .paulus-teaser__cover { grid-column: 1 / 5; max-width: 360px; }
+	.paulus-front .paulus-teaser__body { grid-column: 5 / -1; }
+	.paulus-front .paulus-teaser__title { font-size: clamp(2.3rem, 6vw, 5.6rem); }
+	.paulus-front .paulus-teaser__text { max-width: none; font-size: 1.3rem; }
+}
+
 /* The phone: its own page. The name and the way in first, the man below the
    fold; the leaf runs to both edges with its six numerals under the thumb. */
 @media (max-width: 960px) {
@@ -182,15 +238,19 @@ body.home .paulus-header.paulus-header::after { max-width: none !important; marg
 	.pf-hero .pf-hero__run { padding-top: .9rem; }
 	.pf-hero__heading { font-size: min(16.6vw, 9.4rem); line-height: .9; white-space: normal; max-width: 6em; text-wrap: balance; }
 	.pf-hero__text { padding-block: .9rem 0; }
-	.pf-hero__actions { margin-top: 1rem !important; }
-	.pf-hero__figure { min-height: 0; margin: 1.5rem auto 0; max-width: 560px; }
+	.pf-hero__actions { margin-top: 1rem !important; column-gap: 1.1rem; }
+	.pf-hero__actions .paulus-button { font-size: 1rem; padding: 1rem 1.2rem; }
+	.pf-part .pf-head__q, .pf-charges .pf-head__q { margin-top: .9rem; }
+	.pf-part .pf-part__scene { margin: 1rem 0 1.25rem !important; }
+	.pf-charges__intro { margin-block: 1rem 1.25rem; }
+	.pf-hero__figure { min-height: 0; margin: .75rem auto 0; max-width: 560px; }
 	.pf-hero__figure img { position: static; height: auto; }
 	.pf-part--the-man { display: block; }
-	.pf-part--the-man .pf-head__q { font-size: 17vw; }
+	.pf-part--the-man .pf-head__q { font-size: 14.2vw; }
 	.pf-part--the-man .pf-part__scene { max-width: none; position: static; }
-	.pf-index__row { display: block; }
+	.pf-index__row { display: block; padding-block: .9rem; }
 	.pf-index__label { padding: 0; }
-	.pf-part--the-witnesses .pf-head__q { font-size: 12.5vw; }
+	.pf-part--the-witnesses .pf-head__q { font-size: 10.6vw; }
 	.pf-part--the-witnesses .pf-index__row { display: block; }
 	.pf-part--the-witnesses .pf-index__title { font-size: clamp(1.7rem, 7.6vw, 3rem); }
 	.pf-part--the-witnesses .pf-index__text { margin-top: .5rem !important; }
@@ -199,7 +259,7 @@ body.home .paulus-header.paulus-header::after { max-width: none !important; marg
 	.pf-tabs { align-self: stretch; }
 	.pf-charges__first { align-self: flex-start; order: 1; margin-top: .5rem !important; }
 	.pf-charges__tally { order: 2; margin-top: .5rem !important; }
-	.pf-charges .pf-head__q { font-size: 11.8vw; }
+	.pf-charges .pf-head__q { font-size: 9.3vw; }
 	.pf-charges__intro > p + p { margin-top: 1rem; }
 	.pf-leaf__count { display: block; font-family: var(--t-body); font-size: 1.05rem; color: var(--t-muted); }
 	.pf-tabs { display: grid; grid-template-columns: repeat(6, 1fr); position: relative; z-index: 1; }
@@ -209,7 +269,7 @@ body.home .paulus-header.paulus-header::after { max-width: none !important; marg
 	.pf-tab[aria-selected="true"] { border: 0; padding: 0; background: var(--wax); color: var(--wax-ink) !important; }
 	.pf-tab.is-read[aria-selected="true"] .pf-tab__n { color: var(--wax-ink); }
 	.pf-leaves { align-self: stretch; margin-inline: -1.25rem; }
-	.pf-leaf__page { min-height: 25rem; padding: 1.5rem 1.1rem; }
+	.pf-leaf__page { min-height: 20rem; padding: 1.5rem 1.1rem; }
 	.pf-leaf__page blockquote { font-size: clamp(1.2rem, 5.5vw, 2.1rem); }
 	.pf-leaf__foot { display: block; padding-inline: 1.25rem; margin-top: 1.25rem; }
 	.pf-leaf__text { margin-top: .5rem !important; }
@@ -222,7 +282,13 @@ body.home .paulus-header.paulus-header::after { max-width: none !important; marg
 	.paulus-front .paulus-teaser__actions { display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: center; }
 	.paulus-front .paulus-teaser__buttons { justify-content: flex-start; column-gap: 1.5rem; }
 	.paulus-front .paulus-teaser__price { align-items: flex-start; }
-	.paulus-front .paulus-teaser__cover { max-width: 62vw; margin-bottom: 2.25rem; }
+	.paulus-front .paulus-teaser { padding-block: 2rem; display: flow-root; }
+	.paulus-front .paulus-teaser__cover { float: left; width: 42%; max-width: 300px; margin: 0 1.1rem .75rem 0; }
+	.paulus-front .paulus-teaser__body { display: block; width: auto; }
+	.paulus-front .paulus-teaser__title { font-size: clamp(1.35rem, 6.1vw, 3rem); line-height: 1.05; }
+	.paulus-front .paulus-teaser__subtitle { font-size: 1.1rem; line-height: 1.3; }
+	.paulus-front .paulus-teaser__text { clear: left; }
+	.paulus-front .paulus-teaser__actions { margin-top: 1.25rem; }
 }
 @media (max-width: 380px) { .pf-hero__lede { font-size: 1.06rem; margin-top: .6rem !important; } }
 @media (max-width: 600px) { .pf-hero__run .pf-head__greek { display: none; } }

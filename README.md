@@ -110,7 +110,7 @@ Color schemes are pure CSS: the active scheme is written as a body class, and `s
 
 ## The front page as a story
 
-The front page reads as one case, top to bottom, the order a hearing runs in, and is made of what a reader of first-century Jerusalem would know: red letters cut in limestone, with points between the words, like the warning stones of the Temple; a charge read from wax tablets; and a list of witnesses sealed in the groove of a deed. Its headings are in Cinzel alone, the alphabet of the stonecutters. The Man and The Witnesses open with the question they answer and the scene that raises it (`question` and `scene` in `paulus_front_story()`, `inc/structure.php`), under a line with the section's Greek inscription. Its shortcodes are in `inc/front-page.php`, its styles in `assets/css/front.css`, loaded there alone.
+The front page reads as one case, top to bottom, the order a hearing runs in, and is made of what a reader of first-century Jerusalem would know: red letters cut in limestone, with points between the words, like the warning stones of the Temple; a charge read from wax tablets; and a list of witnesses sealed in the groove of a deed. Its headings are in Cinzel alone, the alphabet of the stonecutters. The Man and The Witnesses open with the question they answer and the bridging line (`question` and `bridge` in `paulus_front_story()`, `inc/structure.php`), under a line with the section's Greek inscription. Its shortcodes are in `inc/front-page.php`, its styles in `assets/css/front.css`, loaded there alone.
 
 The Charges are six wax tablets, one to a count. On each the words of Paul stand in the wax and the words of ʿĪsā ibn Maryam are cut in the wood beneath, where a message could be hidden (Herodotus, *Histories* 7.239). The reader scrapes the wax off with a mouse, a pen, a finger or the button (`assets/js/tablets.js`, no dependencies). The pairs are in `paulus_tablet_pairs()`. Both texts are always in the page: screen readers read them, and without script or in forced colours they are printed one under the other.
 
@@ -131,7 +131,7 @@ The three sections follow their reading order on the site (`paulus_order`: the m
 | Shortcode | Output |
 | --- | --- |
 | `[paulus_hero]` | Front-page hero: the heading across the page, kicker with the author's name (from the Book tab), subheading, lede, one button and the link to the book, and the portrait cutout hung from the heading's last line |
-| `[paulus_front_part part="the-man"]` | The Man or The Witnesses on the front page: name and Greek inscription, question, scene, and one entry for each article or series |
+| `[paulus_front_part part="the-man"]` | The Man or The Witnesses on the front page: name and Greek inscription, question, bridging line, and one entry for each article or series |
 | `[paulus_tablets]` | The Charges on the front page: six wax tablets to scrape, with a link to each count, "The measure" and The Verdict |
 | `[paulus_setup_prompt]` | Install prompt on the front page, administrators only, until content exists |
 | `[paulus_parts]` | Sections with their articles; `part="the-charges"` for one, `part="current"` on section pages; `style="cards"`, `"counts"`, `"text"` or `"list"`. Overview pages show one card per series |
