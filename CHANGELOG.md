@@ -4,7 +4,7 @@ All notable changes to this theme are documented here. The format follows [Keep 
 
 ## [2.78.0] - 2027-01-02
 
-The front page is rebuilt from what a reader of first-century Roman Judaea would know: letters cut in limestone, wax tablets and a sealed list of witnesses. `content_version` stays at 2.77.161, since no shipped text changes.
+The front page is rebuilt from what a reader of first-century Roman Judaea would know: letters cut in limestone, wax tablets and a sealed list of witnesses. `content_version` stays at 2.77.161, since no article or page changes.
 
 ### Added
 - `[paulus_tablets]`: The Charges as six wax tablets, one to a count, with the words of Paul in the wax and the words of ʿĪsā ibn Maryam cut in the wood beneath. The wax comes off under a mouse, a pen, a finger or the button, and the tablet then leads to the count. The counts are tabs with arrow keys; without script, and in forced colours, both texts are printed; with reduced motion the button works at once. `assets/js/tablets.js`, loaded on the front page alone.
@@ -18,7 +18,10 @@ The front page is rebuilt from what a reader of first-century Roman Judaea would
 - Under every colour scheme but Ochre the front page keeps the scheme's own ground, which the ornament layer painted ochre.
 - The Charges and the answers keep the rosette under the heading, the counts on bronze coins under wave borders, and the oil-lamp flame on each question. The counts stand in an open list beside the tablet, not on cards; the questions stand in two columns on a wide screen.
 - The buttons on the front page take the theme's own corner radius, as the header's do, and the tablet's wooden frame has slightly worn corners.
-- The introduction the theme ships for the hero is the owner's own wording. A saved introduction is left alone.
+- The hero's default introduction is the owner's own wording: "Saul of Tarsus hunted the followers of the Messiah, then claimed to speak for him." It replaces the one that began with the men who stoned Stephen. An introduction saved under Theme Options, Front page is left alone.
+- The hero's text and the portrait have a column each on a wide screen, and the text is sized to fill the height beside the portrait.
+- Less empty space through the page: The Man stands in two columns, and every title fills its line.
+- `README.md` lists the three shortcodes, the six tests and the stylesheets and scripts it had left out, and gives the right widths for the menu button (600 to 1023 pixels).
 
 ### Removed
 - The styles of the old hero in `theme.css` and `ornament.css`. `[paulus_story]` and `[paulus_parts]` stay, for templates saved in the Site Editor.

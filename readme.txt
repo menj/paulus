@@ -156,6 +156,7 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 
 = 2.78.0 =
 * A new front page. The six counts are six wax tablets. Scrape off the words of Paul with a finger, a mouse or the button, and read the words of ʿĪsā ibn Maryam in the wood beneath.
+* The coins, rosettes, flames and typefaces of the earlier front page stay, and the page has less empty space.
 
 = 2.77.161 =
 * The Privacy Policy says that the site shows Google advertisements and how to turn off personalised ones.
@@ -648,7 +649,7 @@ Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 == Upgrade Notice ==
 
 = 2.78.0 =
-The front page is rebuilt. If you have edited its template in the Site Editor, reset it to see the new one. No text of the articles changes.
+The front page is rebuilt. If you have edited its template in the Site Editor, reset it to see the new one. The introduction changes only if you never saved your own. No text of the articles changes.
 
 = 2.77.161 =
 The Privacy Policy takes a section on advertisements on the next sync.

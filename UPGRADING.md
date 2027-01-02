@@ -45,13 +45,14 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 | --- | --- | --- |
 | Single | 2.26.5 | `[paulus_series_nav]` removed from below the text |
 | 404 | 2.32.0 | Heading and first paragraph replaced by `[paulus_404_quip]` and a plain paragraph |
-| Front page | 2.77.7 | Sections reordered as a story (the man, the charges, the witnesses, answers, the Islamic dilemma, the book), each wrapped in `[paulus_story section="…" step="…"]`, which now prints the section wrapper the block groups used to |
+| Front page | 2.78.0 | `[paulus_front_part part="the-man"]`, `[paulus_tablets]` and `[paulus_front_part part="the-witnesses"]` take the place of the three sections wrapped in `[paulus_story]` (2.77.7); the answers, the Islamic dilemma and the book follow without a wrapper, and the main group uses the default layout |
 
 ## Notes by version
 
 ### 2.77.161 to 2.78.0
 
-- Upload the whole theme folder. `content_version` stays at 2.77.161, so no sync runs and no text changes.
+- Upload the whole theme folder. `content_version` stays at 2.77.161, so no sync runs and no article or page changes.
+- The hero's introduction changes only if the one in Theme Options, Front page was never saved.
 - The front page is new. A front-page template saved in the Site Editor keeps the old sections under the new hero: reset it under Appearance, Editor, Templates, Front Page.
 - Clear every page cache, since the front page loads a new stylesheet and script.
 - Custom CSS aimed at `.paulus-hero` no longer matches; the hero's classes begin `.pf-hero`.
@@ -927,7 +928,9 @@ Everything below is a plan, open to change. Each item says why it is here. An it
 - Finish the move to the ESV. Articles written before 1 November 2026 still quote the King James Version beneath the Greek, and the Sources page says so. Each moves across whole, picture captions included, so no article mixes two translations. The largest are left for last: *ʿĪsā in his own words*, *The prayer ʿĪsā taught*, *Original sin*, *The Greek body and the Jewish bed* and *Justification by faith*.
 - Key takeaways for the shipped articles. The box shows only an article's own points, and none of the 56 articles in `content/manifest.json` has any yet; a `takeaways` field in the manifest, synced like the excerpt, would fill them (with `prior_hashes` and a new `content_version`).
 - Keep the `.htaccess` blocks on a network. `paulus_sec_remove_htaccess()` takes them out on any theme switch, while the error pages already stay for a site that still runs Paulus.
-- Run the tests on every push, on PHP 8.4. The repository has twenty-three test files and no CI workflow, and the 8.4 requirement has been checked by search and by PHP 8.3 only.
+- Run the tests on every push. The repository has thirty-six test files and no CI workflow. They were last run on PHP 8.3, so the 8.4 requirement has been checked by search alone.
+- Make the header and footer easy to read in the dark schemes while the Ornament switch is on. The limestone stays light there and the lettering is light too. The 2.78.0 checks found this; it is older than that version.
+- Load the Wikipedia card script only where a page has a card. It is 271 KB and the largest file on the front page, which has no card.
 - Test the renamed modules on the live site. The forms module (`inc/forms/`) was renamed throughout in 2.77.67 and checked only by tests outside WordPress: submit each form, open the Contact menu, and check the Citations, End mark and Hreflang screens.
 - Update the forms module by hand. `inc/forms/` receives no security fixes from anywhere; compare it with each release of the plugin it came from.
 - Confirm the plugin file names for Unlist Posts & Pages and Pretty Search Permalinks against a live site, so `inc/plugin-retire.php` switches them off.

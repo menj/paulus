@@ -90,8 +90,8 @@ Defaults live in `paulus_defaults()` in `inc/defaults.php`. The fields themselve
 
 ```
 paulus/
-  assets/css/     theme.css, schemes.css, ornament.css, fonts.css, print.css, admin.css, article.css (the article page's additions), pullquote.css (the pullquote; its tablet form is in ornament.css), pen.css (pen marks)
-  assets/js/      admin.js, lightbox-init.js (editor images into the lightbox), reader.js (section marking in the article rail), print.js (Print and Save as PDF), pen.js (pen marks), vendor/html2pdf.bundle.min.js (0.14.0, MIT; the unminified bundle and the licence files sit beside it)
+  assets/css/     theme.css, schemes.css, ornament.css, fonts.css, print.css, admin.css, article.css (the article page's additions), pullquote.css (the pullquote; its tablet form is in ornament.css), pen.css (pen marks), front.css (the front page, loaded there alone), mobile-first.css (small-screen corrections, after theme.css), lead-list.css (the head of the Journal), justify.css, login.css, security.css, error-page.css, and one sheet for each built-in module under its name (`paulus-cite-*`, `paulus-consent`, `paulus-mark-*`, `paulus-wiki-card*` and the rest)
+  assets/js/      admin.js, lightbox-init.js (editor images into the lightbox), reader.js (section marking in the article rail), print.js (Print and Save as PDF), pen.js (pen marks), tablets.js (the wax tablets, front page alone), lead-list.js and lead-list-enter.js (the head of the Journal), login.js, security.js, the scripts of the built-in modules under their names, vendor/html2pdf.bundle.min.js (0.14.0, MIT; the unminified bundle and the licence files sit beside it)
   assets/fonts/   WOFF2 fonts (Cinzel, Dubidam and Dubidam Arabic, Sabon Next LT, EB Garamond, Special Elite, Arslan Wessam, KFGQPC HAFS Uthmanic Script)
   assets/icons/   share marks from the Minimalist Social Icons pack (facebook, x, whatsapp, telegram), the theme's email, print and search marks, a Save as PDF mark (a page with a folded corner and a download arrow, drawn in the text colour like the rest), and social/ with the full pack (45 platforms) for the footer
   assets/images/  cover, publisher logo, author portrait, seven illustrations and their variants, site icon
@@ -101,9 +101,9 @@ paulus/
   dropins/        the maintenance, database-error and PHP-error pages, copied into wp-content (see Error pages)
   UPGRADING.md    what each update changes on a live site, and what it leaves to you
   content/        manifest.json, images.json (image titles, alt text and figure credits), articles/ (the texts the installer writes); all JSON, read and never executed
-  inc/            defaults, options-fields and options-render, shortcodes, structure, importer, dev-files (the development files clean-up), redirects (every 301, through Rank Math's Redirections only), seo, schema-deep (structured data), figures (church photographs and their credits), media, journal, lead-list (the featured block at the head of the Journal), justify (justified text), contextual-links (in-text links to approved sites, set under Appearance, Contextual Links), quran-text (re-encodes Quranic verses for the Uthmanic face as they render), cite (citation boxes and exports, files in `inc/cite/`), abstract-box (the abstract box, files in `inc/abstract-box/`), read-more (the Journal fold, files in `inc/read-more/`), mark (the end mark, files in `inc/mark/`), hreflang (hreflang tags, files in `inc/hreflang/`), forms (the form editor and mail, files in `inc/forms/`), consent (the consent API, files in `inc/consent/`), wiki-card (Wikipedia cards, files in `inc/wiki-card/`), tags (the six lowercase tags of each item, tied to the glossary, `content/tags.json`), plugin-retire (switches off a plugin the theme has taken over), dashboard, bible-links (Bible references link to The Bible Exposed), links (contextual links in the text), unlist, search-permalinks, hide-login, login, dropins (error pages), honorific (calligraphy after ʿĪsā's name), search (header search, results), article (dates, Key takeaways, the mid-article next step, the study questions' FAQPage), hardening (the user list hidden from visitors)
+  inc/            defaults, options-fields and options-render, shortcodes, front-page (the front page's sections and the six pairs of texts), structure, importer, dev-files (the development files clean-up), redirects (every 301, through Rank Math's Redirections only), seo, schema-deep (structured data), figures (church photographs and their credits), media, journal, lead-list (the featured block at the head of the Journal), justify (justified text), contextual-links (in-text links to approved sites, set under Appearance, Contextual Links), quran-text (re-encodes Quranic verses for the Uthmanic face as they render), cite (citation boxes and exports, files in `inc/cite/`), abstract-box (the abstract box, files in `inc/abstract-box/`), read-more (the Journal fold, files in `inc/read-more/`), mark (the end mark, files in `inc/mark/`), hreflang (hreflang tags, files in `inc/hreflang/`), forms (the form editor and mail, files in `inc/forms/`), consent (the consent API, files in `inc/consent/`), wiki-card (Wikipedia cards, files in `inc/wiki-card/`), tags (the six lowercase tags of each item, tied to the glossary, `content/tags.json`), plugin-retire (switches off a plugin the theme has taken over), dashboard, bible-links (Bible references link to The Bible Exposed), links (contextual links in the text), unlist, search-permalinks, hide-login, login, dropins (error pages), honorific (calligraphy after ʿĪsā's name), search (header search, results), article (dates, Key takeaways, the mid-article next step, the study questions' FAQPage), hardening (the user list hidden from visitors)
   parts/          header, footer
-  templates/      front-page, single, page, category, page-book, search, 404
+  templates/      front-page, single, page, category, page-book, search, 404, and the Journal's archive-paulus_journal and single-paulus_journal
 ```
 
 Color schemes are pure CSS: the active scheme is written as a body class, and `schemes.css` remaps the theme.json preset variables. No inline CSS or JavaScript is emitted.
@@ -112,7 +112,11 @@ Color schemes are pure CSS: the active scheme is written as a body class, and `s
 
 The front page reads as one case, top to bottom, the order a hearing runs in, and is made of what a reader of first-century Jerusalem would know: red letters cut in limestone, with points between the words, like the warning stones of the Temple; a charge read from wax tablets; and a list of witnesses sealed in the groove of a deed. Its red titles are in Cinzel, the alphabet of the stonecutters, and the headings under them in the theme's display face, as on the rest of the site. The Man and The Witnesses open with the question they answer and the bridging line (`question` and `bridge` in `paulus_front_story()`, `inc/structure.php`), under a line with the section's Greek inscription. Its shortcodes are in `inc/front-page.php`, its styles in `assets/css/front.css`, loaded there alone.
 
-The Charges keep the look they have had since the ornament came in: the heading over its rosette, and the six counts struck on bronze coins under wave borders, in an open list and not on cards. The list turns six wax tablets, one to a count. On each the words of Paul stand in the wax and the words of ʿĪsā ibn Maryam are cut in the wood beneath, where a message could be hidden (Herodotus, *Histories* 7.239). The reader scrapes the wax off with a mouse, a pen, a finger or the button (`assets/js/tablets.js`, no dependencies). The pairs are in `paulus_tablet_pairs()`. Both texts are always in the page: screen readers read them, and without script or in forced colours they are printed one under the other.
+On a wide screen the hero gives its text and the portrait a column each, so they cannot meet. The text starts under the title and takes its size from the portrait's height (`--tall` and `--rest` in `front.css`). Every title is sized to its line from the width of the grid (`--w`).
+
+Buttons take the theme's corner radius (`--t-radius`, 6 pixels), as the header's do, and the tablet's frame has the same. Titles, rules, borders and the book's field keep square corners, as cut stone does.
+
+The Charges keep the look they have had since the ornament came in: the heading over its rosette, and the six counts struck on bronze coins under wave borders, in an open list beside the tablet. Each coin turns up one of six wax tablets. On each the words of Paul stand in the wax and the words of ʿĪsā ibn Maryam are cut in the wood beneath, where a message could be hidden (Herodotus, *Histories* 7.239). The reader scrapes the wax off with a mouse, a pen, a finger or the button (`assets/js/tablets.js`, no dependencies). The pairs are in `paulus_tablet_pairs()`. Both texts are always in the page: screen readers read them, and without script or in forced colours they are printed one under the other.
 
 | Step | Section | Its job in the story |
 | --- | --- | --- |
@@ -130,12 +134,15 @@ The three sections follow their reading order on the site (`paulus_order`: the m
 
 | Shortcode | Output |
 | --- | --- |
-| `[paulus_hero]` | Front-page hero: the heading across the page, kicker with the author's name (from the Book tab), subheading, lede, one button and the link to the book, and the portrait cutout hung from the heading's last line |
+| `[paulus_hero]` | Front-page hero: kicker and the site's Greek on one line, the heading across the page, subheading, the author's name (from the Book tab), introduction, one button and the link to the book, with the portrait cutout beside them |
 | `[paulus_front_part part="the-man"]` | The Man or The Witnesses on the front page: name and Greek inscription, question, bridging line, and one entry for each article or series |
 | `[paulus_tablets]` | The Charges on the front page: the heading with its rosette, the six counts on coins, and six wax tablets to scrape, with a link to each count, "The measure" and The Verdict |
 | `[paulus_setup_prompt]` | Install prompt on the front page, administrators only, until content exists |
 | `[paulus_parts]` | Sections with their articles; `part="the-charges"` for one, `part="current"` on section pages; `style="cards"`, `"counts"`, `"text"` or `"list"`. Overview pages show one card per series |
-| `[paulus_answers_teaser count="6"]` | FAQ accordion of the first questions from the Answers page |
+| `[paulus_answers_teaser count="6"]` | FAQ accordion of the first questions from the Answers page; on the front page it stands in two columns on a wide screen |
+| `[paulus_dilemma_teaser]` | The Islamic dilemma on the front page: the title, one line and a link to the page. Prints nothing while the page is missing or unpublished |
+| `[paulus_journal_list]` | The Journal page: the featured block, then the entries of the current view with date, title and excerpt, the page numbers, the index of months and the feed |
+| `[paulus_journal_nav]` | Under a Journal entry: the newer and older entries, which the arrow keys also follow, and the way back to the Journal |
 | `[paulus_story step="…"]…[/paulus_story]` | A step of the front page's story: a label and one bridging line from `paulus_front_story()`, then the enclosed section. Prints nothing when the section prints nothing, and the section alone for an unknown step. With `section="default"` or `section="charges"` it also prints the front-page section wrapper (`.paulus-front__section`, with the `--charges` modifier), so an empty section leaves no blank band |
 | `[paulus_pen style="underline"]words[/paulus_pen]` | The words with a pen mark: `underline`, `circle`, `highlight` or `bracket` (beside the whole paragraph). The words are plain while the Pen marks switch is off |
 | `[paulus_page_hero]` | Title panel for articles, pages and section pages; on articles the byline sets the author's name alone in Cinzel capitals as a signature, with the reading time in the label face beside it and, on a line below, the date it was published and the date it was updated when that is a later day, then "Last reviewed" when the article has a review date (`paulus_article_dates_html()`). The panel is a region named by its title, so its content sits inside a landmark. It carries the share links (Facebook, X, WhatsApp, Telegram, email, plain links; marks from the Minimalist Social Icons pack, inlined by `paulus_icon()`, which accepts only plain slugs as icon names and never passes them through `sanitize_file_name()`, since that rewrites a name such as "pdf" to "unnamed-file.pdf") |
@@ -185,11 +192,11 @@ Checked at 1440, 1240, 1024, 861, 768 and 390 pixels on seventeen page types: no
 | Width | Layout |
 | --- | --- |
 | 1240px and above | Side rail beside article text |
-| 961px and above | Front-page hero sized to the screen's height as well as its width, so its button is on the first screen (checked from 961×700 to 1920×1080); the tablet stands beside the list of counts |
+| 961px and above | Front-page hero sized to the screen's height as well as its width, so its button is on the first screen (checked at nine sizes from 360×640 to 1920×1080; a window about 600 pixels high can leave it just below); the coins stand beside the tablet |
 | 960px and below | Front page in one column: title in two lines, claim and button before the portrait; the counts are a row of six coins over a tablet that runs to both edges |
 | 861px and above | Title panel in two columns, image under the arch, minimum 560px tall; colonnade hairlines between listing and footer columns; footnotes in two columns; sources in two columns |
-| 681 to 860px | Full header menu; title panel stacks, image in a 16:9 frame; book panel in two columns down to 701px |
-| 600 to 680px | Menu button replaces the header menu |
+| 681 to 860px | Title panel stacks, image in a 16:9 frame; book panel in two columns down to 701px |
+| 600 to 1023px | Menu button replaces the header menu, by the theme's own rules; below 600px WordPress does the same |
 | 561 to 700px | Book panel stacks; cards in two columns |
 | 560px and below | Single column throughout; opening paragraph set ragged with a smaller drop cap; series list stacks |
 
@@ -300,7 +307,7 @@ Eighty-five figures (churches, paintings, statues, manuscripts, inscriptions, si
 
 Every place that names one of them draws on the register: the title-panel inscription on the page itself (the book page's in its book panel), the front-page section headings and answers block, and, as a swap that replaces the English at once on hover or focus, the header wordmark (the Site Title block marked `paulus-site-title`, through `paulus_site_title_greek()`; the footer's wordmark is left in English), the header menu and the Journal canton, the footer's The case and Reference columns and bar, the breadcrumbs, and the Sitemap (whose section rows also carry their inscriptions). The swap is one mechanism, `paulus_greek_label()` and `paulus_greekswap()`: the English and the Greek share one cell, so nothing shifts; the tooltip gives the Greek, sense and verse (`paulus_greek_title()`); screen readers hear the English. A link is keyed to the section or page it points to (`paulus_greek_urls()` for the breadcrumbs, the link's target in the menu), so a renamed label keeps its Greek. Change a form in the register and it changes everywhere.
 
-The buttons carry the swap too: Read the charges ΚΑΤΗΓΟΡΙΑ and About the book ΒΙΒΛΙΟΝ (the words of the section and page they open), and Order the book ΑΓΟΡΑΣΑΤΕ. The search form carries two different words: its field's label, ΕΡΑΥΝΑΤΕ ("search", John 5:39, "Search the scriptures"), and its button's rollover, ΖΗΤΕΙΤΕ ("seek", Matthew 7:7).
+The buttons carry the swap too: Read the charges ΚΑΤΗΓΟΡΙΑ and About the book ΒΙΒΛΙΟΝ (the words of the section and page they open), and Order the book ΑΓΟΡΑΣΑΤΕ. They hold on the front page as elsewhere, by mouse and by keyboard; the section names there print their Greek at the other end of the same line. The search form carries two different words: its field's label, ΕΡΑΥΝΑΤΕ ("search", John 5:39, "Search the scriptures"), and its button's rollover, ΖΗΤΕΙΤΕ ("seek", Matthew 7:7).
 
 ## Bible links
 
@@ -386,6 +393,12 @@ php tests/unfinished-notes-test.php
 php tests/lead-list-test.php
 php tests/script-lang-test.php
 php tests/supersede-test.php
+php tests/abstract-box-test.php
+php tests/bible-links-test.php
+php tests/dev-files-test.php
+php tests/quran-translation-test.php
+php tests/read-more-test.php
+php tests/redirects-test.php
 php bin/build-error-pages.php --check
 ```
 
@@ -402,7 +415,7 @@ To release: bump the version in `style.css`, `readme.txt` (Stable tag and change
 | `paulus_bible_links_enabled` | Bible reference links on a given post |
 | `pau_cl_post_types` | The post types that get contextual links (`post`) |
 | `wps_hide_login_signup_enable` | Return false to let `wp-signup.php` and `wp-activate.php` through the private login address (the name the plugin used) |
-| `paulus_cite_*`, `paulus_form_*`, `paulus_consent_*`, `paulus_mark_*`, `paulus_wiki_card_*`, `paulus_hreflang_*` | The hooks of the built-in modules, each under the module's prefix; `grep -rn "apply_filters( 'paulus_form_" inc/forms` lists a module's own |
+| `paulus_cite_*`, `paulus_form_*`, `paulus_consent_*`, `paulus_mark_*`, `paulus_wiki_card_*`, `paulus_hreflang_*`, `paulus_abstract_box_*` | The hooks of the built-in modules, each under the module's prefix; `grep -rn "apply_filters( 'paulus_form_" inc/forms` lists a module's own |
 | `wp_has_consent`, `wp_get_consent_type`, `wp_has_service_consent`, `wp_is_service_denied`, `wp_set_consent_value`, `wp_cookie_expiration`, `wp_consent_api_waitfor_consent_hook` | The consent API's published filters, which keep their names so that other plugins can use them |
 | `paulus_page_contents` | Whether a post or page shows its contents list (given the post ID) |
 | `paulus_image_sitemap` | Whether `/sitemap-images.xml` is served (off anyway with Rank Math or Yoast, or a site hidden from search) |
@@ -726,7 +739,7 @@ The site's Koine Greek, in inscriptions and in the swaps that replace English on
 
 ## Ornament
 
-`assets/css/ornament.css` loads when the Ornament switch is on. It gives the site its first-century Roman Judaea character without touching colors, type or layout: parchment grain on the ground and limestone on the header and footer; Herodian meander bands in place of the plain rules; six-petal ossuary rosettes under section titles and around each article's first letter; the six counts on bronze prutah roundels above wave-scroll borders; article titles on an inscribed tablet with interpunct breadcrumbs; an oil-lamp flame on the FAQ; the footer credit in a tabula ansata; hairline colonnade rules between columns; and, on wide screens, the title-panel illustration under a Roman arch with a stone surround. Everything is drawn in CSS; no image files are involved.
+`assets/css/ornament.css` loads when the Ornament switch is on. It gives the site its first-century Roman Judaea character without touching colors, type or layout: parchment grain on the ground and limestone on the header and footer; Herodian meander bands in place of the plain rules; six-petal ossuary rosettes under section titles and around each article's first letter; the six counts on bronze prutah roundels above wave-scroll borders; article titles on an inscribed tablet with interpunct breadcrumbs; an oil-lamp flame on the FAQ; the footer credit in a tabula ansata; hairline colonnade rules between columns; and, on wide screens, the title-panel illustration under a Roman arch with a stone surround. Everything is drawn in CSS; no image files are involved. The front page sets its own sizes for these in `front.css`, and under every scheme but Ochre it keeps the scheme's own ground.
 
 ## Fonts
 
@@ -734,7 +747,7 @@ All fonts are bundled in `assets/fonts/` as WOFF2 and declared in `assets/css/fo
 
 | Font | Role |
 | --- | --- |
-| Cinzel | Roman inscriptional capitals: site title, kicker, front-page headline, section titles, count numerals, rail numerals |
+| Cinzel | Roman inscriptional capitals: site title, kicker, front-page headline, section titles, the author's name, count numerals, the texts on the wax tablets, rail numerals |
 | Dubidam | Article titles, FAQ questions, buttons, series and footer links |
 | Sabon Next LT | Body text and the menu |
 | EB Garamond | Quotations, footnotes and the book synopsis, plus the ʿ, ʾ and dotted transliteration letters Sabon Next lacks. Each face is three files: `eb-garamond-<face>.woff2` (the characters the site writes and the rest of standard Latin, 62–69 KB), `-greek` (13–17 KB) and `-extra` (everything else the font draws, 39–44 KB), each with its `unicode-range`, so a page downloads only what it uses |
