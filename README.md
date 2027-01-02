@@ -6,8 +6,8 @@ The theme for **Apostle of Doom**, a Twenty Twenty-Five child theme for a site p
 
 | Item | Value |
 | --- | --- |
-| Version | 2.77.159 (`style.css`; `PAULUS_VERSION` reads it) |
-| Content version | 2.77.159 (`content/manifest.json`) |
+| Version | 2.77.160 (`style.css`; `PAULUS_VERSION` reads it) |
+| Content version | 2.77.160 (`content/manifest.json`) |
 | Parent | Twenty Twenty-Five 1.5 or later, which must stay installed |
 | WordPress | 6.7 or later, tested up to 7.0 |
 | PHP | 8.4 or later |
@@ -22,7 +22,7 @@ WordPress 6.7 or later, PHP 8.4 or later, and the Twenty Twenty-Five parent them
 
 ## Installation
 
-1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.159) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
+1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.160) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
 2. Select **Install site content** from the prompt shown on the dashboard and, to administrators, on the front page (the same button is under Appearance, Theme Options, Content). This creates the sections, articles, pages, menus, featured images and site icon, and sets word-based permalinks if they are still plain.
 3. Review the Book and Publisher tabs. The order link points to the book's page at Langgam Fikir by default; clear it and the button emails the publisher instead.
 4. On later updates, upload the new zip and open any page as an administrator; the structure brings itself up to date. Read UPGRADING.md first: it lists what an update changes on a live site and what it leaves to you.
@@ -218,7 +218,7 @@ The theme covers the on-page basics itself and gives way to Yoast, Rank Math, Al
 - Titles: every page is titled "<page title> | Apostle of Doom" in at most 50 characters (`PAULUS_TITLE_MAX`), leaving 32 for the page's own part. Each article, page and section ships with a short search title (`seo_title` in the manifest, `_paulus_seo_title` on posts, `paulus_seo_title` term meta on sections); where none is set the page title is cut at a word boundary. Search results read "Search: <terms>", the 404 page "Page not found".
 - Meta descriptions: every article, page and section ships with one of 120 to 130 characters, specific to the page and closing on a quiet invitation to read on. Output is capped at 130 (`PAULUS_META_MAX`) however a description was entered. Edit both fields in the "Search title and description" box in the editor sidebar; the front page's are under Theme Options, Front page. On sync, a shipped title or description is written only where the field is empty or still holds a value the theme shipped earlier (`prior_meta` in the manifest).
 - With Rank Math or Yoast active, the theme supplies its title and description to the plugin through the plugin's own filters, including the Open Graph and X tags, so the format holds on every page. A title or description typed into Rank Math's own box for a post, page or section is kept.
-- Rank Math counts as active only once its front end runs: until its setup wizard is completed or skipped it prints nothing, and the theme covers the page meanwhile. Under Rank Math the theme's robots choices (unlisted posts, date archives) go through `rank_math/frontend/robots`, since Rank Math removes WordPress's `wp_robots` filters; unlisted posts leave its sitemap (`rank_math/sitemap/posts_to_exclude`); its author sitemap lists no one, the author archive being a redirect; and its author node, named after the WordPress user, is recognised by its address and given the author's page as `url`. Tested against Rank Math 1.0.279.
+- Rank Math counts as active only once its front end runs: until its setup wizard is completed or skipped it prints nothing, and the theme covers the page meanwhile. Under Rank Math the theme's robots choices (unlisted posts, date archives) go through `rank_math/frontend/robots`, since Rank Math removes WordPress's `wp_robots` filters; unlisted posts leave its sitemap (`rank_math/sitemap/posts_to_exclude`); its author sitemap lists no one, the author archive being a redirect; the Journal is put in its sitemap once (`paulus_journal_sitemap_on()`, recorded in the option `paulus_journal_sitemap`), and each Journal year and month keeps its own canonical (`paulus_journal_canonical()`); and its author node, named after the WordPress user, is recognised by its address and given the author's page as `url`. Tested against Rank Math 1.0.279.
 - Open Graph and Twitter card tags on every page, with the article's illustration or the portrait.
 - Canonical links on the front page, on archives (a section, the Journal, a tag or a date) and on search results, which WordPress core covers only for single posts and pages. The second and later pages of an archive carry a title and a description of their own ("The man: Paul of Tarsus, page 2"; "Page 2. Who was ..."), so no two pages share them.
 - One author, so no author archive: `/author/<name>/` goes to the author's page (else the front page) with a permanent redirect, and the users are left out of the XML sitemap. The date archives of articles ask not to be indexed; the Journal's month and year pages, with descriptions of their own, are not date archives and stay indexed.
@@ -362,6 +362,7 @@ php tests/schema-graph-test.php
 php tests/search-rewrite-test.php
 php tests/security-detector-test.php
 php tests/unlist-test.php
+php tests/journal-seo-test.php
 php tests/justify-test.php
 php tests/cite-test.php
 php tests/mark-test.php

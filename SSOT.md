@@ -1,6 +1,6 @@
 # Paulus: single source of truth
 
-Version 2.77.159. This file holds the fixed facts of the theme and the rules every change follows.
+Version 2.77.160. This file holds the fixed facts of the theme and the rules every change follows.
 
 It settles any disagreement between documents on a matter of fact. Where a document and the code or a data file of record disagree, the code or data file is right and the document is fixed, as `README.md`, "Where each fact lives", says. `.claude/FARUQI.md` holds the principle these facts serve; if the two ever pull apart, stop and ask the owner.
 
@@ -105,7 +105,7 @@ Rules for a chapter:
 
 | Key | Holds | Rule |
 |---|---|---|
-| `content_version` | The version of the shipped content (2.77.159) | The automatic sync runs only when this differs from the site's record; Install or update under Theme Options, Content runs it at any time. Raise it with any change the sync carries: shipped text, titles, search titles, descriptions, images, the structure or the menu. Leave it alone when none of these changes |
+| `content_version` | The version of the shipped content (2.77.160) | The automatic sync runs only when this differs from the site's record; Install or update under Theme Options, Content runs it at any time. Raise it with any change the sync carries: shipped text, titles, search titles, descriptions, images, the structure or the menu. Leave it alone when none of these changes |
 | `nav_version` | The version of the header menu | Raise it, with `content_version`, when the menu's shipped links change |
 | `parts` | The three sections, in order | Each has `slug`, `name`, `description`, `seo_title`, `meta` and an image |
 | `posts` | The 56 articles of the reading path (16 in The Man, 28 in The Charges, 12 in The Witnesses) | Array order is the reading order. `part` names the section, and `label`, `series`, `series_title`, `part_no` and `parts` set the counts. `was` names a text's earlier file, so its recorded hashes carry over; `was_slug` renames a post in place |
@@ -169,7 +169,7 @@ Pen marks (`inc/pen.php`) underline, circle, highlight or bracket a few words by
 
 | Kind | Names |
 |---|---|
-| Option | `paulus_options` (every Theme Options field, among them the six `justify_*` keys), `paulus_journal_shipped`, `paulus_justify_imported` (set once the Auto Justify Content options have been copied), the plugin's own `ajc_*` options, read once and left in place, and the CitePress options `paulus_citepress` (its settings), `paulus_citepress_db` (the analytics table's schema version) and `paulus_citepress_imported`; the analytics table is `{prefix}paulus_citepress_analytics`; the Abstract Box options `paulus_abstract_box` (its settings, among them `enabled`, on by default) and `paulus_abstract_box_imported`; the Read More options `paulus_read_more` (its settings, among them `enabled`, on by default) and `paulus_read_more_imported`; the Endmark options `paulus_endmark`, `paulus_endmark_presets`, `paulus_endmark_version`, `paulus_endmark_network` and `paulus_endmark_imported`; and the HrefMaster options `paulus_hreflang_post_types`, `paulus_hreflang_admin_bar`, `paulus_hreflang_html_lang`, `paulus_hreflang_woo_shop`, `paulus_hreflang_scheme` and `paulus_hreflang_imported` |
+| Option | `paulus_options` (every Theme Options field, among them the six `justify_*` keys), `paulus_journal_shipped`, `paulus_journal_sitemap` (set once the Journal has been put in Rank Math's sitemap), `paulus_justify_imported` (set once the Auto Justify Content options have been copied), the plugin's own `ajc_*` options, read once and left in place, and the CitePress options `paulus_citepress` (its settings), `paulus_citepress_db` (the analytics table's schema version) and `paulus_citepress_imported`; the analytics table is `{prefix}paulus_citepress_analytics`; the Abstract Box options `paulus_abstract_box` (its settings, among them `enabled`, on by default) and `paulus_abstract_box_imported`; the Read More options `paulus_read_more` (its settings, among them `enabled`, on by default) and `paulus_read_more_imported`; the Endmark options `paulus_endmark`, `paulus_endmark_presets`, `paulus_endmark_version`, `paulus_endmark_network` and `paulus_endmark_imported`; and the HrefMaster options `paulus_hreflang_post_types`, `paulus_hreflang_admin_bar`, `paulus_hreflang_html_lang`, `paulus_hreflang_woo_shop`, `paulus_hreflang_scheme` and `paulus_hreflang_imported` |
 | Post meta | `_paulus_endmark_disable` (renamed from the plugin's `_endmark_disable`), `hreflang-<code>` and `_hrefmaster_html_lang` (HrefMaster's, kept), `_paulus_order`, `_paulus_label`, `_paulus_series`, `_paulus_series_title`, `_paulus_part_no`, `_paulus_parts`, `_paulus_takeaways`, `_paulus_reviewed` |
 | Term meta | `paulus_order` |
 | Constants | `PAULUS_HIDE_LOGIN`, `PAULUS_SECURITY_LOCK`, `PAULUS_SPAM_THRESHOLD`, `PAULUS_KEEP_DOTFILES`, `PAULUS_ALLOW_CORE_FILES`, `PAULUS_SCHEMA_AUTHOR_NAME`, `PAULUS_SCHEMA_AUTHOR_URL` |

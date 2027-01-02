@@ -411,6 +411,48 @@ function paulus_canonical_link() {
 add_action( 'wp_head', 'paulus_canonical_link', 5 );
 
 /**
+ * The canonical of a Journal year or month under an SEO plugin. Rank Math and
+ * Yoast give every view of a post type archive the address of the archive, so
+ * /journal/2026/12/ would name /journal/; each view names itself instead.
+ *
+ * @param string $url Canonical the plugin worked out.
+ * @return string
+ */
+function paulus_journal_canonical( $url ) {
+	if ( ! is_post_type_archive( 'paulus_journal' ) || ! get_query_var( 'journal_year' ) ) {
+		return $url;
+	}
+	return paulus_archive_url() ?: $url;
+}
+add_filter( 'rank_math/frontend/canonical', 'paulus_journal_canonical' );
+add_filter( 'wpseo_canonical', 'paulus_journal_canonical' );
+
+/**
+ * Put the Journal in Rank Math's XML sitemap, once. Rank Math lists a post
+ * type only when its own setting for it is on, and it sets that for the types
+ * it finds when it is first installed. `paulus_journal_sitemap` records that
+ * this has been done, so the owner can switch the setting off afterwards.
+ */
+function paulus_journal_sitemap_on() {
+	if ( get_option( 'paulus_journal_sitemap' ) || ! defined( 'RANK_MATH_VERSION' ) ) {
+		return;
+	}
+	$settings = get_option( 'rank-math-options-sitemap' );
+	if ( ! is_array( $settings ) || ! $settings ) {
+		return; // Rank Math has not been set up yet.
+	}
+	if ( 'on' !== ( $settings['pt_paulus_journal_sitemap'] ?? '' ) ) {
+		$settings['pt_paulus_journal_sitemap'] = 'on';
+		update_option( 'rank-math-options-sitemap', $settings );
+		if ( is_callable( array( '\\RankMath\\Sitemap\\Cache', 'invalidate_storage' ) ) ) {
+			\RankMath\Sitemap\Cache::invalidate_storage();
+		}
+	}
+	update_option( 'paulus_journal_sitemap', 1, false );
+}
+add_action( 'admin_init', 'paulus_journal_sitemap_on' );
+
+/**
  * The site has one author, so WordPress's author archive would only repeat
  * the sections' listings under a second address. It sends the visitor to
  * the author's page (else the front page), permanently; the users are left

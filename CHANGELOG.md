@@ -2,6 +2,18 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.160] - 2027-01-02
+
+Two search faults of the Journal, found in an audit of the live site. `content_version` is 2.77.160, since shipped text changes.
+
+### Fixed
+- Under Rank Math the Journal and its entries were missing from the XML sitemap, because Rank Math's own setting for the entry type was not on. `paulus_journal_sitemap_on()` turns it on once, clears Rank Math's sitemap cache and records it in the option `paulus_journal_sitemap`.
+- Under Rank Math or Yoast SEO, a Journal year or month named `/journal/` as its canonical address. `paulus_journal_canonical()` gives each its own, with its page number.
+- "The religion of Paul today": the footnote link to the Charisma News article led to a missing page and now goes to the article's present address.
+
+### Added
+- `tests/journal-seo-test.php`.
+
 ## [2.77.159] - 2027-01-01
 
 One new Journal entry. `content_version` is 2.77.159, since shipped text changes.
