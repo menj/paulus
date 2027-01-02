@@ -1,8 +1,9 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.160",
+	"content_version": "2.77.161",
 	"prior_hashes": {
+		"legal-privacy-policy.json#r77.160": "a85a476041deeaf62ac56857ac5ae48a",
 		"c09-the-religion-of-paul-today.json#r77.159": "f319e1669819d7b34058582ed650eb47",
 		"journal-did-paul-call-jesus-god.json#r77.158": "1ae6bd9680f5586bef2f2e354e3d05ac",
 		"journal-was-paul-a-henotheist.json#r77.158": "2e9ce70a9c0c44de3f4e24beef5fdc95",
@@ -1070,6 +1071,7 @@
 		"glossary.json#r77.71": "85007ad375e1690a281dbb752a64664e"
 	},
 	"prior_meta": [
+		"What Apostle of Doom collects when you read it: visitor statistics, server records and Wikipedia previews. Read the policy.",
 		"Did Rome ban gospels in 382?",
 		"Did a council at Rome in 382 ban every gospel but four? Davidson names no such council. See what the lists say. Read on.",
 		"Marcion brought ten letters of Paul and an edited Luke to Rome in 144. How far did the church copy him? Read on.",
@@ -3165,10 +3167,10 @@
 		{
 			"slug": "privacy-policy",
 			"status": "draft",
-			"meta": "What Apostle of Doom collects when you read it: visitor statistics, server records and Wikipedia previews. Read the policy.",
+			"meta": "What Apostle of Doom collects when you read it: visitor statistics, advertising cookies and server records. Read the policy.",
 			"title": "Privacy Policy",
 			"seo_title": "Privacy Policy",
-			"excerpt": "What Apostle of Doom collects from its readers, and how it is used: visitor statistics and the server's own records, while readers are asked for nothing themselves. It also sets out the rights readers hold under Malaysia's Personal Data Protection Act 2010.",
+			"excerpt": "What Apostle of Doom collects from its readers, and how it is used: visitor statistics, advertising cookies and the server's own records, while readers are asked for nothing themselves. It also sets out the rights readers hold under Malaysia's Personal Data Protection Act 2010.",
 			"file": "legal-privacy-policy.json",
 			"order": 90,
 			"image": "met-ring-key",
