@@ -37,28 +37,30 @@ function paulus_sc_hero() {
 	$book_url = paulus_book_url();
 	ob_start();
 	?>
-	<section class="paulus-hero">
-		<div class="paulus-hero__text">
+	<section class="pf-hero">
+		<h1 class="pf-hero__heading"><?php echo paulus_front_interpuncts( paulus_option( 'hero_heading' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></h1>
+		<div class="pf-hero__text">
 			<?php if ( paulus_option( 'hero_kicker' ) ) : ?>
-				<p class="paulus-hero__kicker"><?php echo esc_html( paulus_option( 'hero_kicker' ) ); ?></p>
+				<p class="pf-hero__kicker">
+					<?php echo esc_html( paulus_option( 'hero_kicker' ) ); ?>
+					<?php if ( paulus_option( 'book_author' ) ) : ?>
+						<span class="pf-hero__author"><?php /* translators: %s: author's name. */ echo esc_html( sprintf( __( 'by %s', 'paulus' ), paulus_option( 'book_author' ) ) ); ?></span>
+					<?php endif; ?>
+				</p>
 			<?php endif; ?>
-			<h1 class="paulus-hero__heading"><?php echo esc_html( paulus_option( 'hero_heading' ) ); ?></h1>
 			<?php if ( paulus_option( 'hero_subheading' ) ) : ?>
-				<p class="paulus-hero__subheading"><?php echo esc_html( paulus_option( 'hero_subheading' ) ); ?></p>
+				<p class="pf-hero__subheading"><?php echo esc_html( paulus_option( 'hero_subheading' ) ); ?></p>
 			<?php endif; ?>
-			<?php if ( paulus_option( 'book_author' ) ) : ?>
-				<p class="paulus-hero__author"><span class="paulus-hero__name"><?php echo esc_html( paulus_option( 'book_author' ) ); ?></span></p>
-			<?php endif; ?>
-			<p class="paulus-hero__lede"><?php echo esc_html( paulus_option( 'hero_lede' ) ); ?></p>
-			<p class="paulus-hero__actions">
+			<p class="pf-hero__lede"><?php echo paulus_front_text( paulus_option( 'hero_lede' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></p>
+			<p class="pf-hero__actions">
 				<?php $charges = get_term_by( 'slug', 'the-charges', 'category' ); ?>
 				<a class="paulus-button" href="<?php echo esc_url( $charges ? get_term_link( $charges ) : '#the-charges' ); ?>" title="<?php echo esc_attr( paulus_greek_title( 'the-charges' ) ); ?>"><?php echo paulus_greek_label( 'the-charges', esc_html__( 'Read the charges', 'paulus' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></a>
 				<?php if ( $book_url ) : ?>
-					<a class="paulus-button paulus-button--outline" href="<?php echo esc_url( $book_url ); ?>" title="<?php echo esc_attr( paulus_greek_title( 'the-book' ) ); ?>"><?php echo paulus_greek_label( 'the-book', esc_html__( 'About the book', 'paulus' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></a>
+					<a class="pf-hero__book" href="<?php echo esc_url( $book_url ); ?>" title="<?php echo esc_attr( paulus_greek_title( 'the-book' ) ); ?>"><?php echo paulus_greek_label( 'the-book', esc_html__( 'About the book', 'paulus' ) ); // phpcs:ignore WordPress.Security.EscapeOutput ?></a>
 				<?php endif; ?>
 			</p>
 		</div>
-		<figure class="paulus-hero__figure">
+		<figure class="pf-hero__figure">
 			<?php
 			$hero_src = paulus_hero_image_url( paulus_option( 'hero_image' ) );
 			$hero_set = paulus_hero_srcset( $hero_src );

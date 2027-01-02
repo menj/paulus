@@ -108,19 +108,7 @@ body.home .paulus-site-title a { color: var(--t-muted); }
 .paulus-part__description { margin: 1rem auto 0; color: var(--t-muted); font-size: 1.05rem; }
 
 /* Front page hero */
-.paulus-front > .paulus-hero { max-width: var(--wp--style--global--wide-size); margin-top: 0 !important; }
 .paulus-front { margin-top: 0 !important; }
-.paulus-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: var(--t-gap); align-items: end; padding-block: 0.5rem 0; border-bottom: 1px solid var(--t-rule); }
-.paulus-hero__text { align-self: center; padding-block: 1.25rem 2rem; }
-.paulus-hero__heading { font-family: var(--t-roman); font-weight: 700; font-size: clamp(2.4rem, 5.2vw, 4.2rem); letter-spacing: 0.04em; text-transform: uppercase; line-height: 1.06; color: var(--t-accent); margin: 0 0 1rem; text-wrap: balance; }
-.paulus-hero__subheading { font-family: var(--t-display); font-weight: 700; font-size: clamp(1.4rem, 2.4vw, 1.9rem); line-height: 1.2; color: var(--t-ink); max-width: 28ch; margin: 0 0 1.25rem; text-wrap: balance; }
-.paulus-hero__subheading::after { content: ""; display: block; width: 64px; height: 3px; background: var(--t-gold); margin-top: 1.25rem; }
-.paulus-hero__author { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.5em; row-gap: 0.25rem; margin: 0 0 1.25rem; }
-.paulus-hero__name { font-family: var(--t-roman); font-weight: 700; font-size: clamp(1.35rem, 2.3vw, 1.8rem); letter-spacing: 0.06em; line-height: 1.15; color: var(--t-accent-deep); }
-.paulus-hero__lede { font-size: 1.15rem; line-height: 1.65; max-width: 46ch; margin: 0 0 1.75rem; }
-.paulus-hero__actions { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; margin: 0 0 clamp(2rem, 5vw, 4rem); }
-.paulus-hero__figure { margin: 1rem 0 0; align-self: end; justify-self: end; width: 100%; max-width: 640px; }
-.paulus-hero__figure img { display: block; width: 100%; height: auto; }
 
 /* Front page sections */
 .paulus-front > .paulus-front__section, .paulus-front > .paulus-book, .paulus-front > .paulus-teaser, .paulus-front > .paulus-setup { max-width: var(--wp--style--global--wide-size); }
@@ -343,7 +331,6 @@ body.paulus-scheme-paper .paulus-single .paulus-prose > p:first-child:not(.paulu
 .paulus-related--series .is-current span, .paulus-related--series li span { font-family: var(--t-label); font-weight: 400; font-size: 0.95rem; color: var(--t-muted); }
 
 /* Front-page kicker: the case line above the headline */
-.paulus-hero__kicker { font-family: var(--t-roman); font-weight: 700; font-size: 0.8rem; color: var(--t-accent-deep); margin: 0 0 0.9rem; letter-spacing: 0.14em; text-transform: uppercase; }
 
 /* Tabular figures wherever numbers stand as figures */
 .paulus-hero-panel__meta, .paulus-chapter__label, .paulus-details dd, .paulus-timeline strong, .paulus-table, .paulus-rail, .paulus-prose .footnotes, .paulus-chapter__parts { font-variant-numeric: tabular-nums; }
@@ -637,16 +624,6 @@ body.paulus-scheme-paper .paulus-single .paulus-prose > p:first-child:not(.paulu
  * the screen's height as well as its width, so the hero, with its meander
  * border, fits the first screen on laptops as well as desktops. */
 @media (min-width: 1025px) {
-	.paulus-hero__text { padding-block: clamp(0.5rem, 2vh, 1.25rem) clamp(0.5rem, 2vh, 1.5rem); }
-	.paulus-hero__kicker { margin-bottom: 0.6rem; }
-	.paulus-hero__heading { font-size: clamp(2.2rem, min(5.2vw, 7.2vh), 4.2rem); margin-bottom: 0.7rem; }
-	.paulus-hero__subheading { font-size: clamp(1.25rem, min(2.4vw, 3.3vh), 1.9rem); margin-bottom: 0.9rem; }
-	.paulus-hero__subheading::after { margin-top: 0.9rem; }
-	.paulus-hero__author { margin-bottom: 0.9rem; }
-	.paulus-hero__name { font-size: clamp(1.2rem, min(2.3vw, 3vh), 1.8rem); }
-	.paulus-hero__lede { font-size: clamp(1rem, 2.1vh, 1.15rem); margin-bottom: clamp(1rem, 2.4vh, 1.75rem); }
-	.paulus-hero__actions { margin-bottom: clamp(1.25rem, 3vh, 2.5rem); }
-	.paulus-hero__figure img { width: auto; max-width: 100%; max-height: calc(100svh - 11rem); margin-left: auto; }
 }
 
 /* Book page: the library catalogue record, label beside value. */
@@ -681,7 +658,6 @@ body.paulus-scheme-paper .paulus-single .paulus-prose > p:first-child:not(.paulu
  * Tablet portrait: 701 to 860px. Large phones: 561 to 700px. Phones: 560px and below.
  */
 @media (max-width: 1024px) {
-	.paulus-hero { gap: 1.5rem; }
 	.paulus-book { grid-template-columns: minmax(180px, 300px) 1fr; }
 	.paulus-details { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
 }
@@ -703,18 +679,13 @@ body.paulus-scheme-paper .paulus-single .paulus-prose > p:first-child:not(.paulu
 	.paulus-nav .wp-block-navigation__container { gap: 1.1rem; }
 }
 @media (max-width: 700px) {
-	.paulus-hero, .paulus-book { grid-template-columns: 1fr; }
-	.paulus-hero { padding-top: 1rem; }
-	.paulus-hero__figure { max-width: 420px; justify-self: center; order: -1; margin: 0 0 0.5rem; }
-	.paulus-hero__text { padding-top: 0; }
-	.paulus-hero__actions { margin-bottom: 1.75rem; }
+	.paulus-book { grid-template-columns: 1fr; }
 	.paulus-book__cover { max-width: 260px; }
 }
 @media (max-width: 560px) {
 	.paulus-chapters { grid-template-columns: 1fr; }
 	.paulus-readnav__links { grid-template-columns: 1fr; }
 	.paulus-readnav__next { grid-column: auto; text-align: left; }
-	.paulus-hero__lede { font-size: 1.08rem; }
 	.paulus-single .paulus-prose > p:first-child:not(.paulus-note)::first-letter { font-size: 2.6em; padding: 0.4em 0.4em 0.28em; margin-right: 0.4em; }
 	.paulus-prose { font-size: 1.0625rem; }
 	.paulus-teaser { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
@@ -957,7 +928,6 @@ h2:hover > .paulus-anchor, h2:focus-within > .paulus-anchor, .paulus-anchor:focu
 .paulus-prose .paulus-catalogue dd,
 .paulus-prose .paulus-chart__source,
 .paulus-prose .paulus-faq-index li,
-.paulus-hero__lede,
 .paulus-hero-panel__standfirst,
 .paulus-chapter__excerpt,
 .paulus-part__description,

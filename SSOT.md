@@ -1,6 +1,6 @@
 # Paulus: single source of truth
 
-Version 2.77.161. This file holds the fixed facts of the theme and the rules every change follows.
+Version 2.78.0. This file holds the fixed facts of the theme and the rules every change follows.
 
 It settles any disagreement between documents on a matter of fact. Where a document and the code or a data file of record disagree, the code or data file is right and the document is fixed, as `README.md`, "Where each fact lives", says. `.claude/FARUQI.md` holds the principle these facts serve; if the two ever pull apart, stop and ask the owner.
 
@@ -98,6 +98,7 @@ Rules for a chapter:
 - It closes on a line that leads to the next chapter. A change to the order of `posts` means rereading the lines on both sides of the move.
 - The Man runs in the order of his life: Tarsus, the persecution, Damascus, the title, the money, the appeal to Caesar, then his mind and character. Count VI runs founder, failed prophecy, death, heirs, today, Southeast Asia.
 - `tests/story-test.php` checks the order of the chapters and that none begins with a heading.
+- The front page looks as a reader of first-century Roman Judaea would know it (the owner, 2027-01-02: "the site needs to feel first-century ROMAN"): letters cut in Jerusalem limestone, wax tablets, a deed's list of sealed witnesses. Use nothing from a later century there, and no black ground. The six counts are six tablets (2.78.0), Paul's words in the wax and the words of ʿĪsā ibn Maryam in the wood beneath, and the reader scrapes the wax off. The pairs stand in `paulus_tablet_pairs()` in `inc/front-page.php`, in the English Standard Version; both texts of every pair stay in the page for readers without script. `tests/front-page-test.php` checks the order of the sections and the pairs.
 
 ## The content manifest
 

@@ -14,12 +14,11 @@ body { background-color: var(--och); background-image: url("data:image/svg+xml,%
 
 /* Meander (Greek key) bands replace the plain rules */
 .paulus-header { border-bottom: 0; }
-.paulus-header::after, .paulus-footer::before, .paulus-readnav::before, .paulus-hero { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Cpath d='M0 11V1h18v8h-6V5h-4v2h2' fill='none' stroke='%237a2e1a' stroke-width='1.8'/%3E%3Cpath d='M18 9h6' fill='none' stroke='%237a2e1a' stroke-width='1.8'/%3E%3C/svg%3E"); }
+.paulus-header::after, .paulus-footer::before, .paulus-readnav::before { --m: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'%3E%3Cpath d='M0 11V1h18v8h-6V5h-4v2h2' fill='none' stroke='%237a2e1a' stroke-width='1.8'/%3E%3Cpath d='M18 9h6' fill='none' stroke='%237a2e1a' stroke-width='1.8'/%3E%3C/svg%3E"); }
 .paulus-header::after, .paulus-footer::before, .paulus-readnav::before { content: ""; display: block; height: 12px; background: var(--m) repeat-x center / 24px 12px; max-width: 1180px; margin: 0.9rem auto 0; }
 .paulus-readnav::before { margin: 0 auto 1.5rem; max-width: 720px; }
 .paulus-footer { border-top: 0; }
 .paulus-footer::before { margin: 0 auto 2rem; }
-.paulus-hero { border-bottom: 0; padding-bottom: 12px; background: var(--m) repeat-x bottom / 24px 12px; }
 
 /* Six-petal ossuary rosette under section titles, and as the drop-cap frame */
 .paulus-part__title::after { width: 44px; height: 44px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='47' fill='none' stroke='%237a2e1a' stroke-width='3'/%3E%3Cg fill='none' stroke='%237a2e1a' stroke-width='2.5'%3E%3Cpath d='M50 50m0-40a40 40 0 0 1 0 80a40 40 0 0 1 0-80' transform='rotate(0 50 50) scale(.42 1) translate(69 0)'/%3E%3Cpath d='M50 50m0-40a40 40 0 0 1 0 80a40 40 0 0 1 0-80' transform='rotate(60 50 50) scale(.42 1) translate(69 0)'/%3E%3Cpath d='M50 50m0-40a40 40 0 0 1 0 80a40 40 0 0 1 0-80' transform='rotate(120 50 50) scale(.42 1) translate(69 0)'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat; margin-top: 0.8rem; }

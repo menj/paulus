@@ -6,7 +6,7 @@ The theme for **Apostle of Doom**, a Twenty Twenty-Five child theme for a site p
 
 | Item | Value |
 | --- | --- |
-| Version | 2.77.161 (`style.css`; `PAULUS_VERSION` reads it) |
+| Version | 2.78.0 (`style.css`; `PAULUS_VERSION` reads it) |
 | Content version | 2.77.161 (`content/manifest.json`) |
 | Parent | Twenty Twenty-Five 1.5 or later, which must stay installed |
 | WordPress | 6.7 or later, tested up to 7.0 |
@@ -22,7 +22,7 @@ WordPress 6.7 or later, PHP 8.4 or later, and the Twenty Twenty-Five parent them
 
 ## Installation
 
-1. Upload the theme zip (`paulus-<version>.zip`, currently 2.77.161) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
+1. Upload the theme zip (`paulus-<version>.zip`, currently 2.78.0) under Appearance, Themes, Add New, and activate it. Make the zip with `git archive --format=zip --prefix=paulus/ -o "paulus-$(sed -n 's/^Version: *//p' style.css).zip" HEAD`: it leaves out the keyword research (`docs/`), the changelog and the contributor notes in `.claude/`, as `.gitattributes` marks them, and its top folder is `paulus/`, the theme's own name. GitHub's Download ZIP names its folder after the repository and branch, so WordPress would install a second theme beside this one; do not upload it.
 2. Select **Install site content** from the prompt shown on the dashboard and, to administrators, on the front page (the same button is under Appearance, Theme Options, Content). This creates the sections, articles, pages, menus, featured images and site icon, and sets word-based permalinks if they are still plain.
 3. Review the Book and Publisher tabs. The order link points to the book's page at Langgam Fikir by default; clear it and the button emails the publisher instead.
 4. On later updates, upload the new zip and open any page as an administrator; the structure brings itself up to date. Read UPGRADING.md first: it lists what an update changes on a live site and what it leaves to you.
@@ -110,13 +110,15 @@ Color schemes are pure CSS: the active scheme is written as a body class, and `s
 
 ## The front page as a story
 
-The front page reads as one case, top to bottom, the order a hearing runs in. Each section after the hero opens with a step label and one bridging line (`[paulus_story]`, copy in `paulus_front_story()` in `inc/structure.php`), then the section's own Greek inscription and heading.
+The front page reads as one case, top to bottom, the order a hearing runs in, and is made of what a reader of first-century Jerusalem would know: red letters cut in a limestone wall of Herodian ashlar, with points between the words, like the warning stones of the Temple; a charge read from wax tablets; and a list of witnesses sealed in the groove of a deed. Its headings are in Cinzel alone, the alphabet of the stonecutters. The Man and The Witnesses open with the question they answer and the scene that raises it (`question` and `scene` in `paulus_front_story()`, `inc/structure.php`), under a line with the section's Greek inscription. Its shortcodes are in `inc/front-page.php`, its styles in `assets/css/front.css`, loaded there alone.
+
+The Charges are six wax tablets, one to a count. On each the words of Paul stand in the wax and the words of ʿĪsā ibn Maryam are cut in the wood beneath, where a message could be hidden (Herodotus, *Histories* 7.239). The reader scrapes the wax off with a mouse, a pen, a finger or the button (`assets/js/tablets.js`, no dependencies). The pairs are in `paulus_tablet_pairs()`. Both texts are always in the page: screen readers read them, and without script or in forced colours they are printed one under the other.
 
 | Step | Section | Its job in the story |
 | --- | --- | --- |
 | Hero | `[paulus_hero]` | The claim: Paul of Tarsus and the corruption of the message of ʿĪsā ibn Maryam, with the way in (Read the charges, About the book) |
 | First, the man | The Man | Who sent him? The coats at the stoning, the road, the title |
-| Then, the charges | The Charges | Did the message arrive? The measure first, then the six counts |
+| Then, the charges | The Charges | Did the message arrive? Six wax tablets to scrape, one to a count, with the measure beside them |
 | Next, the witnesses | The Witnesses | Who vouches for him? The testimony, from James to Paul's own side |
 | Then, the replies | Answers to missionary claims | The objections heard most often, each answered briefly, with the front page's `FAQPage` built from them |
 | The hardest objection | The Islamic dilemma | The strongest argument against the case, with a link to its full answer |
@@ -128,7 +130,9 @@ The three sections follow their reading order on the site (`paulus_order`: the m
 
 | Shortcode | Output |
 | --- | --- |
-| `[paulus_hero]` | Front-page hero: kicker, heading, subheading, the author's name alone, under the subtitle as on a book cover (from the Book tab), lede, buttons, portrait cutout |
+| `[paulus_hero]` | Front-page hero: the heading across the page, kicker with the author's name (from the Book tab), subheading, lede, one button and the link to the book, and the portrait cutout hung from the heading's last line |
+| `[paulus_front_part part="the-man"]` | The Man or The Witnesses on the front page: name and Greek inscription, question, scene, and one entry for each article or series |
+| `[paulus_tablets]` | The Charges on the front page: six wax tablets to scrape, with a link to each count, "The measure" and The Verdict |
 | `[paulus_setup_prompt]` | Install prompt on the front page, administrators only, until content exists |
 | `[paulus_parts]` | Sections with their articles; `part="the-charges"` for one, `part="current"` on section pages; `style="cards"`, `"counts"`, `"text"` or `"list"`. Overview pages show one card per series |
 | `[paulus_answers_teaser count="6"]` | FAQ accordion of the first questions from the Answers page |
@@ -181,11 +185,12 @@ Checked at 1440, 1240, 1024, 861, 768 and 390 pixels on seventeen page types: no
 | Width | Layout |
 | --- | --- |
 | 1240px and above | Side rail beside article text |
-| 1025px and above | Front-page hero sized to the screen's height as well as its width, so it and its meander border fit the first screen (checked from 1280×720 to 1727×978) |
+| 961px and above | Front-page hero sized to the screen's height as well as its width, so its button is on the first screen (checked from 961×700 to 1920×1080); the tablet stands beside the list of counts |
+| 960px and below | Front page in one column: title, claim and button before the portrait; the counts are a row of six numerals over a tablet that runs to both edges |
 | 861px and above | Title panel in two columns, image under the arch, minimum 560px tall; colonnade hairlines between listing and footer columns; footnotes in two columns; sources in two columns |
-| 681 to 860px | Full header menu; title panel stacks, image in a 16:9 frame; hero and book panel in two columns down to 701px |
+| 681 to 860px | Full header menu; title panel stacks, image in a 16:9 frame; book panel in two columns down to 701px |
 | 600 to 680px | Menu button replaces the header menu |
-| 561 to 700px | Hero stacks with the portrait first; book panel stacks; cards in two columns |
+| 561 to 700px | Book panel stacks; cards in two columns |
 | 560px and below | Single column throughout; opening paragraph set ragged with a smaller drop cap; series list stacks |
 
 On touch screens and below 861px, small inline links (breadcrumbs, series parts, "About the book", "Full evidence", footer links) get a 44-pixel tap area without changing the layout.
@@ -355,6 +360,7 @@ php tests/error-pages-test.php
 php tests/live-logs-test.php
 php tests/renamed-test.php
 php tests/article-links-test.php
+php tests/front-page-test.php
 php tests/story-test.php
 php tests/era-test.php
 php tests/content-private-test.php

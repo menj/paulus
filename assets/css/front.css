@@ -1,0 +1,279 @@
+/*
+ * The front page, as first-century Jerusalem would read it: red letters cut
+ * in a limestone wall, a charge on wax tablets, a list of witnesses with
+ * their seals. The tablet is an object and keeps its colours in every scheme.
+ */
+.paulus-front {
+	--wood: #dcbd88;
+	--cut: #3d1409;
+	--wax: #451a10;
+	--wax-ink: #f0dfb8;
+	--edge: var(--front-edge, 1.25rem);
+	--air: clamp(5rem, 11vw, 10rem);
+	margin: 0 !important;
+	overflow-x: clip;
+}
+.paulus-front > * { margin-block: 0 !important; max-width: none; }
+.paulus-front > .paulus-setup { margin: 1rem var(--edge) !important; }
+.paulus-front :is(h1, h2, h3, p, ol, ul, blockquote) { margin: 0; }
+body.home .paulus-footer, body.home .wp-site-blocks > footer { margin-block-start: 0; }
+body.home .paulus-header { background: none; padding-inline: var(--front-edge); }
+body.home { --front-edge: max(1.25rem, calc((100vw - 1320px) / 2)); }
+body.home .paulus-header > * { max-width: none !important; margin-inline: 0 !important; }
+body.home .paulus-header::after { display: none; }
+
+/* The hero: the title written over the older text */
+.pf-hero { --size: clamp(3rem, min(11.4vw, 20.5svh), 11.5rem); --tall: min(48vw, 88svh, 780px); grid-template-rows: auto 1fr; position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(1rem, 2vw, 2rem); padding-inline: var(--edge); min-height: min(calc(100svh - 5.5rem), 940px); overflow: clip; border-bottom: 2px solid var(--t-ink); }
+.pf-hero__heading { grid-column: 1 / -1; grid-row: 1; z-index: 1; font-family: var(--t-roman); font-weight: 800; font-size: var(--size); line-height: .86; letter-spacing: -.015em; text-transform: uppercase; color: var(--t-accent); padding-top: clamp(1rem, 2.5vw, 2rem); max-width: 6em; text-wrap: balance; overflow-wrap: anywhere; }
+.pf-hero__text { grid-column: 1 / 7; grid-row: 2; z-index: 3; align-self: end; padding-block: clamp(1rem, 2.6svh, 2.5rem) clamp(1.25rem, 3.4svh, 3rem); }
+.pf-hero__kicker { font-size: 1.05rem; color: var(--t-muted); }
+.pf-hero__subheading { font-family: var(--t-display); font-weight: 700; font-size: clamp(1.5rem, 2.3vw, 2.25rem); line-height: 1.12; max-width: 36ch; margin-top: .35rem !important; text-wrap: balance; }
+.pf-hero__lede { font-size: 1.15rem; line-height: 1.5; max-width: 54ch; margin-top: .85rem !important; }
+.pf-hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.75rem; margin-top: 1.25rem !important; }
+.pf-hero__actions .paulus-button { font-size: 1.1rem; padding: 1.05rem 1.9rem; border-radius: 0; }
+.pf-hero__book { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: var(--t-ink); text-underline-offset: .3em; text-decoration-thickness: 1px; }
+.pf-hero__author { white-space: nowrap; }
+/* The one break in the grid: the portrait hangs from the title's last line,
+   so that his sword crosses its last letter and nothing else covers it. */
+.pf-hero__figure { grid-column: 1 / -1; grid-row: 2; z-index: 2; margin: 0; position: relative; pointer-events: none; }
+.pf-hero__figure img { position: absolute; top: calc(var(--tall) * -.15); left: calc(var(--size) * 5.02 - var(--tall) * .137); width: auto; max-width: none; height: max(var(--tall), 118%); }
+
+/* Headings: a running title, then the question */
+.pf-head { display: block; font-weight: inherit; font-size: 1rem; color: var(--t-ink); text-align: left; }
+.pf-head::before, .pf-head::after { display: none; }
+.pf-head__run { display: flex; justify-content: space-between; align-items: baseline; border-top: 2px solid currentColor; padding-top: .6rem; font-family: var(--t-body, inherit); font-size: 1.1rem; font-weight: 700; }
+.pf-head__run a { display: inline-flex; align-items: center; min-height: 44px; margin-block: -.6rem; color: inherit; text-decoration: none; }
+.pf-head__run a:hover { text-decoration: underline; text-underline-offset: .3em; }
+.pf-head__greek, .pf-head__greek * { font-size: 1.1rem; color: inherit; font-family: var(--t-garamond); font-weight: 600; letter-spacing: .08em; }
+.pf-head__q { display: block; font-family: var(--t-roman); font-weight: 800; text-transform: uppercase; letter-spacing: -.01em; line-height: .95; color: var(--t-accent); text-wrap: balance; }
+
+/* The Man: the question, and the contents of the answer beside its scene */
+.pf-part { padding: var(--air) var(--edge); }
+.pf-part--the-man { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(1rem, 2vw, 2rem); }
+.pf-part--the-man .pf-head { grid-column: 1 / -1; }
+.pf-part--the-man .pf-head__q { font-size: clamp(3rem, 9.4vw, 9rem); margin-top: 1.5rem; }
+.pf-part__scene { font-size: clamp(1.3rem, 1.9vw, 1.65rem); line-height: 1.45; }
+.pf-part--the-man .pf-part__scene { grid-column: 1 / 6; margin-top: clamp(2rem, 4vw, 4rem); max-width: 24ch; text-wrap: pretty; position: sticky; top: 2rem; align-self: start; }
+.pf-part--the-man .pf-index { grid-column: 6 / -1; margin-top: clamp(2rem, 4vw, 4rem); }
+.pf-index { list-style: none; padding: 0; }
+.pf-index__row { position: relative; display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); column-gap: 1.5rem; padding-block: 1.25rem; border-top: 1px solid color-mix(in srgb, var(--t-ink) 45%, transparent); }
+.pf-index__label { grid-row: 1 / 3; padding-top: .3rem; color: var(--t-muted); font-size: 1.02rem; }
+.pf-index__title { font-family: var(--t-display); font-size: clamp(1.35rem, 1.9vw, 1.7rem); line-height: 1.15; }
+.pf-index__title a { color: var(--t-ink); text-decoration: none; }
+.pf-index__title a::after { content: ""; position: absolute; inset: 0; }
+.pf-index__row:hover .pf-index__title a { color: var(--t-accent-deep); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
+.pf-index__title a:focus-visible { outline: 0; }
+.pf-index__row:focus-within:has(:focus-visible) { outline: 3px solid var(--t-accent); outline-offset: 2px; }
+.pf-index__text { margin-top: .4rem !important; line-height: 1.5; max-width: 62ch; }
+.pf-index__parts { font-weight: 700; white-space: nowrap; }
+
+/* The Witnesses: six names, called one after another */
+.pf-part--the-witnesses .pf-head__q { font-size: clamp(2.4rem, 6.2vw, 6rem); margin-top: 1.5rem; max-width: 11em; }
+.pf-part--the-witnesses .pf-part__scene { margin: 1.5rem 0 clamp(2.5rem, 5vw, 4.5rem) !important; max-width: 46ch; }
+.pf-part--the-witnesses .pf-index__row { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(1.5rem, 4vw, 4rem); align-items: baseline; padding-block: clamp(1.25rem, 2.2vw, 2rem); }
+.pf-part--the-witnesses .pf-index__label { display: none; }
+.pf-part--the-witnesses .pf-index__title { font-size: clamp(1.6rem, 3.3vw, 3rem); line-height: 1.02; text-wrap: balance; }
+.pf-part--the-witnesses .pf-index__text { margin: 0 !important; }
+
+/* The Charges: the wax is the darkest thing on the page, on the same stone */
+.pf-charges { border-top: 2px solid var(--t-ink); border-bottom: 2px solid var(--t-ink); }
+.pf-charges__in { padding: var(--air) var(--edge); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(1rem, 2vw, 2rem); }
+.pf-charges .pf-head { grid-column: 1 / -1; color: var(--t-ink); }
+.pf-charges .pf-head__q { font-size: clamp(2.3rem, 5.4vw, 5.2rem); margin-top: 1.5rem; }
+.pf-charges a { color: inherit; }
+.pf-charges :focus-visible { outline: 3px solid var(--t-ink); outline-offset: 3px; }
+.pf-charges__intro { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; margin-block: 1.5rem 2rem; font-size: 1.2rem; line-height: 1.5; align-items: end; }
+.pf-charges__intro > p { grid-column: 1 / 5; color: var(--t-muted); max-width: 36ch; }
+.pf-charges__intro > .pf-charges__how { grid-column: 5 / -1; max-width: 48ch; color: var(--t-ink); font-size: clamp(1.4rem, 2.1vw, 1.85rem); line-height: 1.3; }
+.pf-charges__first { grid-column: 1 / 5; grid-row: 3; align-self: end; color: var(--t-muted); }
+.pf-charges__first a { color: var(--t-ink); }
+.pf-charges__first a { display: inline-block; padding-block: .6rem; text-underline-offset: .25em; }
+.pf-tabs { grid-row: 3; grid-column: 1 / 5; list-style: none; padding: 0; align-self: start; }
+.pf-tab { display: grid; grid-template-columns: 3.4rem 1fr; align-items: baseline; padding: .95rem .5rem .95rem 0; border-top: 1px solid color-mix(in srgb, var(--t-ink) 45%, transparent); text-decoration: none; line-height: 1.2; color: var(--t-muted) !important; }
+.pf-tab__n { font-family: var(--t-roman); font-weight: 700; font-size: 1.35rem; }
+.pf-tab__t { font-family: var(--t-display); font-weight: 700; font-size: 1.2rem; }
+.pf-tab:hover { color: var(--t-ink) !important; }
+.pf-tab[aria-selected="true"] { color: var(--t-ink) !important; border-top: 3px solid var(--t-ink); padding-top: calc(.95rem - 2px); }
+.pf-tab.is-read .pf-tab__n { color: var(--t-accent); }
+.pf-leaves { grid-row: 3; grid-column: 5 / -1; display: grid; gap: 4rem; min-width: 0; }
+.pf-leaf__page { position: relative; box-sizing: border-box; display: grid; gap: 2rem; align-content: center; min-height: min(38vw, 31rem); padding: clamp(1.75rem, 3.6vw, 3.25rem); border: clamp(14px, 1.7vw, 24px) solid #b98f55; border-color: #a9773c #855a2a #6b4520 #95672f; box-shadow: 0 22px 34px -16px #1f1a1499; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1100' height='760'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .11' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .32 0 0 0 0 .16 0 0 0 0 .05 0 0 0 1.1 -.42'/%3E%3C/filter%3E%3Crect width='1100' height='760' filter='url(%23g)'/%3E%3C/svg%3E") var(--wood); color: var(--cut); }
+.pf-leaf__page blockquote { border: 0; padding: 0; font-family: var(--t-roman); font-weight: 600; font-size: clamp(1.3rem, 2.3vw, 2.1rem); line-height: 1.32; letter-spacing: 0; text-align: left; text-transform: uppercase; }
+.pf-leaf__page footer { font-family: var(--t-garamond); font-weight: 600; text-transform: none; margin-top: 1rem; font-size: clamp(1.05rem, 1.3vw, 1.2rem); line-height: 1.3; }
+.pf-leaf__page cite { font-style: normal; }
+.pf-leaf__over { background: var(--wax); color: var(--wax-ink); box-shadow: 0 0 0 1rem var(--wax); }
+.pf-leaf__under { color: var(--cut); text-shadow: 0 1px 0 #f6e3bb; }
+.pf-leaf__foot { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem 2.5rem; margin-top: 1.5rem; align-items: start; }
+.pf-leaf__title { color: var(--t-ink); text-align: left; grid-column: 1 / -1; font-family: var(--t-display); font-size: 1.5rem; line-height: 1.15; }
+.pf-leaf__text { line-height: 1.5; max-width: 50ch; color: var(--t-muted); }
+.pf-leaf__acts { display: flex; flex-wrap: wrap; gap: .75rem; }
+.pf-scrape, .pf-read { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: .7rem 1.5rem; font-family: var(--t-ui); font-weight: 700; font-size: 1.05rem; line-height: 1.1; border: 2px solid var(--t-ink); border-radius: 0; background: none; color: var(--t-ink) !important; text-decoration: none; cursor: pointer; }
+.pf-scrape[hidden] { display: none; }
+.pf-charges .is-first { background: var(--t-accent); border-color: var(--t-accent); color: var(--t-on-accent) !important; }
+.pf-scrape:hover, .pf-read:hover { background: var(--wax); border-color: var(--wax); color: var(--wax-ink) !important; }
+.pf-charges__tally { grid-row: 4; grid-column: 5 / -1; margin-top: 1.5rem !important; min-height: 44px; color: var(--t-muted); }
+.pf-charges__tally a { display: inline-block; padding-block: .6rem; font-weight: 700; color: var(--t-ink); text-underline-offset: .25em; }
+
+/* One leaf at a time, when script runs. The stack reserves the tallest, so
+   turning a page moves nothing. */
+@media (scripting: enabled) {
+	.pf-leaves { gap: 0; }
+	.pf-leaf { grid-area: 1 / 1; display: grid; grid-template-rows: auto 1fr; }
+	.pf-leaves > .pf-leaf:not(:first-child) { visibility: hidden; }
+	.pf-leaves.is-live > .pf-leaf { visibility: hidden; }
+	.pf-leaves.is-live > .pf-leaf.is-on { visibility: visible; }
+	.pf-leaf__page { grid-template-rows: 1fr; align-items: center; }
+	.pf-leaf__page > blockquote { grid-area: 1 / 1; }
+	.pf-leaf__over { box-shadow: none; background: none; }
+	.pf-leaf__page:not(.has-ink) { background: var(--wax); }
+	.pf-leaf__page:not(.has-ink) .pf-leaf__under { opacity: 0; }
+}
+.pf-leaf__page:has(canvas) { touch-action: pan-y; cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M12 4c8 8 8 28 0 36C24 38 31 30 31 22S24 6 12 4z' fill='%2317120d' stroke='%23eadcb9' stroke-width='1.5'/%3E%3Cpath d='M31 19h11v6H31z' fill='%237d1f10' stroke='%23eadcb9'/%3E%3C/svg%3E") 14 22, crosshair; }
+.pf-leaf__page canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; }
+.pf-leaf__page.has-ink .pf-leaf__over { opacity: 0; }
+@media (min-width: 961px) and (scripting: enabled) {
+	.pf-leaf__title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+
+/* The replies, with the hardest of them last */
+.paulus-front .paulus-answers { padding: 0 var(--edge); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(1rem, 2vw, 2rem); }
+.paulus-front .paulus-answers .paulus-part__head { grid-column: 1 / 6; grid-row: 1 / 3; text-align: left; margin: 0; max-width: none; border-top: 2px solid var(--t-ink); padding-top: 1.5rem; }
+.paulus-front .paulus-answers .paulus-greek-line { display: none; }
+.paulus-front .paulus-answers .paulus-part__title { font-size: clamp(2rem, 3.5vw, 3.3rem); font-weight: 800; line-height: 1; letter-spacing: -.01em; text-align: left; background: none; padding: 0; }
+.paulus-front .paulus-answers .paulus-part__title::after { display: none; }
+.paulus-front .paulus-answers .paulus-part__description { margin: 1.25rem 0 0; max-width: 38ch; font-size: 1.1rem; line-height: 1.5; text-align: left; text-align-last: left; color: var(--t-ink); }
+.paulus-front .paulus-faq { grid-column: 6 / -1; max-width: none; margin: 0; width: 100%; border-bottom: 1px solid var(--t-ink); }
+.paulus-front .paulus-faq__item:first-child { border-top: 2px solid var(--t-ink); }
+.paulus-front .paulus-faq__question { padding-block: 1.3rem; font-size: clamp(1.25rem, 1.9vw, 1.6rem); line-height: 1.2; }
+.paulus-front .paulus-faq__question::after { border: 0; background: linear-gradient(currentColor 0 0) center / 16px 2px no-repeat, linear-gradient(currentColor 0 0) center / 2px 16px no-repeat; width: 16px; height: 16px; transform: none; opacity: 1; }
+.paulus-front .paulus-faq__item[open] > .paulus-faq__question::after { background: linear-gradient(currentColor 0 0) center / 16px 2px no-repeat; }
+.paulus-front .paulus-faq__answer { max-width: 62ch; }
+.paulus-front .paulus-faq__answer p:not(.paulus-readmore) { text-align: left; hyphens: manual; }
+.paulus-front .paulus-answers__more { grid-column: 6 / -1; margin: 1rem 0 0; text-align: left; }
+.paulus-front .paulus-answers__more a { display: inline-block; padding-block: .6rem; }
+.paulus-front .paulus-dilemma { box-sizing: border-box; max-width: none; margin: clamp(3rem, 6vw, 5rem) var(--edge) var(--air) !important; padding: 1.5rem 0 0; border: 0; border-top: 2px solid var(--t-ink); border-radius: 0; background: none; text-align: left; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(1rem, 2vw, 2rem); align-items: start; }
+.paulus-front .paulus-dilemma__kicker { display: none; }
+.paulus-front .paulus-dilemma__title { grid-column: 1 / 6; font-family: var(--t-roman); font-weight: 800; text-transform: uppercase; font-size: clamp(2rem, 3.5vw, 3.3rem); line-height: 1; letter-spacing: -.01em; color: var(--t-accent); margin: 0; }
+.paulus-front .paulus-dilemma__text { grid-column: 6 / -1; margin: 0; max-width: 46ch; font-size: clamp(1.3rem, 1.9vw, 1.65rem); line-height: 1.4; }
+.paulus-front .paulus-dilemma__more { grid-column: 6 / -1; margin: 1.25rem 0 0; }
+.paulus-front .paulus-dilemma__pill { display: inline-flex; align-items: center; gap: .4em; min-height: 48px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; font-family: var(--t-display); font-weight: 700; font-size: 1.15rem; color: var(--t-accent-deep); text-decoration: underline; text-underline-offset: .3em; }
+
+/* The book: the one red field */
+.paulus-front .paulus-teaser { --t-ink: var(--t-on-accent); --t-accent-deep: var(--t-on-accent); --t-muted: var(--t-on-accent); box-sizing: border-box; max-width: none; margin: 0; padding: clamp(3.5rem, 7vw, 7rem) var(--edge); border: 0; background: var(--t-accent); color: var(--t-on-accent); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(1rem, 2vw, 2rem); align-items: center; }
+.paulus-front .paulus-teaser__cover { grid-column: 1 / 6; max-width: 430px; width: 100%; justify-self: start; transform: none; }
+.paulus-front .paulus-teaser__cover img { max-width: 100%; box-shadow: 0 30px 50px -20px #0009; }
+.paulus-front .paulus-teaser__body { grid-column: 6 / -1; }
+.paulus-front .paulus-teaser__kicker { font-family: inherit; font-size: 1.1rem; letter-spacing: 0; text-transform: none; }
+.paulus-front .paulus-teaser__title { font-size: clamp(2.3rem, 5vw, 4.6rem); line-height: .98; text-wrap: balance; }
+.paulus-front .paulus-teaser__subtitle { font-size: clamp(1.25rem, 1.8vw, 1.6rem); margin-top: .9rem; }
+.paulus-front .paulus-teaser__text { font-size: 1.15rem; margin-top: 1.25rem; }
+.paulus-front .paulus-teaser__details { font-family: inherit; font-size: 1rem; margin-top: 1rem; }
+.paulus-front .paulus-teaser :is(p, h2) { text-align: left; text-align-last: left; hyphens: manual; }
+.paulus-front .paulus-teaser__actions { margin-top: 2rem; }
+.paulus-front .paulus-teaser__price-label { display: none; }
+.paulus-front .paulus-teaser__price-value { font-size: 2.2rem; }
+.paulus-front .paulus-teaser .paulus-button { border-radius: 0; background: var(--t-on-accent); color: var(--t-accent); font-size: 1.1rem; padding: 1.05rem 1.8rem; }
+.paulus-front .paulus-teaser .paulus-button:hover { background: var(--wax); color: var(--wax-ink); }
+.paulus-front .paulus-teaser .paulus-button--outline { background: none; box-shadow: none; color: var(--t-on-accent); padding-inline: .25rem; text-decoration: underline; text-underline-offset: .3em; text-decoration-thickness: 1px; }
+.paulus-front .paulus-teaser :focus-visible { outline: 3px solid var(--t-on-accent); outline-offset: 3px; }
+
+/* The phone: its own page. The name and the way in first, the man below the
+   fold; the leaf runs to both edges with its six numerals under the thumb. */
+@media (max-width: 960px) {
+	.pf-hero { display: block; min-height: 0; }
+	.pf-hero::before { mask-image: linear-gradient(#000 14%, transparent 20% 56%, #000 64%) !important; }
+	.pf-hero__heading { font-size: min(16.8vw, 9.4rem); padding-top: .5rem; }
+	.pf-hero__text { padding-block: 1.25rem 0; }
+	.pf-hero__kicker { line-height: 1.35; margin-bottom: .6rem !important; }
+	.pf-hero__subheading { font-size: clamp(1.3rem, 5.7vw, 2.2rem); }
+	.pf-hero__figure { margin: 1.5rem -1.25rem 0 auto; width: min(100%, 560px); }
+	.pf-hero__figure img { position: static; width: 100%; height: auto; }
+	.pf-part--the-man { display: block; }
+	.pf-part--the-man .pf-head__q { font-size: 17vw; }
+	.pf-part--the-man .pf-part__scene { max-width: none; position: static; }
+	.pf-index__row { display: block; }
+	.pf-index__label { padding: 0; }
+	.pf-part--the-witnesses .pf-head__q { font-size: 12.5vw; }
+	.pf-part--the-witnesses .pf-index__row { display: block; }
+	.pf-part--the-witnesses .pf-index__title { font-size: clamp(1.7rem, 7.6vw, 3rem); }
+	.pf-part--the-witnesses .pf-index__text { margin-top: .5rem !important; }
+	.pf-charges__intro { display: block; }
+	.pf-charges__in { display: flex; flex-direction: column; }
+	.pf-tabs { align-self: stretch; }
+	.pf-charges__first { align-self: flex-start; order: 1; margin-top: .5rem !important; }
+	.pf-charges__tally { order: 2; margin-top: .5rem !important; }
+	.pf-charges .pf-head__q { font-size: 11.8vw; }
+	.pf-charges__intro > p + p { margin-top: 1rem; }
+	.pf-leaf__count { display: block; font-family: var(--t-body); font-size: 1.05rem; color: var(--t-muted); }
+	.pf-tabs { display: grid; grid-template-columns: repeat(6, 1fr); position: relative; z-index: 1; }
+	.pf-tab { display: flex; justify-content: center; align-items: center; min-height: 54px; box-sizing: border-box; padding: 0; border: 0; }
+	.pf-tab__n { font-size: 1.45rem; }
+	.pf-tab__t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+	.pf-tab[aria-selected="true"] { border: 0; padding: 0; background: var(--wax); color: var(--wax-ink) !important; }
+	.pf-tab.is-read[aria-selected="true"] .pf-tab__n { color: var(--wax-ink); }
+	.pf-leaves { align-self: stretch; margin-inline: -1.25rem; }
+	.pf-leaf__page { min-height: 25rem; padding: 1.5rem 1.1rem; }
+	.pf-leaf__page blockquote { font-size: clamp(1.2rem, 5.5vw, 2.1rem); }
+	.pf-leaf__foot { display: block; padding-inline: 1.25rem; margin-top: 1.25rem; }
+	.pf-leaf__text { margin-top: .5rem !important; }
+	.pf-leaf__acts { margin-top: 1.25rem !important; display: grid; grid-template-columns: 1fr 1fr; }
+	.pf-scrape, .pf-read { padding-inline: .5rem; text-align: center; }
+	.paulus-front .paulus-answers, .paulus-front .paulus-dilemma, .paulus-front .paulus-teaser { display: block; }
+	.paulus-front .paulus-answers .paulus-part__title, .paulus-front .paulus-dilemma__title { font-size: clamp(1.9rem, 8.6vw, 3.4rem); }
+	.paulus-front .paulus-faq { margin-top: 2rem; }
+	.paulus-front .paulus-dilemma__text { margin-top: 1rem; }
+	.paulus-front .paulus-teaser__actions { display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: center; }
+	.paulus-front .paulus-teaser__buttons { justify-content: flex-start; column-gap: 1.5rem; }
+	.paulus-front .paulus-teaser__price { align-items: flex-start; }
+	.paulus-front .paulus-teaser__cover { max-width: 62vw; margin-bottom: 2.25rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+	.pf-tab, .pf-scrape, .pf-read { transition: color .15s, background-color .15s; }
+}
+@media (forced-colors: active) {
+	.pf-leaf__page canvas { display: none; }
+	.pf-leaf__page.has-ink .pf-leaf__over, .pf-leaf__under { opacity: 1 !important; grid-area: auto !important; }
+}
+
+/* One red button on the first screen: the header's tools stand back */
+@media (min-width: 681px) {
+	body.home .paulus-nav .paulus-nav-cta > .wp-block-navigation-item__content:not(:hover, :focus-visible) { background: none; color: var(--t-accent-deep); box-shadow: inset 0 0 0 1.5px var(--t-accent); }
+}
+body.home .paulus-hsearch > summary { background: none; box-shadow: none; color: var(--t-accent-deep); }
+body.home .paulus-hsearch > summary:hover { background: var(--t-accent); color: var(--t-on-accent); }
+
+/* Every target in the header is at least 44 pixels tall here */
+body.home .paulus-nav .wp-block-navigation-item:not(.paulus-nav-cta) > .wp-block-navigation-item__content::before,
+body.home .paulus-site-title a::before { content: ""; position: absolute; inset: -10px 0; }
+body.home .paulus-site-title a { position: relative; }
+body.home .paulus-nav .paulus-nav-cta > .wp-block-navigation-item__content, body.home .paulus-journal-canton { box-sizing: border-box; min-height: 44px; }
+body.home .paulus-hsearch > summary { width: 44px; height: 44px; box-sizing: border-box; }
+body.home .paulus-nav .wp-block-navigation__responsive-container-open { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+@media (max-width: 1100px) { body.home .paulus-journal-canton { min-width: 44px; } }
+
+/* The ornament layer paints an ochre ground; another scheme keeps its own */
+body.home[class*="paulus-scheme-"]:not(.paulus-scheme-ochre) { background: var(--wp--preset--color--base); }
+
+/* One alphabet for everything a stonecutter would have cut */
+.paulus-front :is(.pf-hero__subheading, .pf-index__title, .pf-tab__t, .pf-leaf__title, .pf-scrape, .pf-read, .paulus-button, .paulus-faq__question, .paulus-teaser__title, .paulus-dilemma__pill, .pf-head__run),
+body.home .paulus-header :is(.paulus-nav-cta > .wp-block-navigation-item__content, .paulus-journal-canton) { font-family: var(--t-roman); font-weight: 700; letter-spacing: 0; }
+.pf-head__run, .pf-leaf__title { text-transform: uppercase; }
+.pf-head__run { font-size: 1rem; }
+
+/* Points between words, set at mid-height without widening the line */
+.pf-point { background: linear-gradient(currentColor 0 0) 50% 54% / .085em .085em no-repeat; }
+
+/* Cut letters: the upper edge in shadow, the lower edge catching the light */
+.pf-hero__heading, .pf-head__q { text-shadow: 0 -.012em 0 #2c0a04, 0 .016em 0 #fff2cf8c; }
+
+/* The wall: courses of Herodian ashlar, each block with its drafted margin.
+   The joints stop short of the running text. */
+.pf-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; mask-image: linear-gradient(#000 30%, transparent 44%), linear-gradient(90deg, transparent 46%, #000 58%); background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='760' height='372' fill='none'%3E%3Cg stroke='%23150b02' stroke-opacity='.24' stroke-width='2'%3E%3Cpath d='M0 1h760M0 187h760M500 0v186M210 186v186'/%3E%3C/g%3E%3Cg stroke='%23fff3d0' stroke-opacity='.24' stroke-width='2'%3E%3Cpath d='M0 3h760M0 189h760M502 3v184M212 189v183'/%3E%3C/g%3E%3Cg stroke='%23150b02' stroke-opacity='.11' stroke-width='1.5'%3E%3Cpath d='M-20 17h506v154H-20M516 17h264v154H516zM-20 203h216v154H-20M226 203h554v154H226z'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 760px 372px; }
+
+/* A deed's list of witnesses: each name sealed in the groove */
+.pf-part--the-witnesses .pf-index { position: relative; }
+@media (min-width: 961px) {
+	.pf-part--the-witnesses .pf-index::before { content: ""; position: absolute; inset-block: 0; left: calc(58.333% - 1.1rem); width: 2.2rem; background: linear-gradient(90deg, #1f1a1438, #1f1a1414 30%, #fff2cf30); }
+	.pf-part--the-witnesses .pf-index__row::before { content: ""; position: absolute; top: 50%; left: calc(58.333% - 1.35rem); width: 2.7rem; aspect-ratio: 1; translate: 0 -50%; border-radius: 47% 53% 51% 49% / 52% 48% 54% 46%; background: radial-gradient(circle, #8d2a17 52%, #5d180b 54%, #7d2413 62%); box-shadow: 0 2px 3px #0006; }
+	.pf-part--the-witnesses .pf-index__row:nth-child(even)::before { rotate: 80deg; }
+	.pf-part--the-witnesses .pf-index__text { padding-left: 1rem; }
+}

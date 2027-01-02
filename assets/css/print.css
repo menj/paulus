@@ -23,7 +23,7 @@ html, body, .paulus-prose, .paulus-prose p, .paulus-prose li { font-family: var(
 
 .paulus-header, .paulus-footer, .paulus-author, .paulus-rail, .paulus-share, .paulus-hero-panel__series, .paulus-hero-panel__image,
 .paulus-readnav, .paulus-related, .paulus-teaser, .wp-block-navigation, .paulus-alpha,
-.paulus-hero__figure, .paulus-hero__actions, .paulus-setup, .paulus-faq__chevron, #wpadminbar { display: none !important; }
+.pf-hero__figure, .pf-hero__actions, .pf-leaf__page canvas, .pf-leaf__acts, .paulus-setup, .paulus-faq__chevron, #wpadminbar { display: none !important; }
 
 html, body { background: #fff !important; color: #000 !important; font-size: 11pt; }
 body::before, body::after, .paulus-header::after, .paulus-footer::before { display: none !important; }

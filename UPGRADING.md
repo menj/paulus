@@ -49,6 +49,13 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.161 to 2.78.0
+
+- Upload the whole theme folder. `content_version` stays at 2.77.161, so no sync runs and no text changes.
+- The front page is new. A front-page template saved in the Site Editor keeps the old sections under the new hero: reset it under Appearance, Editor, Templates, Front Page.
+- Clear every page cache, since the front page loads a new stylesheet and script.
+- Custom CSS aimed at `.paulus-hero` no longer matches; the hero's classes begin `.pf-hero`.
+
 ### 2.77.160 to 2.77.161
 
 - Upload the whole theme folder. `content_version` is 2.77.161, so the sync updates the Privacy Policy. A policy you have edited is kept, so copy the "Advertisements" section into it by hand.

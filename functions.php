@@ -90,7 +90,7 @@ if ( file_exists( paulus_maintenance_flag() ) && ! paulus_maintenance_bypass() )
  * @return string[]
  */
 function paulus_theme_files() {
-	return array( 'defaults', 'options-fields', 'options-render', 'shortcodes', 'structure', 'importer', 'redirects', 'seo', 'figures', 'media', 'charts', 'dashboard', 'journal', 'lead-list', 'justify', 'cite', 'abstract-box', 'read-more', 'mark', 'hreflang', 'forms', 'consent', 'wiki-card', 'plugin-retire', 'schema-deep', 'unlist', 'search-permalinks', 'hide-login', 'login', 'security-detector', 'security', 'hardening', 'dev-files', 'dropins', 'honorific', 'search', 'links', 'bible-links', 'quran-text', 'watch-report', 'watch', 'renamed', 'article', 'pullquote', 'pen', 'tags', 'script-lang', 'supersede' );
+	return array( 'defaults', 'options-fields', 'options-render', 'shortcodes', 'structure', 'front-page', 'importer', 'redirects', 'seo', 'figures', 'media', 'charts', 'dashboard', 'journal', 'lead-list', 'justify', 'cite', 'abstract-box', 'read-more', 'mark', 'hreflang', 'forms', 'consent', 'wiki-card', 'plugin-retire', 'schema-deep', 'unlist', 'search-permalinks', 'hide-login', 'login', 'security-detector', 'security', 'hardening', 'dev-files', 'dropins', 'honorific', 'search', 'links', 'bible-links', 'quran-text', 'watch-report', 'watch', 'renamed', 'article', 'pullquote', 'pen', 'tags', 'script-lang', 'supersede' );
 }
 
 /**
@@ -713,7 +713,7 @@ add_action( 'wp_head', 'paulus_preload_fonts', 1 );
  * @return string
  */
 function paulus_hero_sizes() {
-	return '(max-width: 700px) 92vw, (max-width: 1024px) 50vw, 640px';
+	return '(max-width: 760px) 92vw, 50vw';
 }
 
 /**

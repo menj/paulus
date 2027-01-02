@@ -3,7 +3,7 @@ Contributors: menj
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.4
-Stable tag: 2.77.161
+Stable tag: 2.78.0
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -153,6 +153,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 * Social icons: Minimalist Social & Platform Icons Pack (GPL), with LinkedIn and Scribd from Font Awesome Free (CC BY 4.0).
 
 == Changelog ==
+
+= 2.78.0 =
+* A new front page. The six counts are six wax tablets. Scrape off the words of Paul with a finger, a mouse or the button, and read the words of ʿĪsā ibn Maryam in the wood beneath.
 
 = 2.77.161 =
 * The Privacy Policy says that the site shows Google advertisements and how to turn off personalised ones.
@@ -643,6 +646,9 @@ Bundled resources keep the licences of their owners and are not relicensed. LICE
 Earlier releases, back to 1.0.0, are in CHANGELOG.md in the theme's repository.
 
 == Upgrade Notice ==
+
+= 2.78.0 =
+The front page is rebuilt. If you have edited its template in the Site Editor, reset it to see the new one. No text of the articles changes.
 
 = 2.77.161 =
 The Privacy Policy takes a section on advertisements on the next sync.

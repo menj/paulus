@@ -2,6 +2,24 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.78.0] - 2027-01-02
+
+The front page is rebuilt from what a reader of first-century Roman Judaea would know: letters cut in limestone, wax tablets and a sealed list of witnesses. `content_version` stays at 2.77.161, since no shipped text changes.
+
+### Added
+- `[paulus_tablets]`: The Charges as six wax tablets, one to a count, with the words of Paul in the wax and the words of ʿĪsā ibn Maryam cut in the wood beneath. The wax comes off under a mouse, a pen, a finger or the button, and the tablet then leads to the count. The counts are tabs with arrow keys; without script, and in forced colours, both texts are printed; with reduced motion the button works at once. `assets/js/tablets.js`, loaded on the front page alone.
+- `[paulus_front_part]`: The Man as a table of contents, and The Witnesses as the list of a Roman deed, each name sealed in the groove.
+- `assets/css/front.css`, the front page's own stylesheet, and `tests/front-page-test.php`.
+
+### Changed
+- `[paulus_hero]`: the title is cut in red across a wall of Herodian ashlar, with points between the words, and the portrait hangs from its last line, the sword crossing the last letter. The author's name follows the kicker. On a phone the title, the claim and the button come first and the portrait after them.
+- The answers and the Islamic dilemma stand in the same columns as the sections above; the book closes the page on a field of the accent colour.
+- On the front page the header drops its texture and meander, its book button is an outline so that the page has one filled button, and its targets are at least 44 pixels high.
+- Under every colour scheme but Ochre the front page keeps the scheme's own ground, which the ornament layer painted ochre.
+
+### Removed
+- The styles of the old hero in `theme.css` and `ornament.css`. `[paulus_story]` and `[paulus_parts]` stay, for templates saved in the Site Editor.
+
 ## [2.77.161] - 2027-01-02
 
 The Privacy Policy covers advertising. `content_version` is 2.77.161, since shipped text changes.
