@@ -1,8 +1,9 @@
 {
 	"nav_version": 7,
 	"supersedes": {},
-	"content_version": "2.77.159",
+	"content_version": "2.77.160",
 	"prior_hashes": {
+		"c09-the-religion-of-paul-today.json#r77.159": "f319e1669819d7b34058582ed650eb47",
 		"journal-did-paul-call-jesus-god.json#r77.158": "1ae6bd9680f5586bef2f2e354e3d05ac",
 		"journal-was-paul-a-henotheist.json#r77.158": "2e9ce70a9c0c44de3f4e24beef5fdc95",
 		"11-epistle.json#r77.157": "b4c68fbf91082a73d806ea621d2a735a",

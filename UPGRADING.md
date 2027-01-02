@@ -49,6 +49,11 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.159 to 2.77.160
+
+- Upload the whole theme folder, then open the dashboard once. With Rank Math active, this turns on its sitemap setting for Journal entries; `/paulus_journal-sitemap.xml` then lists them. The theme does this once only, so you can switch the setting off in Rank Math afterwards.
+- `content_version` is 2.77.160, so the sync updates one text.
+
 ### 2.77.158 to 2.77.159
 
 - Upload the whole theme folder. `content_version` is 2.77.159, so the sync adds one Journal entry and updates two entries.
