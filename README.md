@@ -110,15 +110,15 @@ Color schemes are pure CSS: the active scheme is written as a body class, and `s
 
 ## The front page as a story
 
-The front page reads as one case, top to bottom, the order a hearing runs in, and is made of what a reader of first-century Jerusalem would know: red letters cut in limestone, with points between the words, like the warning stones of the Temple; a charge read from wax tablets; and a list of witnesses sealed in the groove of a deed. Its headings are in Cinzel alone, the alphabet of the stonecutters. The Man and The Witnesses open with the question they answer and the bridging line (`question` and `bridge` in `paulus_front_story()`, `inc/structure.php`), under a line with the section's Greek inscription. Its shortcodes are in `inc/front-page.php`, its styles in `assets/css/front.css`, loaded there alone.
+The front page reads as one case, top to bottom, the order a hearing runs in, and is made of what a reader of first-century Jerusalem would know: red letters cut in limestone, with points between the words, like the warning stones of the Temple; a charge read from wax tablets; and a list of witnesses sealed in the groove of a deed. Its red titles are in Cinzel, the alphabet of the stonecutters, and the headings under them in the theme's display face, as on the rest of the site. The Man and The Witnesses open with the question they answer and the bridging line (`question` and `bridge` in `paulus_front_story()`, `inc/structure.php`), under a line with the section's Greek inscription. Its shortcodes are in `inc/front-page.php`, its styles in `assets/css/front.css`, loaded there alone.
 
-The Charges are six wax tablets, one to a count. On each the words of Paul stand in the wax and the words of ʿĪsā ibn Maryam are cut in the wood beneath, where a message could be hidden (Herodotus, *Histories* 7.239). The reader scrapes the wax off with a mouse, a pen, a finger or the button (`assets/js/tablets.js`, no dependencies). The pairs are in `paulus_tablet_pairs()`. Both texts are always in the page: screen readers read them, and without script or in forced colours they are printed one under the other.
+The Charges keep the look they have had since the ornament came in: the heading over its rosette, and the six counts struck on bronze coins under wave borders, in an open list and not on cards. The list turns six wax tablets, one to a count. On each the words of Paul stand in the wax and the words of ʿĪsā ibn Maryam are cut in the wood beneath, where a message could be hidden (Herodotus, *Histories* 7.239). The reader scrapes the wax off with a mouse, a pen, a finger or the button (`assets/js/tablets.js`, no dependencies). The pairs are in `paulus_tablet_pairs()`. Both texts are always in the page: screen readers read them, and without script or in forced colours they are printed one under the other.
 
 | Step | Section | Its job in the story |
 | --- | --- | --- |
 | Hero | `[paulus_hero]` | Front-page hero: kicker and the site's Greek on one line, the heading across the page, subheading, the author's name in capitals (from the Book tab), lede, one button and the link to the book, portrait cutout, and the meander at the foot |
 | First, the man | The Man | Who sent him? The coats at the stoning, the road, the title |
-| Then, the charges | The Charges | Did the message arrive? Six wax tablets to scrape, one to a count, with the measure beside them |
+| Then, the charges | The Charges | Did the message arrive? The six counts on their coins beside six wax tablets to scrape, with the measure to read first |
 | Next, the witnesses | The Witnesses | Who vouches for him? The testimony, from James to Paul's own side |
 | Then, the replies | Answers to missionary claims | The objections heard most often, each answered briefly, with the front page's `FAQPage` built from them |
 | The hardest objection | The Islamic dilemma | The strongest argument against the case, with a link to its full answer |
@@ -132,7 +132,7 @@ The three sections follow their reading order on the site (`paulus_order`: the m
 | --- | --- |
 | `[paulus_hero]` | Front-page hero: the heading across the page, kicker with the author's name (from the Book tab), subheading, lede, one button and the link to the book, and the portrait cutout hung from the heading's last line |
 | `[paulus_front_part part="the-man"]` | The Man or The Witnesses on the front page: name and Greek inscription, question, bridging line, and one entry for each article or series |
-| `[paulus_tablets]` | The Charges on the front page: six wax tablets to scrape, with a link to each count, "The measure" and The Verdict |
+| `[paulus_tablets]` | The Charges on the front page: the heading with its rosette, the six counts on coins, and six wax tablets to scrape, with a link to each count, "The measure" and The Verdict |
 | `[paulus_setup_prompt]` | Install prompt on the front page, administrators only, until content exists |
 | `[paulus_parts]` | Sections with their articles; `part="the-charges"` for one, `part="current"` on section pages; `style="cards"`, `"counts"`, `"text"` or `"list"`. Overview pages show one card per series |
 | `[paulus_answers_teaser count="6"]` | FAQ accordion of the first questions from the Answers page |
@@ -186,7 +186,7 @@ Checked at 1440, 1240, 1024, 861, 768 and 390 pixels on seventeen page types: no
 | --- | --- |
 | 1240px and above | Side rail beside article text |
 | 961px and above | Front-page hero sized to the screen's height as well as its width, so its button is on the first screen (checked from 961×700 to 1920×1080); the tablet stands beside the list of counts |
-| 960px and below | Front page in one column: title in two lines, claim and button before the portrait; the counts are a row of six numerals over a tablet that runs to both edges |
+| 960px and below | Front page in one column: title in two lines, claim and button before the portrait; the counts are a row of six coins over a tablet that runs to both edges |
 | 861px and above | Title panel in two columns, image under the arch, minimum 560px tall; colonnade hairlines between listing and footer columns; footnotes in two columns; sources in two columns |
 | 681 to 860px | Full header menu; title panel stacks, image in a 16:9 frame; book panel in two columns down to 701px |
 | 600 to 680px | Menu button replaces the header menu |

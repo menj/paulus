@@ -99,6 +99,7 @@ Rules for a chapter:
 - The Man runs in the order of his life: Tarsus, the persecution, Damascus, the title, the money, the appeal to Caesar, then his mind and character. Count VI runs founder, failed prophecy, death, heirs, today, Southeast Asia.
 - `tests/story-test.php` checks the order of the chapters and that none begins with a heading.
 - The front page looks as a reader of first-century Roman Judaea would know it (the owner, 2027-01-02: "the site needs to feel first-century ROMAN"): letters cut in Jerusalem limestone, wax tablets, a deed's list of sealed witnesses. Use nothing from a later century there, and no black ground. The six counts are six tablets (2.78.0), Paul's words in the wax and the words of ʿĪsā ibn Maryam in the wood beneath, and the reader scrapes the wax off. The pairs stand in `paulus_tablet_pairs()` in `inc/front-page.php`, in the English Standard Version; both texts of every pair stay in the page for readers without script. `tests/front-page-test.php` checks the order of the sections and the pairs.
+- On the front page the owner keeps (2027-01-02) the rosette under a heading, the counts on bronze coins, the wave borders, the oil-lamp flame on the questions, the theme's own typefaces (Cinzel for the red titles, the display face for the headings under them), and the wording of the hero. The owner wants no cards there, no empty space, and no text over the portrait.
 
 ## The content manifest
 

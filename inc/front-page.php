@@ -170,7 +170,7 @@ function paulus_sc_front_part( $atts ) {
 add_shortcode( 'paulus_front_part', 'paulus_sc_front_part' );
 
 /**
- * [paulus_tablets] The Charges: six tablets, one to a count.
+ * [paulus_tablets] The Charges: the six counts on their coins, and a tablet to each.
  *
  * The markup is complete without script: the numerals are links to the
  * tablets, and each tablet prints both texts. The script turns the numerals into
@@ -190,7 +190,7 @@ function paulus_sc_tablets() {
 	$leaves = '';
 	foreach ( paulus_front_chapters( $term ) as $item ) {
 		if ( ! preg_match( '/^Count[\s·]+([IVX]+)$/u', $item['label'], $m ) ) {
-			$first .= '<p class="pf-charges__first">' . esc_html__( 'Read first', 'paulus' ) . ' <a href="' . esc_url( $item['url'] ) . '">' . paulus_front_text( $item['title'] ) . '</a></p>';
+			$first .= '<p class="paulus-part__first"><span class="paulus-part__first-label">' . esc_html__( 'Read first', 'paulus' ) . '</span> <a href="' . esc_url( $item['url'] ) . '">' . paulus_front_text( $item['title'] ) . '</a></p>';
 			continue;
 		}
 		if ( ! isset( $pairs[ $m[1] ] ) ) {
@@ -202,14 +202,14 @@ function paulus_sc_tablets() {
 		$note = paulus_front_parts_note( $item['parts'] );
 		/* translators: %s: Roman numeral. */
 		$count   = sprintf( __( 'Count %s', 'paulus' ), $n );
-		$tabs   .= '<li role="presentation"><a class="pf-tab" id="tab-' . esc_attr( $id ) . '" href="#' . esc_attr( $id ) . '"><span class="pf-tab__n"><span class="screen-reader-text">' . esc_html__( 'Count', 'paulus' ) . ' </span>' . esc_html( $n ) . '</span><span class="pf-tab__t">' . paulus_front_text( $item['title'] ) . '</span></a></li>';
+		$tabs   .= '<li role="presentation"><a class="pf-tab" id="tab-' . esc_attr( $id ) . '" href="#' . esc_attr( $id ) . '"><span class="pf-coin"><span class="pf-coin__word">' . esc_html__( 'Count', 'paulus' ) . ' </span>' . esc_html( $n ) . '</span><span class="pf-tab__t">' . paulus_front_text( $item['title'] ) . '</span></a></li>';
 		$leaves .= '<article class="pf-leaf" id="' . esc_attr( $id ) . '">'
 			. '<div class="pf-leaf__page">'
 			. '<blockquote class="pf-leaf__over"><p>' . esc_html( $pair['over'] ) . '</p><footer>' . esc_html__( 'Paul', 'paulus' ) . ', <cite>' . esc_html( $pair['over_ref'] ) . '</cite></footer></blockquote>'
 			. '<blockquote class="pf-leaf__under"><p>' . esc_html( $pair['under'] ) . '</p><footer>' . esc_html__( 'ʿĪsā ibn Maryam', 'paulus' ) . ', <cite>' . esc_html( $pair['under_ref'] ) . '</cite></footer></blockquote>'
 			. '</div>'
-			. '<div class="pf-leaf__foot"><h3 class="pf-leaf__title"><span class="pf-leaf__count">' . esc_html( $count ) . '</span> ' . paulus_front_text( $item['title'] ) . '</h3>'
-			. '<p class="pf-leaf__text">' . paulus_front_text( $item['excerpt'] ) . ( $note ? ' <span class="pf-index__parts">' . esc_html( $note ) . '</span>' : '' ) . '</p>'
+			. '<div class="pf-leaf__foot"><h4 class="pf-leaf__title"><span class="pf-leaf__count">' . esc_html( $count ) . '</span> ' . paulus_front_text( $item['title'] ) . '</h4>'
+			. '<p class="pf-leaf__text">' . paulus_front_text( $item['excerpt'] ) . ( $note ? ' <span class="paulus-chapter__parts">' . esc_html( $note ) . '</span>' : '' ) . '</p>'
 			. '<p class="pf-leaf__acts"><button type="button" class="pf-scrape" hidden data-on="' . esc_attr__( 'Pour the wax back', 'paulus' ) . '">' . esc_html__( 'Scrape off the wax', 'paulus' ) . '</button>'
 			. '<a class="pf-read" href="' . esc_url( $item['url'] ) . '">' . esc_html( sprintf( /* translators: %s: "Count III". */ __( 'Read %s', 'paulus' ), $count ) ) . '<span class="screen-reader-text">: ' . paulus_front_text( $item['title'] ) . '</span></a></p></div>'
 			. '</article>';
@@ -220,10 +220,13 @@ function paulus_sc_tablets() {
 	wp_enqueue_script( 'paulus-tablets', PAULUS_URI . '/assets/js/tablets.js', array(), PAULUS_VERSION, array( 'strategy' => 'defer', 'in_footer' => true ) );
 	$verdict = get_page_by_path( 'the-verdict' );
 	$verdict = $verdict && 'publish' === $verdict->post_status ? '<a href="' . esc_url( get_permalink( $verdict ) ) . '">' . esc_html__( 'Read the verdict', 'paulus' ) . '</a>' : '';
-	return '<section class="pf-charges" id="the-charges" aria-labelledby="pf-the-charges" data-tablets>'
-		. '<div class="pf-charges__in">' . paulus_front_heading( 'the-charges', $term->name, get_term_link( $term ), $story['question'], 'pf-the-charges' )
-		. '<div class="pf-charges__intro"><p>' . paulus_front_text( $story['bridge'] ) . '</p><p class="pf-charges__how">' . paulus_front_text( __( 'Paul wrote in the wax. Scrape it off, and read what ʿĪsā said, cut in the wood beneath.', 'paulus' ) ) . '</p></div>'
-		. '<ul class="pf-tabs" aria-label="' . esc_attr__( 'The six counts', 'paulus' ) . '">' . $tabs . '</ul>' . $first
+	$greek   = paulus_greek_mark( $term->slug );
+	return '<section class="pf-charges" id="the-charges" aria-labelledby="pf-the-charges" data-tablets><div class="pf-charges__in">'
+		. '<div class="pf-charges__head"><p class="paulus-story"><span class="paulus-story__label">' . esc_html( $story['label'] ) . '</span> ' . paulus_front_text( $story['bridge'] ) . '</p>'
+		. '<header class="paulus-part__head">' . ( $greek ? '<p class="paulus-greek-line">' . $greek . '</p>' : '' ) . '<h2 class="paulus-part__title" id="pf-the-charges"><a href="' . esc_url( get_term_link( $term ) ) . '">' . esc_html( $term->name ) . '</a></h2>'
+		. ( $term->description ? '<p class="paulus-part__description">' . paulus_front_text( $term->description ) . '</p>' : '' ) . '</header>' . $first . '</div>'
+		. '<h3 class="pf-charges__how" id="pf-tablets">' . paulus_front_text( __( 'Paul wrote in the wax. Scrape it off, and read what ʿĪsā said, cut in the wood beneath.', 'paulus' ) ) . '</h3>'
+		. '<ul class="pf-tabs" aria-label="' . esc_attr__( 'The six counts', 'paulus' ) . '">' . $tabs . '</ul>'
 		. '<div class="pf-leaves">' . $leaves . '</div>'
 		/* translators: 1: tablets scraped, 2: all tablets. */
 		. '<p class="pf-charges__tally" role="status" data-tally="' . esc_attr__( '%1$s of %2$s tablets scraped.', 'paulus' ) . '"><span></span> ' . $verdict . '</p>'

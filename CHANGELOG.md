@@ -16,6 +16,7 @@ The front page is rebuilt from what a reader of first-century Roman Judaea would
 - The answers and the Islamic dilemma stand in the same columns as the sections above; the book closes the page on a field of the accent colour.
 - On the front page the header fills the width of the page's grid and its targets are at least 44 pixels high.
 - Under every colour scheme but Ochre the front page keeps the scheme's own ground, which the ornament layer painted ochre.
+- The Charges and the answers keep the rosette under the heading, the counts on bronze coins under wave borders, and the oil-lamp flame on each question. The counts stand in an open list beside the tablet, not on cards; the questions stand in two columns on a wide screen.
 - The introduction the theme ships for the hero is the owner's own wording. A saved introduction is left alone.
 
 ### Removed
