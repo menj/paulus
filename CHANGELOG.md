@@ -2,6 +2,16 @@
 
 All notable changes to this theme are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [2.77.161] - 2027-01-02
+
+The Privacy Policy covers advertising. `content_version` is 2.77.161, since shipped text changes.
+
+### Added
+- Privacy Policy: a section "Advertisements" on Google AdSense, what Google receives, the cookies set, and how to turn off personalised advertising.
+
+### Changed
+- Privacy Policy: the sentence on fonts and images now speaks of the site's own and says that Google's advertisements and statistics load from Google. The search description and the summary name advertising cookies.
+
 ## [2.77.160] - 2027-01-02
 
 Two search faults of the Journal, found in an audit of the live site. `content_version` is 2.77.160, since shipped text changes.

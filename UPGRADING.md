@@ -49,6 +49,11 @@ WordPress stores a template edited in the Site Editor in the database, and from 
 
 ## Notes by version
 
+### 2.77.160 to 2.77.161
+
+- Upload the whole theme folder. `content_version` is 2.77.161, so the sync updates the Privacy Policy. A policy you have edited is kept, so copy the "Advertisements" section into it by hand.
+- The section names Google alone. If your AdSense account lets other advertising networks serve ads, name them there and link to their sites.
+
 ### 2.77.159 to 2.77.160
 
 - Upload the whole theme folder, then open the dashboard once. With Rank Math active, this turns on its sitemap setting for Journal entries; `/paulus_journal-sitemap.xml` then lists them. The theme does this once only, so you can switch the setting off in Rank Math afterwards.
